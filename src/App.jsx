@@ -60,6 +60,7 @@ const DrawdownAfterProfitability = lazy(() => import('./pages/blog/DrawdownAfter
 const PositionSizeCeiling = lazy(() => import('./pages/blog/PositionSizeCeiling'));
 const WhenToWithdrawProfits = lazy(() => import('./pages/blog/WhenToWithdrawProfits'));
 const HowManyTradesToKnow = lazy(() => import('./pages/blog/HowManyTradesToKnow'));
+const CorrelationRisk = lazy(() => import('./pages/blog/CorrelationRisk'));
 const WhatIsKmfTradingJournalRo = lazy(() => import('./pages/blog/ro/WhatIsKmfTradingJournalRo'));
 const TradingVsGamblingRo = lazy(() => import('./pages/blog/ro/TradingVsGamblingRo'));
 const AnalysisParalysisTradingRo = lazy(() => import('./pages/blog/ro/AnalysisParalysisTradingRo'));
@@ -293,6 +294,7 @@ function App() {
           <Route path="/blog/position-size-psychological-ceiling" element={<PositionSizeCeiling />} />
           <Route path="/blog/when-to-withdraw-trading-profits" element={<WhenToWithdrawProfits />} />
           <Route path="/blog/how-many-trades-to-know-strategy-works" element={<HowManyTradesToKnow />} />
+          <Route path="/blog/correlation-risk-trading" element={<CorrelationRisk />} />
 
           {/* Tools */}
           <Route path="/tools" element={<ToolsPage />} />

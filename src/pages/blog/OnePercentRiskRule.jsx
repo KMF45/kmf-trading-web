@@ -99,6 +99,11 @@ export default function OnePercentRiskRule() {
 
       <Divider />
 
+      <H2>The Rule's Blind Spot: Correlation</H2>
+      <P>
+        The 1% rule governs one position at a time, which means it silently assumes your open positions are independent of each other. They usually are not. Three positions risking 1% each on instruments driven by the same factor behave like a single position risking close to 3%, and they stop out together far more often than the arithmetic suggests — the full breakdown is in our article on <Link to="/blog/correlation-risk-trading" className="text-kmf-accent hover:underline">correlation risk</Link>. Apply the 1% rule to the driver, not just to the ticker.
+      </P>
+
       <H2>Common Objections — Answered</H2>
       <H3>"My gains are too small at 1%"</H3>
       <P>

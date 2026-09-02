@@ -8,6 +8,15 @@ import blogTranslations from '../i18n/blogTranslations';
 
 export const posts = [
   {
+    slug: 'correlation-risk-trading',
+    title: 'Correlation Risk: Why Three 1% Trades Are Often One 3% Trade',
+    excerpt: "You opened three positions risking 1% each. If they share a driver, they behave like a single 2.85% position — and all three stop out together 47% of the time instead of 22%. The math, the clusters nobody sees, and how to size a correlated basket.",
+    category: 'Risk Management',
+    date: 'September 2, 2026',
+    readTime: '11 min read',
+    categoryColor: '#00C853',
+  },
+  {
     slug: 'how-many-trades-to-know-strategy-works',
     title: 'How Many Trades Before You Know Your Strategy Works?',
     excerpt: "The answer is not 30. It depends on the size of your edge and the noise around it — and a genuinely profitable strategy is still losing money after 30 trades about 18% of the time. The math behind the real number, and what you can judge long before the P/L is conclusive.",

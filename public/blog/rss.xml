@@ -5,13 +5,22 @@
     <link>https://kmfjournal.com/blog</link>
     <description>Trading insights, app guides, and tips for serious traders. The K.M.F. Trading Journal blog.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Sep 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kmfjournal.com/blog/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://kmfjournal.com/logo.png</url>
       <title>K.M.F. Trading Journal Blog</title>
       <link>https://kmfjournal.com/blog</link>
     </image>
+
+    <item>
+      <title>Correlation Risk: Why Three 1% Trades Are Often One 3% Trade</title>
+      <link>https://kmfjournal.com/blog/correlation-risk-trading</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/correlation-risk-trading</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
+      <category>Risk Management</category>
+      <description>You opened three positions risking 1% each. If they share a driver, they behave like a single 2.85% position — and all three stop out together 47% of the time instead of 22%. The math, the clusters nobody sees, and how to size a correlated basket.</description>
+    </item>
 
     <item>
       <title>How Many Trades Before You Know Your Strategy Works?</title>
