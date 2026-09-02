@@ -139,7 +139,7 @@ export default function TradingExpectancyExplained() {
 
       <H2>The Importance of Sample Size</H2>
       <P>
-        Expectancy calculated from 10 trades is meaningless. Even 20 or 30 trades can be heavily distorted by a few outlier results. As a minimum, use 30 to 50 trades for an initial estimate, and recognize that 100 or more trades are needed for a statistically reliable figure. The expectancy will fluctuate as you add more trades — and that is normal. Watch for the number to stabilize over time.
+        Expectancy calculated from 10 trades is meaningless. Even 20 or 30 trades can be heavily distorted by a few outlier results. As a minimum, use 30 to 50 trades for an initial estimate, and recognize that 100 or more trades are needed for a statistically reliable figure. The expectancy will fluctuate as you add more trades — and that is normal. Watch for the number to stabilize over time. The exact sample you need depends on the size of your edge and how widely your results scatter — <Link to="/blog/how-many-trades-to-know-strategy-works" className="text-kmf-accent hover:underline">here is the formula and what the number works out to</Link> for typical strategies.
       </P>
 
       <Takeaways items={[

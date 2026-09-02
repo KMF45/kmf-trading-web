@@ -239,6 +239,7 @@ const routes = [
   '/blog/drawdown-after-profitability',
   '/blog/position-size-psychological-ceiling',
   '/blog/when-to-withdraw-trading-profits',
+  '/blog/how-many-trades-to-know-strategy-works',
 ];
 
 // Simple static file server that falls back to index.html (SPA)

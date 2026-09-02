@@ -62,6 +62,7 @@ const articles = [
   { slug: 'drawdown-after-profitability', title: 'Why Losing Hurts More\nAfter You\'ve Won:\nThe Profitable Trader\'s Drawdown', category: 'Psychology', color: '#CE93D8' },
   { slug: 'position-size-psychological-ceiling', title: 'The Size Ceiling:\nWhy You Trade 1% Perfectly at $10k\nand Fall Apart at $100k', category: 'Psychology', color: '#CE93D8' },
   { slug: 'when-to-withdraw-trading-profits', title: 'When to Withdraw\nTrading Profits\n(And Why Never Doing It Hurts)', category: 'Discipline', color: '#FFB300' },
+  { slug: 'how-many-trades-to-know-strategy-works', title: 'How Many Trades\nBefore You Know\nYour Strategy Works?', category: 'Statistics', color: '#4FC3F7' },
   { slug: 'ro-drawdown-after-profitability', title: 'Drawdown-ul Traderului Profitabil:\nDe Ce Doare Mai Tare\nSa Pierzi Dupa Ce Ai Castigat', category: 'Psihologie', color: '#CE93D8' },
   { slug: 'ro-position-size-psychological-ceiling', title: 'Plafonul de Marime:\nDe Ce Tranzactionezi 1% Perfect la $10k\nsi Te Prabusesti la $100k', category: 'Psihologie', color: '#CE93D8' },
   { slug: 'ro-when-to-withdraw-trading-profits', title: 'Cand Sa-ti Retragi\nProfitul din Trading\n(Si De Ce Conteaza)', category: 'Disciplina', color: '#FFB300' },

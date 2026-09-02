@@ -8,6 +8,15 @@ import blogTranslations from '../i18n/blogTranslations';
 
 export const posts = [
   {
+    slug: 'how-many-trades-to-know-strategy-works',
+    title: 'How Many Trades Before You Know Your Strategy Works?',
+    excerpt: "The answer is not 30. It depends on the size of your edge and the noise around it — and a genuinely profitable strategy is still losing money after 30 trades about 18% of the time. The math behind the real number, and what you can judge long before the P/L is conclusive.",
+    category: 'Statistics',
+    date: 'September 1, 2026',
+    readTime: '11 min read',
+    categoryColor: '#4FC3F7',
+  },
+  {
     slug: 'position-size-psychological-ceiling',
     title: 'The Size Ceiling: Why You Trade 1% Perfectly at $10k and Fall Apart at $100k',
     excerpt: "Same strategy, same 1% risk — but $100 a trade became $500, and your execution collapsed. Your risk percentage is scale-invariant; your nervous system is not. Where your personal size ceiling is, how to find it in your journal, and how to raise it without blowing up.",

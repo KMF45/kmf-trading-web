@@ -5,13 +5,22 @@
     <link>https://kmfjournal.com/blog</link>
     <description>Trading insights, app guides, and tips for serious traders. The K.M.F. Trading Journal blog.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 17 Aug 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Sep 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kmfjournal.com/blog/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://kmfjournal.com/logo.png</url>
       <title>K.M.F. Trading Journal Blog</title>
       <link>https://kmfjournal.com/blog</link>
     </image>
+
+    <item>
+      <title>How Many Trades Before You Know Your Strategy Works?</title>
+      <link>https://kmfjournal.com/blog/how-many-trades-to-know-strategy-works</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/how-many-trades-to-know-strategy-works</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>The answer is not 30. It depends on the size of your edge and the noise around it — and a genuinely profitable strategy is still losing money after 30 trades about 18% of the time. The math behind the real number, and what you can judge long before the P/L is conclusive.</description>
+    </item>
 
     <item>
       <title>The Size Ceiling: Why You Trade 1% Perfectly at $10k and Fall Apart at $100k</title>

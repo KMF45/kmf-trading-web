@@ -41,7 +41,7 @@ export default function HowToRecoverFromLosingStreak() {
         Consider a strategy with a 60% win rate — that is, 6 out of every 10 trades are winners. This sounds comfortable. But the probability that this strategy produces 8 or more consecutive losses at some point over 200 trades is surprisingly high: approximately 32%. Over 500 trades, it is almost certain to occur at least once.
       </P>
       <P>
-        The formula for the probability of at least one streak of N losses in T trades at loss rate L is: 1 - (1 - L^N)^(T - N + 1). For most practical purposes, the takeaway is simple: if you trade long enough with any strategy, you will face extended losing streaks. Planning for them is not pessimism — it is professionalism.
+        The formula for the probability of at least one streak of N losses in T trades at loss rate L is: 1 - (1 - L^N)^(T - N + 1). For most practical purposes, the takeaway is simple: if you trade long enough with any strategy, you will face extended losing streaks. Planning for them is not pessimism — it is professionalism. The related question — <Link to="/blog/how-many-trades-to-know-strategy-works" className="text-kmf-accent hover:underline">how many trades you need before a losing run actually means something</Link> — has a calculable answer, and it is far larger than the streak you are currently in.
       </P>
       <Callout title="Perspective Check" color="#CE93D8">
         A losing streak does not mean your strategy is broken. But it might. The most important step is distinguishing between normal statistical variance and a genuine change in market conditions or your own execution. These require completely different responses.
