@@ -52,7 +52,7 @@ const T = {
     linkLotDesc: 'Size your positions to match your target R:R',
     ctaLine1: "Don't know your real win rate or R:R?",
     ctaLine2: 'Track your trades. Your stats will find their cell automatically.',
-    ctaButton: 'Download Free on Google Play',
+    ctaButton: 'Try 7 Days Free on Google Play',
     faqHeading: 'Frequently Asked Questions',
     faq: [
       { q: 'What does the matrix show?', a: 'Each cell shows the expectancy — how much you earn (or lose) on average per unit of risk. A value of +0.5R means for every $100 you risk, you gain $50 on average over many trades. Negative values mean you lose money long-term regardless of how selective you are.' },
@@ -106,7 +106,7 @@ const T = {
     linkLotDesc: 'Dimensionează-ți pozițiile ca să se potrivească cu R:R-ul țintă',
     ctaLine1: 'Nu-ți știi win rate-ul sau R:R-ul real?',
     ctaLine2: 'Loghează-ți trade-urile. Statisticile tale își vor găsi celula automat.',
-    ctaButton: 'Descarcă gratuit din Google Play',
+    ctaButton: 'Încearcă 7 zile gratuit pe Google Play',
     faqHeading: 'Întrebări Frecvente',
     faq: [
       { q: 'Ce arată matricea?', a: 'Fiecare celulă arată expectancy — cât câștigi (sau pierzi) în medie per unitate de risc. O valoare de +0.5R înseamnă că pentru fiecare $100 riscați, câștigi în medie $50 pe multe trade-uri. Valorile negative înseamnă că pierzi bani pe termen lung, oricât de selectiv ai fi.' },
@@ -160,7 +160,7 @@ const T = {
     linkLotDesc: 'Dimensioniere deine Positionen passend zu deinem Ziel-R:R',
     ctaLine1: 'Kennst du deine echte Win Rate oder dein echtes R:R nicht?',
     ctaLine2: 'Protokolliere deine Trades. Deine Statistiken finden ihre Zelle automatisch.',
-    ctaButton: 'Kostenlos bei Google Play herunterladen',
+    ctaButton: '7 Tage gratis testen bei Google Play',
     faqHeading: 'Häufige Fragen',
     faq: [
       { q: 'Was zeigt die Matrix?', a: 'Jede Zelle zeigt den Erwartungswert — wie viel du im Schnitt pro Risikoeinheit gewinnst (oder verlierst). Ein Wert von +0.5R bedeutet, dass du für jeden riskierten $100 über viele Trades im Schnitt $50 gewinnst. Negative Werte bedeuten, dass du langfristig Geld verlierst, egal wie selektiv du bist.' },
@@ -214,7 +214,7 @@ const T = {
     linkLotDesc: 'Dimensionnez vos positions selon votre R:R cible',
     ctaLine1: 'Vous ne connaissez pas votre vrai win rate ou R:R ?',
     ctaLine2: 'Enregistrez vos trades. Vos statistiques trouveront leur case automatiquement.',
-    ctaButton: 'Télécharger gratuitement sur Google Play',
+    ctaButton: 'Essayer 7 jours gratuits sur Google Play',
     faqHeading: 'Questions fréquentes',
     faq: [
       { q: 'Que montre la matrice ?', a: 'Chaque case montre l\'espérance — combien vous gagnez (ou perdez) en moyenne par unité de risque. Une valeur de +0.5R signifie que pour chaque 100 $ risqués, vous gagnez 50 $ en moyenne sur de nombreux trades. Les valeurs négatives signifient que vous perdez de l\'argent à long terme, quelle que soit votre sélectivité.' },
@@ -268,7 +268,7 @@ const T = {
     linkLotDesc: 'Подбирайте размер позиций под ваш целевой R:R',
     ctaLine1: 'Не знаете свой реальный win rate или R:R?',
     ctaLine2: 'Записывайте свои сделки. Ваша статистика найдёт свою ячейку автоматически.',
-    ctaButton: 'Скачать бесплатно в Google Play',
+    ctaButton: '7 дней бесплатно в Google Play',
     faqHeading: 'Частые вопросы',
     faq: [
       { q: 'Что показывает матрица?', a: 'Каждая ячейка показывает матожидание — сколько вы в среднем зарабатываете (или теряете) на единицу риска. Значение +0.5R означает, что на каждые $100 риска вы в среднем получаете $50 за много сделок. Отрицательные значения означают, что вы теряете деньги в долгосроке, как бы избирательны вы ни были.' },
@@ -322,7 +322,7 @@ const T = {
     linkLotDesc: '目標R:Rに合わせてポジションサイズを調整',
     ctaLine1: '本当の勝率やR:Rを知らない？',
     ctaLine2: 'トレードを記録しましょう。あなたの統計が自動でセルを見つけます。',
-    ctaButton: 'Google Playで無料ダウンロード',
+    ctaButton: 'Google Playで7日間無料で試す',
     faqHeading: 'よくある質問',
     faq: [
       { q: 'マトリックスは何を示す？', a: '各セルは期待値 — リスク1単位あたり平均でいくら稼ぐ（または失う）かを示します。+0.5Rの値は、$100のリスクごとに多数のトレードで平均$50稼ぐという意味。マイナスの値は、どれだけ選別しても長期的にお金を失うという意味です。' },
@@ -376,7 +376,7 @@ const T = {
     linkLotDesc: '根据你的目标 R:R 调整仓位大小',
     ctaLine1: '不知道你真实的胜率或 R:R？',
     ctaLine2: '记录你的交易。你的统计数据会自动找到它的格子。',
-    ctaButton: '在 Google Play 免费下载',
+    ctaButton: '在 Google Play 免费试用7天',
     faqHeading: '常见问题',
     faq: [
       { q: '矩阵显示什么？', a: '每个格子显示期望值 — 平均每单位风险你赚（或亏）多少。+0.5R 的值意味着每冒险 $100，在多笔交易上平均赚 $50。负值意味着无论你多挑剔，长期都在亏钱。' },

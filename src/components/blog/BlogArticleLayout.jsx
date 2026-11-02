@@ -13,7 +13,7 @@ const DEFAULTS = {
   title: 'K.M.F. Trading Journal – Track Trades, Analyze Performance & Improve Your Strategy',
   description: 'K.M.F. Trading Journal is a professional trading journal app for forex, stocks & crypto traders.',
   ogTitle: 'K.M.F. Trading Journal – Professional Trade Tracking & Analysis',
-  ogDescription: 'Track your trades, analyze performance with advanced statistics, manage risk with a lot calculator, and improve your trading discipline. Free for Android.',
+  ogDescription: 'Track your trades, analyze performance with advanced statistics, manage risk with a lot calculator, and improve your trading discipline. 7-day free trial on Android.',
   ogImage: `${SITE}/logo.png`,
   ogUrl: `${SITE}/`,
   twitterTitle: 'K.M.F. Trading Journal – Keep Moving Forward',
@@ -427,7 +427,7 @@ function ArticleCTA() {
       <p className="text-sm text-kmf-text-secondary mb-5">
         K.M.F. Trading Journal calculates profit factor, R-multiple, expectancy and more — so you can focus on trading, not spreadsheets.
         <br />
-        <strong style={{ color: '#FFB300' }}>Download free with a 7-day Premium trial.</strong>
+        <strong style={{ color: '#FFB300' }}>Start with a 7-day free trial.</strong>
       </p>
       <a href={PLAY_STORE_URL}
         target="_blank"
@@ -641,7 +641,7 @@ function StickyPlayBanner() {
           }}
         >
           <FaGooglePlay />
-          Download K.M.F. Trading Journal — Free
+          Download K.M.F. Trading Journal — 7 Days Free
         </a>
       </div>
     </div>

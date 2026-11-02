@@ -40,8 +40,8 @@ const de = {
         "tag": "deine Daten bleiben deine"
       },
       {
-        "title": "Kostenlos starten, mit Premium skalieren",
-        "description": "Vollständiges Tagebuch, Lot-Size-Rechner, Checklisten, Cloud-Sync und Historie — komplett kostenlos. Upgrade auf Premium erst, wenn du erweiterte Statistiken und unbegrenzte Trades willst.",
+        "title": "7 Tage gratis, dann deine Wahl",
+        "description": "Teste alle Funktionen 7 Tage kostenlos. Danach wählst du monatlich, jährlich oder lebenslangen Zugang mit einer Einmalzahlung. Dein Journal bleibt deins — jederzeit einsehbar und exportierbar, auch ohne Plan.",
         "tag": "jederzeit kündbar"
       }
     ]
@@ -207,57 +207,27 @@ const de = {
   },
   "pricing": {
     "badge": "Einfache Preise",
-    "heading1": "Kostenlos starten.",
-    "heading2": "Premium zum Dominieren.",
-    "subtitle": "Basis-Journaling ist für immer kostenlos. Teste Premium 7 Tage kostenlos.",
-    "free": {
-      "label": "Kostenlos",
-      "period": "/ für immer",
-      "tagline": "Perfekt zum Starten und Gewohnheiten aufbauen.",
-      "cta": "Kostenlos herunterladen"
-    },
+    "heading1": "Alle Funktionen.",
+    "heading2": "Eine einfache Wahl.",
+    "subtitle": "Starte mit 7 Tagen gratis. Dann zahlst du monatlich, jährlich — oder einmal, für immer.",
     "monthly": {
-      "label": "Premium Monatlich",
+      "label": "Monatlich",
       "period": "/ Monat",
-      "tagline": "Für Trader, die es ernst meinen mit Verbesserung.",
-      "cta": "Premium holen"
+      "tagline": "Starte mit 7 Tagen gratis. Jederzeit kündbar.",
+      "cta": "Gratis testen",
+      "trialBadge": "7 TAGE GRATIS"
     },
     "annual": {
-      "label": "Premium Jährlich",
+      "label": "Jährlich",
       "period": "/ Jahr",
       "tagline": "Gleiche Funktionen, mehr sparen.",
-      "cta": "Premium holen",
+      "cta": "Jahresplan wählen",
       "bestValue": "BESTER WERT",
       "save": "SPARE"
     },
     "promo": "Angebot für Neukunden: 50% Rabatt auf Premium für die ersten 3 Monate!",
-    "footer": "Preise in USD. Sichere Abrechnung über Google Play. Jederzeit kündbar.",
-    "freeFeatures": [
-      "Trade-Erfassung",
-      "15 Trades",
-      "Trade-Historie & Suche",
-      "Win rate & Basis-P/L",
-      "Lot-Size-Rechner",
-      "Pre-Trade-Checkliste",
-      "Trading-Tagebuch",
-      "Cloud-Sync & Backup",
-      "Offline-Zugang",
-      "7 Sprachen"
-    ],
-    "freeMissing": [
-      "Unbegrenzte Trades",
-      "Erweiterte Statistiken",
-      "Wöchentliches Review & Ziele",
-      "Emotionstracking & Tilt-Erkennung",
-      "Trader-Persönlichkeitsprofil",
-      "Erfolge & Gamification",
-      "Smarte Benachrichtigungen",
-      "Screenshot-Upload",
-      "Export & Backup (CSV / JSON / PDF)"
-    ],
+    "footer": "Preise in USD; den genauen Preis in deiner Währung siehst du in der App. Abrechnung über Google Play. Abos verlängern sich bis zur Kündigung — jederzeit kündbar.",
     "premiumFeatures": [
-      "Alles aus dem kostenlosen Plan",
-      "7-tägige kostenlose Testphase",
       "Unbegrenzte Trades",
       "Erweiterte Statistiken",
       "Wöchentliches Review & Ziele",
@@ -272,15 +242,22 @@ const de = {
       "Balance Curve & Drawdown-Chart",
       "R-multiple & Expectancy",
       "Prioritäts-Support"
-    ]
+    ],
+    "lifetime": {
+      "label": "Lebenslang",
+      "period": "einmalig",
+      "tagline": "Einmal zahlen. Alle Funktionen für immer behalten.",
+      "cta": "Lebenslang sichern"
+    },
+    "includesTitle": "Jeder Plan enthält"
   },
   "download": {
     "badge": "Verfügbar im Google Play",
     "heading": "Jetzt herunterladen",
-    "subtitle": "K.M.F. Trading Journal ist im Google Play Store verfügbar. Starte noch heute mit dem Journaling deiner Trades — kostenloser Download mit 7-tägiger Premium-Testphase.",
+    "subtitle": "K.M.F. Trading Journal ist bei Google Play erhältlich. Starte mit 7 Tagen gratis — danach wählst du monatlich, jährlich oder lebenslangen Zugang.",
     "submitBtn": "Im Google Play herunterladen",
     "features": [
-      "Kostenloser Download — 7-tägiges Premium-Trial",
+      "7 Tage gratis, dann dein Plan",
       "Emotionstracking & Psychologie-Tools",
       "Erfolge, XP & Trader-Ränge",
       "Offline-Funktionalität",
@@ -313,15 +290,15 @@ const de = {
       },
       {
         "question": "Ist K.M.F. Trading Journal kostenlos?",
-        "answer": "Ja. Kernfunktionen wie Trade-Erfassung (15 Trades), Historie, Lot-Size-Rechner, Checklisten, Cloud-Sync und Trading-Tagebuch sind kostenlos. Premium schaltet unbegrenzte Trades, erweiterte Statistiken, Emotionstracking, Erfolge und mehr frei. Du kannst Premium 7 Tage kostenlos testen — kündige vor Ablauf und dir wird nichts berechnet."
+        "answer": "Der Download ist kostenlos und jeder neue Nutzer erhält 7 Tage gratis mit vollem Zugriff. Danach brauchst du für neue Trades einen Plan: 5,99 $/Monat, 49,99 $/Jahr oder einmalig 99,99 $ für lebenslangen Zugang (den genauen Preis in deiner Währung zeigt die App). Deine bisherigen Trades bleiben immer deine — jederzeit einsehbar und exportierbar, auch ohne Plan."
       },
       {
         "question": "Was ist die 7-tägige kostenlose Testphase?",
-        "answer": "Jeder neue Nutzer erhält 7 Tage vollen Premium-Zugang kostenlos. Du kannst alle Funktionen erkunden — unbegrenzte Trades, erweiterte Statistiken, Emotionstracking, Persönlichkeitsprofil, Erfolge, Cloud-Sync und Export. Kündige jederzeit vor Ablauf der 7 Tage und dir wird nichts berechnet — du behältst einfach den kostenlosen Zugang. Wenn du nicht kündigst, läuft es als kostenpflichtiges Premium-Abo weiter."
+        "answer": "Die Testphase bietet dir 7 Tage vollen Zugriff im Monatsplan. Kündigst du vor Ablauf in Google Play, zahlst du nichts; dein Journal bleibt einsehbar und exportierbar. Ohne Kündigung läuft sie als Monatsabo weiter."
       },
       {
         "question": "Welche Plattformen unterstützt K.M.F. Trading Journal?",
-        "answer": "K.M.F. Trading Journal ist auf Android-Geräten verfügbar (Android 7.0+). Lade es kostenlos von Google Play herunter."
+        "answer": "K.M.F. Trading Journal ist für Android-Geräte verfügbar (Android 7.0+). Lade es bei Google Play herunter."
       },
       {
         "question": "Wie funktionieren Emotionstracking und Tilt-Erkennung?",
@@ -341,7 +318,7 @@ const de = {
       },
       {
         "question": "Kann ich meine Trading-Daten exportieren?",
-        "answer": "Ja. Alle Nutzer erhalten Cloud-Sync und Backup. Premium-Nutzer können Trade-Daten zusätzlich in JSON-, CSV- und PDF-Formate exportieren."
+        "answer": "Ja, jederzeit und kostenlos: CSV und ein vollständiges Backup (JSON) all deiner Daten. PDF-Berichte sind in jedem Plan enthalten. Dein Journal wird außerdem automatisch in der Cloud gesichert."
       },
       {
         "question": "Hat K.M.F. Trading Journal einen Lot-Size-Rechner?",

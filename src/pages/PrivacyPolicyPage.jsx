@@ -46,7 +46,7 @@ const PrivacyPolicyPage = () => {
         <div style={{ textAlign: 'center', marginBottom: 40 }}>
           <h1 style={{ fontSize: 28, fontWeight: 700, color: '#fff', marginBottom: 8 }}>Privacy Policy</h1>
           <p style={{ fontSize: 14, color: '#4FC3F7', fontWeight: 600 }}>K.M.F. Trading Journal — Website &amp; Mobile App</p>
-          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Last updated: May 26, 2026</p>
+          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Last updated: November 4, 2026</p>
         </div>
 
         <h2 style={styles.h2}>1. Introduction &amp; Scope</h2>
@@ -342,7 +342,7 @@ const PrivacyPolicyPage = () => {
         <p style={styles.text}><span style={styles.pillWeb}>WEB</span> For Website cookies/analytics, click "Reject" in the cookie banner or use "Cookie Preferences" in the footer.</p>
 
         <h3 style={styles.h3}>11.4 Right to Data Portability</h3>
-        <p style={styles.text}>You can export your trading data via the built-in export feature (PDF, and CSV/JSON for Premium users).</p>
+        <p style={styles.text}>You can export your trading data via the built-in export feature — CSV and a full JSON backup are available to all users at any time, and PDF reports are included with every paid plan.</p>
 
         <h3 style={styles.h3}>11.5 Right to Object</h3>
         <p style={styles.text}>You can object to processing for analytics or legitimate-interest-based processing by rejecting cookies (Web) or by discontinuing use and deleting your account (App).</p>
@@ -394,7 +394,7 @@ function PrivacyPolicyRo() {
         <div style={{ textAlign: 'center', marginBottom: 40 }}>
           <h1 style={{ fontSize: 28, fontWeight: 700, color: '#fff', marginBottom: 8 }}>Politică de Confidențialitate</h1>
           <p style={{ fontSize: 14, color: '#4FC3F7', fontWeight: 600 }}>K.M.F. Trading Journal — Site &amp; Aplicație mobilă</p>
-          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Ultima actualizare: 26 mai 2026</p>
+          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Ultima actualizare: 4 noiembrie 2026</p>
         </div>
 
         <h2 style={styles.h2}>1. Introducere și Domeniu de Aplicare</h2>
@@ -690,7 +690,7 @@ function PrivacyPolicyRo() {
         <p style={styles.text}><span style={styles.pillWeb}>WEB</span> Pentru cookie-urile/analiza Site-ului, apasă „Refuz" în banner-ul de cookie-uri sau folosește „Cookie Preferences" din subsol.</p>
 
         <h3 style={styles.h3}>11.4 Dreptul la Portabilitatea Datelor</h3>
-        <p style={styles.text}>Îți poți exporta datele de trading prin funcția de export integrată (PDF, plus CSV/JSON pentru utilizatorii Premium).</p>
+        <p style={styles.text}>Îți poți exporta datele de trading prin funcția de export integrată — CSV și backup complet JSON sunt disponibile oricând pentru toți utilizatorii, iar rapoartele PDF sunt incluse în orice plan plătit.</p>
 
         <h3 style={styles.h3}>11.5 Dreptul de Opoziție</h3>
         <p style={styles.text}>Te poți opune prelucrării pentru analiză sau prelucrării bazate pe interes legitim refuzând cookie-urile (Web) sau încetând folosirea și ștergând contul (App).</p>
@@ -742,7 +742,7 @@ function PrivacyPolicyDe() {
         <div style={{ textAlign: 'center', marginBottom: 40 }}>
           <h1 style={{ fontSize: 28, fontWeight: 700, color: '#fff', marginBottom: 8 }}>Datenschutzerklärung</h1>
           <p style={{ fontSize: 14, color: '#4FC3F7', fontWeight: 600 }}>K.M.F. Trading Journal — Website &amp; mobile App</p>
-          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Zuletzt aktualisiert: 26. Mai 2026</p>
+          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Zuletzt aktualisiert: 4. November 2026</p>
         </div>
 
         <h2 style={styles.h2}>1. Einführung &amp; Geltungsbereich</h2>
@@ -1038,7 +1038,7 @@ function PrivacyPolicyDe() {
         <p style={styles.text}><span style={styles.pillWeb}>WEB</span> Für Website-Cookies/-Analyse klicke im Cookie-Banner auf „Ablehnen" oder nutze „Cookie-Einstellungen" im Footer.</p>
 
         <h3 style={styles.h3}>11.4 Recht auf Datenübertragbarkeit</h3>
-        <p style={styles.text}>Du kannst deine Trading-Daten über die integrierte Exportfunktion exportieren (PDF sowie CSV/JSON für Premium-Nutzer).</p>
+        <p style={styles.text}>Du kannst deine Trading-Daten über die integrierte Exportfunktion exportieren — CSV und ein vollständiges JSON-Backup stehen allen Nutzern jederzeit zur Verfügung, PDF-Berichte sind in jedem bezahlten Plan enthalten.</p>
 
         <h3 style={styles.h3}>11.5 Widerspruchsrecht</h3>
         <p style={styles.text}>Du kannst der Verarbeitung zu Analysezwecken oder der auf berechtigtem Interesse beruhenden Verarbeitung widersprechen, indem du Cookies ablehnst (Web) oder die Nutzung einstellst und dein Konto löschst (App).</p>
@@ -1090,7 +1090,7 @@ function PrivacyPolicyFr() {
         <div style={{ textAlign: 'center', marginBottom: 40 }}>
           <h1 style={{ fontSize: 28, fontWeight: 700, color: '#fff', marginBottom: 8 }}>Politique de confidentialité</h1>
           <p style={{ fontSize: 14, color: '#4FC3F7', fontWeight: 600 }}>K.M.F. Trading Journal — Site web &amp; application mobile</p>
-          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Dernière mise à jour : 26 mai 2026</p>
+          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Dernière mise à jour : 4 novembre 2026</p>
         </div>
 
         <h2 style={styles.h2}>1. Introduction &amp; champ d'application</h2>
@@ -1386,7 +1386,7 @@ function PrivacyPolicyFr() {
         <p style={styles.text}><span style={styles.pillWeb}>WEB</span> Pour les cookies/l'analyse du Site, cliquez sur « Refuser » dans la bannière de cookies ou utilisez « Préférences de cookies » dans le pied de page.</p>
 
         <h3 style={styles.h3}>11.4 Droit à la portabilité des données</h3>
-        <p style={styles.text}>Vous pouvez exporter vos données de trading via la fonction d'export intégrée (PDF, et CSV/JSON pour les utilisateurs Premium).</p>
+        <p style={styles.text}>Vous pouvez exporter vos données de trading via la fonction d'export intégrée — le CSV et la sauvegarde complète JSON sont disponibles pour tous les utilisateurs à tout moment, et les rapports PDF sont inclus dans chaque offre payante.</p>
 
         <h3 style={styles.h3}>11.5 Droit d'opposition</h3>
         <p style={styles.text}>Vous pouvez vous opposer au traitement à des fins d'analyse ou au traitement fondé sur l'intérêt légitime en refusant les cookies (Web) ou en cessant d'utiliser l'application et en supprimant votre compte (App).</p>
@@ -1438,7 +1438,7 @@ function PrivacyPolicyRu() {
         <div style={{ textAlign: 'center', marginBottom: 40 }}>
           <h1 style={{ fontSize: 28, fontWeight: 700, color: '#fff', marginBottom: 8 }}>Политика конфиденциальности</h1>
           <p style={{ fontSize: 14, color: '#4FC3F7', fontWeight: 600 }}>K.M.F. Trading Journal — сайт и мобильное приложение</p>
-          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Последнее обновление: 26 мая 2026 г.</p>
+          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Последнее обновление: 4 ноября 2026 г.</p>
         </div>
 
         <h2 style={styles.h2}>1. Введение и сфера действия</h2>
@@ -1734,7 +1734,7 @@ function PrivacyPolicyRu() {
         <p style={styles.text}><span style={styles.pillWeb}>WEB</span> По cookie/аналитике Сайта нажмите «Отклонить» в баннере cookie или используйте «Настройки cookie» в подвале.</p>
 
         <h3 style={styles.h3}>11.4 Право на переносимость данных</h3>
-        <p style={styles.text}>Вы можете экспортировать свои торговые данные через встроенную функцию экспорта (PDF, а также CSV/JSON для Premium-пользователей).</p>
+        <p style={styles.text}>Вы можете экспортировать свои торговые данные через встроенную функцию экспорта — CSV и полная резервная копия JSON доступны всем пользователям в любое время, а PDF-отчёты входят в любой платный план.</p>
 
         <h3 style={styles.h3}>11.5 Право на возражение</h3>
         <p style={styles.text}>Вы можете возразить против обработки в целях аналитики или обработки на основании законного интереса, отклонив cookie (Web) или прекратив использование и удалив аккаунт (App).</p>

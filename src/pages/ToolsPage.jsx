@@ -37,7 +37,7 @@ const T = {
     },
     ctaTitle: 'These tools answer one question at a time.',
     ctaP: 'The K.M.F. app answers them continuously — from your real trades. Position sizing, risk, statistics and behavioral patterns, tracked automatically as you journal.',
-    ctaBtn: 'Get the free app →',
+    ctaBtn: 'Try the app free for 7 days →',
   },
   ro: {
     pageTitle: 'Instrumente Gratuite de Trading — Calculatoare, Checklist-uri & Teste | K.M.F.',
@@ -56,7 +56,7 @@ const T = {
     },
     ctaTitle: 'Aceste instrumente răspund la o întrebare pe rând.',
     ctaP: 'Aplicația K.M.F. răspunde la ele continuu — din trade-urile tale reale. Position sizing, risc, statistici și pattern-uri comportamentale, urmărite automat pe măsură ce jurnalizezi.',
-    ctaBtn: 'Ia aplicația gratuită →',
+    ctaBtn: 'Încearcă aplicația 7 zile gratuit →',
   },
   de: {
     pageTitle: 'Kostenlose Trading-Tools — Rechner, Checklisten & Tests | K.M.F.',
@@ -75,7 +75,7 @@ const T = {
     },
     ctaTitle: 'Diese Tools beantworten eine Frage nach der anderen.',
     ctaP: 'Die K.M.F.-App beantwortet sie fortlaufend — aus deinen echten Trades. Positionsgrößen, Risiko, Statistik und Verhaltensmuster, automatisch erfasst, während du journalisierst.',
-    ctaBtn: 'Hol dir die kostenlose App →',
+    ctaBtn: 'App 7 Tage gratis testen →',
   },
   fr: {
     pageTitle: 'Outils de Trading Gratuits — Calculatrices, Checklists & Tests | K.M.F.',
@@ -94,7 +94,7 @@ const T = {
     },
     ctaTitle: 'Ces outils répondent à une question à la fois.',
     ctaP: 'L\'application K.M.F. y répond en continu — à partir de tes trades réels. Taille de position, risque, statistiques et schémas comportementaux, suivis automatiquement à mesure que tu journalises.',
-    ctaBtn: 'Obtiens l\'appli gratuite →',
+    ctaBtn: 'Essaie l\'appli 7 jours gratuits →',
   },
   ru: {
     pageTitle: 'Бесплатные торговые инструменты — калькуляторы, чек-листы и тесты | K.M.F.',
@@ -113,7 +113,7 @@ const T = {
     },
     ctaTitle: 'Эти инструменты отвечают на один вопрос за раз.',
     ctaP: 'Приложение K.M.F. отвечает на них постоянно — на основе ваших реальных сделок. Размер позиции, риск, статистика и поведенческие паттерны отслеживаются автоматически, пока вы ведёте журнал.',
-    ctaBtn: 'Получить бесплатное приложение →',
+    ctaBtn: 'Попробовать приложение 7 дней бесплатно →',
   },
   ja: {
     pageTitle: '無料トレーディングツール — 計算ツール・チェックリスト・診断 | K.M.F.',
@@ -132,7 +132,7 @@ const T = {
     },
     ctaTitle: 'これらのツールは一度に一つの疑問に答えます。',
     ctaP: 'K.M.F.アプリはそれらに継続的に答えます — あなたの実際のトレードから。ポジションサイズ、リスク、統計、行動パターンを、記録するだけで自動的に追跡します。',
-    ctaBtn: '無料アプリを入手 →',
+    ctaBtn: 'アプリを7日間無料で試す →',
   },
   zh: {
     pageTitle: '免费交易工具 — 计算器、清单与测试 | K.M.F.',
@@ -151,7 +151,7 @@ const T = {
     },
     ctaTitle: '这些工具一次回答一个问题。',
     ctaP: 'K.M.F. 应用持续回答它们 — 基于你的真实交易。仓位、风险、统计和行为模式，在你记录时自动追踪。',
-    ctaBtn: '获取免费应用 →',
+    ctaBtn: '免费试用应用7天 →',
   },
 };
 

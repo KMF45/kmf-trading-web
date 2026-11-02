@@ -60,7 +60,7 @@ const EN_UI = {
   manualHint: 'Tap the link to select it, then copy.',
   ctaTitle: <>This is your <em>self-image</em>. Want your <span className="text-kmf-accent">real</span> profile?</>,
   ctaP: 'The K.M.F. app computes your true archetype automatically from your actual trades — discipline, emotions, hold-times and disposition effect. No guessing.',
-  ctaBtn: 'Get the free app →',
+  ctaBtn: 'Try the app free for 7 days →',
   resultPrivacy: '🔒 This result lives only in your browser. We don\'t collect, send, or store your answers anywhere. Hit “Retake” to erase it.',
   faqHeading: 'Frequently asked',
   archetypesHeading: 'The 9 trader archetypes',

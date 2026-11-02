@@ -46,7 +46,7 @@ const TermsOfServicePage = () => {
         <div style={{ textAlign: 'center', marginBottom: 40 }}>
           <h1 style={{ fontSize: 28, fontWeight: 700, color: '#fff', marginBottom: 8 }}>Terms of Service</h1>
           <p style={{ fontSize: 14, color: '#4FC3F7', fontWeight: 600 }}>K.M.F. Trading Journal — Website &amp; Mobile App</p>
-          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Last updated: May 26, 2026</p>
+          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Last updated: November 4, 2026</p>
         </div>
 
         <p style={styles.text}>
@@ -146,8 +146,10 @@ const TermsOfServicePage = () => {
         </p>
 
         <h2 style={styles.h2}>6. Subscriptions and Payments <span style={styles.pillApp}>APP</span></h2>
-        <p style={styles.text}>The App offers both free features and Premium features available through subscription.</p>
+        <p style={styles.text}>New users get a 7-day free trial with full access (on the monthly plan). After that, adding new trades requires a paid plan: a monthly or yearly subscription, or a one-time lifetime purchase. Without an active plan, you can still view and export your existing data.</p>
         <ul style={styles.ul}>
+          <li style={styles.li}>If you cancel the trial in Google Play before it ends, you will not be charged</li>
+          <li style={styles.li}>Lifetime access is a one-time purchase with no renewal</li>
           <li style={styles.li}>Subscriptions are billed through Google Play</li>
           <li style={styles.li}>Subscriptions automatically renew unless canceled</li>
           <li style={styles.li}>You can cancel anytime through Google Play settings</li>
@@ -264,7 +266,7 @@ function TermsOfServiceRo() {
         <div style={{ textAlign: 'center', marginBottom: 40 }}>
           <h1 style={{ fontSize: 28, fontWeight: 700, color: '#fff', marginBottom: 8 }}>Termeni și Condiții</h1>
           <p style={{ fontSize: 14, color: '#4FC3F7', fontWeight: 600 }}>K.M.F. Trading Journal — Site &amp; Aplicație mobilă</p>
-          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Ultima actualizare: 26 mai 2026</p>
+          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Ultima actualizare: 4 noiembrie 2026</p>
         </div>
 
         <p style={styles.text}>
@@ -364,8 +366,10 @@ function TermsOfServiceRo() {
         </p>
 
         <h2 style={styles.h2}>6. Abonamente și Plăți <span style={styles.pillApp}>APP</span></h2>
-        <p style={styles.text}>Aplicația oferă atât funcții gratuite, cât și funcții Premium disponibile prin abonament.</p>
+        <p style={styles.text}>Utilizatorii noi primesc 7 zile gratuite cu acces complet (pe planul lunar). După aceea, adăugarea de trade-uri noi necesită un plan plătit: abonament lunar sau anual, ori o plată unică pentru acces pe viață. Fără un plan activ, îți poți vedea și exporta în continuare datele existente.</p>
         <ul style={styles.ul}>
+          <li style={styles.li}>Dacă anulezi perioada de probă din Google Play înainte să se termine, nu plătești nimic</li>
+          <li style={styles.li}>Accesul pe viață este o plată unică, fără reînnoire</li>
           <li style={styles.li}>Abonamentele sunt facturate prin Google Play</li>
           <li style={styles.li}>Abonamentele se reînnoiesc automat dacă nu sunt anulate</li>
           <li style={styles.li}>Poți anula oricând din setările Google Play</li>
@@ -482,7 +486,7 @@ function TermsOfServiceDe() {
         <div style={{ textAlign: 'center', marginBottom: 40 }}>
           <h1 style={{ fontSize: 28, fontWeight: 700, color: '#fff', marginBottom: 8 }}>Nutzungsbedingungen</h1>
           <p style={{ fontSize: 14, color: '#4FC3F7', fontWeight: 600 }}>K.M.F. Trading Journal — Website &amp; mobile App</p>
-          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Zuletzt aktualisiert: 26. Mai 2026</p>
+          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Zuletzt aktualisiert: 4. November 2026</p>
         </div>
 
         <p style={styles.text}>
@@ -582,8 +586,10 @@ function TermsOfServiceDe() {
         </p>
 
         <h2 style={styles.h2}>6. Abonnements und Zahlungen <span style={styles.pillApp}>APP</span></h2>
-        <p style={styles.text}>Die App bietet sowohl kostenlose Funktionen als auch Premium-Funktionen, die per Abonnement verfügbar sind.</p>
+        <p style={styles.text}>Neue Nutzer erhalten eine 7-tägige kostenlose Testphase mit vollem Zugriff (im Monatsplan). Danach ist für neue Trades ein kostenpflichtiger Plan erforderlich: ein Monats- oder Jahresabo oder ein einmaliger Kauf für lebenslangen Zugang. Ohne aktiven Plan kannst du deine vorhandenen Daten weiterhin ansehen und exportieren.</p>
         <ul style={styles.ul}>
+          <li style={styles.li}>Wenn du die Testphase vor Ablauf in Google Play kündigst, wird dir nichts berechnet</li>
+          <li style={styles.li}>Lebenslanger Zugang ist ein Einmalkauf ohne Verlängerung</li>
           <li style={styles.li}>Abonnements werden über Google Play abgerechnet</li>
           <li style={styles.li}>Abonnements verlängern sich automatisch, sofern sie nicht gekündigt werden</li>
           <li style={styles.li}>Du kannst jederzeit über die Google-Play-Einstellungen kündigen</li>
@@ -700,7 +706,7 @@ function TermsOfServiceFr() {
         <div style={{ textAlign: 'center', marginBottom: 40 }}>
           <h1 style={{ fontSize: 28, fontWeight: 700, color: '#fff', marginBottom: 8 }}>Conditions d'utilisation</h1>
           <p style={{ fontSize: 14, color: '#4FC3F7', fontWeight: 600 }}>K.M.F. Trading Journal — Site web &amp; application mobile</p>
-          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Dernière mise à jour : 26 mai 2026</p>
+          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Dernière mise à jour : 4 novembre 2026</p>
         </div>
 
         <p style={styles.text}>
@@ -800,8 +806,10 @@ function TermsOfServiceFr() {
         </p>
 
         <h2 style={styles.h2}>6. Abonnements et paiements <span style={styles.pillApp}>APP</span></h2>
-        <p style={styles.text}>L'Application propose à la fois des fonctionnalités gratuites et des fonctionnalités Premium disponibles par abonnement.</p>
+        <p style={styles.text}>Les nouveaux utilisateurs bénéficient d'un essai gratuit de 7 jours avec un accès complet (sur l'offre mensuelle). Ensuite, l'ajout de nouveaux trades nécessite une offre payante : un abonnement mensuel ou annuel, ou un achat unique pour un accès à vie. Sans offre active, vous pouvez toujours consulter et exporter vos données existantes.</p>
         <ul style={styles.ul}>
+          <li style={styles.li}>Si vous résiliez l'essai dans Google Play avant sa fin, vous ne serez pas facturé</li>
+          <li style={styles.li}>L'accès à vie est un achat unique, sans renouvellement</li>
           <li style={styles.li}>Les abonnements sont facturés via Google Play</li>
           <li style={styles.li}>Les abonnements se renouvellent automatiquement sauf annulation</li>
           <li style={styles.li}>Vous pouvez annuler à tout moment dans les réglages Google Play</li>
@@ -918,7 +926,7 @@ function TermsOfServiceRu() {
         <div style={{ textAlign: 'center', marginBottom: 40 }}>
           <h1 style={{ fontSize: 28, fontWeight: 700, color: '#fff', marginBottom: 8 }}>Условия использования</h1>
           <p style={{ fontSize: 14, color: '#4FC3F7', fontWeight: 600 }}>K.M.F. Trading Journal — сайт и мобильное приложение</p>
-          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Последнее обновление: 26 мая 2026 г.</p>
+          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Последнее обновление: 4 ноября 2026 г.</p>
         </div>
 
         <p style={styles.text}>
@@ -1018,8 +1026,10 @@ function TermsOfServiceRu() {
         </p>
 
         <h2 style={styles.h2}>6. Подписки и платежи <span style={styles.pillApp}>APP</span></h2>
-        <p style={styles.text}>Приложение предлагает как бесплатные функции, так и Premium-функции, доступные по подписке.</p>
+        <p style={styles.text}>Новые пользователи получают 7-дневный бесплатный пробный период с полным доступом (на месячном плане). После этого для добавления новых сделок нужен платный план: месячная или годовая подписка либо разовая покупка доступа навсегда. Без активного плана вы по-прежнему можете просматривать и экспортировать свои данные.</p>
         <ul style={styles.ul}>
+          <li style={styles.li}>Если отменить пробный период в Google Play до его окончания, плата не взимается</li>
+          <li style={styles.li}>Доступ навсегда — разовая покупка без продления</li>
           <li style={styles.li}>Подписки оплачиваются через Google Play</li>
           <li style={styles.li}>Подписки продлеваются автоматически, если не отменены</li>
           <li style={styles.li}>Вы можете отменить подписку в любой момент в настройках Google Play</li>

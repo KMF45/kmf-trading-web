@@ -40,9 +40,9 @@ const ro = {
         "tag": "datele tale rămân ale tale"
       },
       {
-        "title": "Gratuit la început, Premium pentru creștere",
-        "description": "Jurnalizare completă, lot calculator, checklist-uri, cloud sync și istoric — complet gratuit. Treci la Premium doar când vrei statistici avansate și trade-uri nelimitate.",
-        "tag": "anulează oricând"
+        "title": "7 zile gratuit, apoi alegi tu",
+        "description": "Încerci toate funcțiile gratuit 7 zile. Apoi alegi abonament lunar, anual sau acces pe viață cu o singură plată. Jurnalul rămâne al tău — îl poți vedea și exporta oricând, chiar și fără plan.",
+        "tag": "anulezi oricând"
       }
     ]
   },
@@ -207,57 +207,27 @@ const ro = {
   },
   "pricing": {
     "badge": "Prețuri simple",
-    "heading1": "Gratuit la început.",
-    "heading2": "Premium pentru dominare.",
-    "subtitle": "Jurnalizarea de bază e gratuită pentru totdeauna. Încearcă Premium gratuit timp de 7 zile.",
-    "free": {
-      "label": "Gratuit",
-      "period": "/ pentru totdeauna",
-      "tagline": "Perfect pentru a începe și a-ți forma obiceiul.",
-      "cta": "Descarcă gratuit"
-    },
+    "heading1": "Toate funcțiile.",
+    "heading2": "O alegere simplă.",
+    "subtitle": "Începi cu 7 zile gratuite. Apoi plătești lunar, anual — sau o singură dată, pe viață.",
     "monthly": {
-      "label": "Premium lunar",
+      "label": "Lunar",
       "period": "/ lună",
-      "tagline": "Pentru traderii serioși în privința îmbunătățirii.",
-      "cta": "Obține Premium"
+      "tagline": "Începi cu 7 zile gratuite. Anulezi oricând.",
+      "cta": "Începe gratuit",
+      "trialBadge": "7 ZILE GRATUIT"
     },
     "annual": {
-      "label": "Premium anual",
+      "label": "Anual",
       "period": "/ an",
       "tagline": "Aceleași funcționalități, economii mai mari.",
-      "cta": "Obține Premium",
+      "cta": "Alege anual",
       "bestValue": "CEL MAI BUN PREȚ",
       "save": "ECONOMISEȘTI"
     },
     "promo": "Ofertă pentru utilizatori noi: 50% reducere la Premium pentru primele 3 luni!",
-    "footer": "Prețurile sunt afișate în USD. Plata se face securizat prin Google Play. Poți anula oricând.",
-    "freeFeatures": [
-      "Înregistrare trade-uri",
-      "15 trade-uri",
-      "Istoric trade-uri și căutare",
-      "Win rate și P/L de bază",
-      "Lot size calculator",
-      "Checklist pre-trade",
-      "Jurnal de trading",
-      "Cloud sync și backup",
-      "Acces offline",
-      "7 limbi"
-    ],
-    "freeMissing": [
-      "Trade-uri nelimitate",
-      "Statistici avansate",
-      "Evaluare săptămânală și obiective",
-      "Emotion tracking și tilt detection",
-      "Profilul de personalitate al traderului",
-      "Realizări și gamification",
-      "Notificări inteligente",
-      "Încărcare capturi de ecran",
-      "Export și backup (CSV / JSON / PDF)"
-    ],
+    "footer": "Prețuri în USD; prețul exact, în moneda ta, îl vezi în aplicație. Plata se face prin Google Play. Abonamentele se reînnoiesc până le anulezi — poți anula oricând.",
     "premiumFeatures": [
-      "Tot ce e în varianta gratuită",
-      "Perioadă de probă gratuită de 7 zile",
       "Trade-uri nelimitate",
       "Statistici avansate",
       "Evaluare săptămânală și obiective",
@@ -272,15 +242,22 @@ const ro = {
       "Balance curve și grafic drawdown",
       "R-multiple și Expectancy",
       "Suport prioritar"
-    ]
+    ],
+    "lifetime": {
+      "label": "Pe viață",
+      "period": "o singură plată",
+      "tagline": "Plătești o dată. Păstrezi toate funcțiile pentru totdeauna.",
+      "cta": "Ia acces pe viață"
+    },
+    "includesTitle": "Toate planurile includ"
   },
   "download": {
     "badge": "Disponibil pe Google Play",
     "heading": "Descarcă acum",
-    "subtitle": "K.M.F. Trading Journal este disponibil pe Google Play. Începe să jurnalizezi trade-urile astăzi — descărcare gratuită cu 7 zile trial Premium.",
+    "subtitle": "K.M.F. Trading Journal este disponibil pe Google Play. Începi cu 7 zile gratuite — apoi alegi lunar, anual sau acces pe viață.",
     "submitBtn": "Descarcă de pe Google Play",
     "features": [
-      "Descărcare gratuită — 7 zile Premium de probă",
+      "7 zile gratuite, apoi alegi planul",
       "Emotion tracking și instrumente de psihologie",
       "Realizări, XP și niveluri de trader",
       "Funcționalitate offline",
@@ -313,15 +290,15 @@ const ro = {
       },
       {
         "question": "Este K.M.F. Trading Journal gratuit?",
-        "answer": "Da. Funcțiile de bază precum înregistrarea trade-urilor (15 trade-uri), istoricul, lot calculator, checklist-urile, cloud sync și jurnalul de trading sunt gratuite. Premium deblochează trade-uri nelimitate, statistici avansate, emotion tracking, realizări și altele. Poți încerca Premium gratuit timp de 7 zile — anulează înainte să expire și nu ți se ia niciun ban."
+        "answer": "Descărcarea e gratuită și fiecare utilizator nou primește 7 zile gratuite cu acces complet. După aceea, pentru a adăuga trade-uri noi ai nevoie de un plan: $5.99/lună, $49.99/an sau $99.99 o singură dată pentru acces pe viață (prețul exact, în moneda ta, apare în aplicație). Trade-urile tale rămân mereu ale tale — le poți vedea și exporta oricând, chiar și fără plan."
       },
       {
         "question": "Ce este perioada de probă gratuită de 7 zile?",
-        "answer": "Fiecare utilizator nou primește 7 zile de acces Premium complet, gratuit. Poți explora toate funcționalitățile — trade-uri nelimitate, statistici avansate, emotion tracking, profilul de personalitate, realizări, cloud sync și export. Anulează oricând înainte să expire cele 7 zile și nu ți se ia niciun ban — păstrezi pur și simplu accesul gratuit. Dacă nu anulezi, continuă ca abonament Premium plătit."
+        "answer": "Perioada de probă îți dă 7 zile de acces complet pe planul lunar. Dacă anulezi din Google Play înainte să se termine, nu plătești nimic, iar jurnalul rămâne vizibil și exportabil. Dacă nu anulezi, continuă ca abonament lunar."
       },
       {
         "question": "Pe ce platforme este disponibil K.M.F. Trading Journal?",
-        "answer": "K.M.F. Trading Journal este disponibil pe dispozitive Android (Android 7.0+). Descarcă-l gratuit din Google Play."
+        "answer": "K.M.F. Trading Journal este disponibil pe dispozitive Android (Android 7.0+). Îl descarci din Google Play."
       },
       {
         "question": "Cum funcționează emotion tracking și tilt detection?",
@@ -341,7 +318,7 @@ const ro = {
       },
       {
         "question": "Pot exporta datele de trading?",
-        "answer": "Da. Toți utilizatorii beneficiază de cloud sync și backup. Utilizatorii Premium pot exporta și datele de trade în format JSON, CSV și PDF."
+        "answer": "Da, oricând și gratuit: CSV și backup complet (JSON) cu toate datele tale. Rapoartele PDF sunt incluse în orice plan. Jurnalul are și backup automat în cloud."
       },
       {
         "question": "Are K.M.F. Trading Journal un lot size calculator?",

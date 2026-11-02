@@ -40,9 +40,9 @@ const zh = {
         "tag": "你的数据归你所有"
       },
       {
-        "title": "免费起步，Premium 进阶",
-        "description": "完整的日志功能、lot size 计算器、检查清单、云同步和历史记录——完全免费。只在需要高级统计和无限交易时升级 Premium。",
-        "tag": "随时可取消"
+        "title": "7天免费，之后由你选择",
+        "description": "免费体验全部功能7天。之后可选择月度、年度订阅，或一次性付款获得终身访问。你的日志始终属于你——即使没有订阅，也可随时查看和导出。",
+        "tag": "可随时取消"
       }
     ]
   },
@@ -207,57 +207,27 @@ const zh = {
   },
   "pricing": {
     "badge": "简单定价",
-    "heading1": "免费起步。",
-    "heading2": "Premium 制胜。",
-    "subtitle": "基础日志功能永久免费。Premium 可免费试用 7 天。",
-    "free": {
-      "label": "免费",
-      "period": "/ 永久",
-      "tagline": "完美的起步，养成记录习惯。",
-      "cta": "免费下载"
-    },
+    "heading1": "全部功能。",
+    "heading2": "简单选择。",
+    "subtitle": "先享7天免费试用。之后按月、按年付费——或一次付费，终身使用。",
     "monthly": {
-      "label": "Premium 月付",
+      "label": "月度",
       "period": "/ 月",
-      "tagline": "为认真追求进步的交易者。",
-      "cta": "获取 Premium"
+      "tagline": "先免费7天，可随时取消。",
+      "cta": "免费试用",
+      "trialBadge": "7天免费"
     },
     "annual": {
-      "label": "Premium 年付",
+      "label": "年度",
       "period": "/ 年",
       "tagline": "同样的功能，更大的优惠。",
-      "cta": "获取 Premium",
+      "cta": "选择年度",
       "bestValue": "最超值",
       "save": "节省"
     },
     "promo": "新用户优惠：前 3 个月 Premium 享 5 折！",
-    "footer": "价格以美元显示。通过 Google Play 安全结算。随时可取消。",
-    "freeFeatures": [
-      "交易记录",
-      "15 笔交易",
-      "交易历史与搜索",
-      "Win rate 与基础 P/L",
-      "Lot size 计算器",
-      "交易前检查清单",
-      "交易日记",
-      "云同步与备份",
-      "离线使用",
-      "7 种语言"
-    ],
-    "freeMissing": [
-      "无限交易",
-      "高级统计",
-      "每周复盘与目标",
-      "情绪追踪与 tilt 检测",
-      "交易者性格画像",
-      "成就与游戏化",
-      "智能通知",
-      "截图上传",
-      "导出与备份 (CSV / JSON / PDF)"
-    ],
+    "footer": "价格以美元显示；以你当地货币计的准确价格可在应用中查看。通过 Google Play 付款。订阅会自动续订直至取消——可随时取消。",
     "premiumFeatures": [
-      "包含免费版全部功能",
-      "7 天免费试用",
       "无限交易",
       "高级统计",
       "每周复盘与目标",
@@ -272,15 +242,22 @@ const zh = {
       "Balance curve 与 drawdown 图表",
       "R-multiple 与 Expectancy",
       "优先支持"
-    ]
+    ],
+    "lifetime": {
+      "label": "终身",
+      "period": "一次性付款",
+      "tagline": "一次付费，永久拥有全部功能。",
+      "cta": "获取终身访问"
+    },
+    "includesTitle": "每个方案都包含"
   },
   "download": {
     "badge": "已上线 Google Play",
     "heading": "立即下载",
-    "subtitle": "K.M.F. Trading Journal 已在 Google Play 上线。今天就开始记录你的交易 — 免费下载，附带 7 天 Premium 试用。",
+    "subtitle": "K.M.F. Trading Journal 已在 Google Play 上架。先享7天免费试用——之后可选择月度、年度或终身访问。",
     "submitBtn": "在 Google Play 下载",
     "features": [
-      "免费下载 — 7 天 Premium 试用",
+      "7天免费，之后自选方案",
       "情绪追踪与心理工具",
       "成就、XP 与交易者等级",
       "离线功能",
@@ -313,15 +290,15 @@ const zh = {
       },
       {
         "question": "K.M.F. Trading Journal 免费吗？",
-        "answer": "是的。交易记录（15 笔）、历史、lot size 计算器、检查清单和交易日记等核心功能免费。Premium 解锁无限交易、高级统计、云同步、情绪追踪、成就等更多功能。你可以免费试用 Premium 7 天——在试用结束前取消即不会扣费。"
+        "answer": "下载免费，每位新用户可享受7天完整功能免费试用。之后，添加新交易需要订阅方案：每月 $5.99、每年 $49.99，或一次性 $99.99 获得终身访问（以你当地货币计的准确价格显示在应用中）。你现有的交易始终属于你——即使没有方案，也可随时查看和导出。"
       },
       {
         "question": "什么是 7 天免费试用？",
-        "answer": "每位新用户都可免费获得 7 天完整 Premium 使用权。你可以体验所有功能——无限交易、高级统计、情绪追踪、性格画像、成就、云同步和导出。在 7 天结束前随时取消即不会扣费——你将继续使用免费版。若不取消，将作为付费 Premium 订阅继续。"
+        "answer": "免费试用为你提供月度方案7天的完整访问。在结束前通过 Google Play 取消即不收取任何费用，你的日志仍可查看和导出。如未取消，将自动转为月度订阅。"
       },
       {
         "question": "K.M.F. Trading Journal 支持哪些平台？",
-        "answer": "K.M.F. Trading Journal 可在 Android 设备（Android 7.0+）上使用。从 Google Play 免费下载。"
+        "answer": "K.M.F. Trading Journal 适用于 Android 设备（Android 7.0 及以上）。请从 Google Play 下载。"
       },
       {
         "question": "情绪追踪和 tilt 检测是如何工作的？",
@@ -341,7 +318,7 @@ const zh = {
       },
       {
         "question": "我可以导出交易数据吗？",
-        "answer": "可以。所有用户均可使用云同步与备份。Premium 用户还可以将交易数据导出为 JSON、CSV 和 PDF 格式。"
+        "answer": "可以，随时免费导出：CSV 和全部数据的完整备份（JSON）。PDF 报告包含在每个方案中。你的日志也会自动备份到云端。"
       },
       {
         "question": "K.M.F. Trading Journal 有 lot size 计算器吗？",
