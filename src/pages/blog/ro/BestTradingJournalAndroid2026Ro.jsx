@@ -9,8 +9,8 @@ const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.kmf.tr
 
 const SITE = 'https://kmfjournal.com';
 const SLUG = 'best-free-trading-journal-app-android-2026';
-const PAGE_TITLE = 'Cea Mai Bună Aplicație Gratuită de Trading Journal pentru Android în 2026 | K.M.F.';
-const PAGE_DESC = 'Cauți cea mai bună aplicație gratuită de trading journal pentru Android în 2026? Compară K.M.F., TraderSync, Tradervue și Edgewonk — funcții, prețuri și care e cea mai bună pentru traderii de forex, acțiuni și crypto.';
+const PAGE_TITLE = 'Cea Mai Bună Aplicație de Trading Journal pentru Android în 2026 | K.M.F.';
+const PAGE_DESC = 'Cauți cea mai bună aplicație de trading journal pentru Android în 2026? Compară K.M.F., TraderSync, Tradervue și Edgewonk — funcții, prețuri și care e cea mai bună pentru traderii de forex, acțiuni și crypto.';
 const PAGE_URL = `${SITE}/blog/ro/${SLUG}`;
 const OG_IMAGE = `${SITE}/blog/og/ro-${SLUG}.png`;
 
@@ -89,7 +89,7 @@ export default function BestTradingJournalAndroid2026Ro() {
     injectLd('ld-article', {
       '@context': 'https://schema.org',
       '@type': 'Article',
-      headline: 'Cea Mai Bună Aplicație Gratuită de Trading Journal pentru Android în 2026',
+      headline: 'Cea Mai Bună Aplicație de Trading Journal pentru Android în 2026',
       description: PAGE_DESC,
       datePublished: '2026-02-20',
       dateModified: '2026-02-27',
@@ -106,7 +106,7 @@ export default function BestTradingJournalAndroid2026Ro() {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Acasă', item: `${SITE}/` },
         { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE}/blog` },
-        { '@type': 'ListItem', position: 3, name: 'Cea Mai Bună Aplicație Gratuită de Trading Journal pentru Android 2026', item: PAGE_URL },
+        { '@type': 'ListItem', position: 3, name: 'Cea Mai Bună Aplicație de Trading Journal pentru Android 2026', item: PAGE_URL },
       ],
     });
 
@@ -114,8 +114,8 @@ export default function BestTradingJournalAndroid2026Ro() {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
       mainEntity: [
-        { '@type': 'Question', name: 'Care e cea mai bună aplicație gratuită de trading journal pentru Android?', acceptedAnswer: { '@type': 'Answer', text: 'K.M.F. Trading Journal e cel mai bun trading journal gratuit pentru Android în 2026, oferind tracking emoțional, calculatoare de risc, realizări și suport offline — toate gratuit, cu un plan Premium opțional.' } },
-        { '@type': 'Question', name: 'K.M.F. Trading Journal e cu adevărat gratuit?', acceptedAnswer: { '@type': 'Answer', text: 'Da. K.M.F. oferă un plan gratuit cu 15 trade-uri, statistici de bază, calculatoare de risc și sincronizare în cloud. Premium adaugă trade-uri nelimitate, analiză avansată și unelte de psihologie comportamentală.' } },
+        { '@type': 'Question', name: 'Care e cea mai bună aplicație de trading journal pentru Android?', acceptedAnswer: { '@type': 'Answer', text: 'Pentru traderii care își țin jurnalul pe telefon, K.M.F. Trading Journal e cea mai solidă opțiune de Android în 2026: aplicație nativă cu emotion tracking, tilt detection, calculatoare de risc, achievements și funcționare offline. Începi cu 7 zile gratuite, apoi $5.99/lună, $49.99/an sau $99.99 o singură dată pentru acces pe viață.' } },
+        { '@type': 'Question', name: 'K.M.F. Trading Journal e gratuit?', acceptedAnswer: { '@type': 'Answer', text: 'Descărcarea e gratuită și fiecare utilizator nou primește 7 zile gratuite cu acces complet. După aceea, pentru trade-uri noi ai nevoie de un plan: $5.99/lună, $49.99/an sau $99.99 o singură dată pentru acces pe viață. Trade-urile tale rămân mereu ale tale — le poți vedea și exporta oricând, chiar și fără plan.' } },
         { '@type': 'Question', name: 'Care aplicație de trading journal e cea mai bună pentru traderii de forex?', acceptedAnswer: { '@type': 'Answer', text: 'K.M.F. Trading Journal e construit pentru traderii de forex, acțiuni și crypto. Include un calculator de lot size, urmărirea stop loss-ului în pips și analiză adaptată sesiunilor piețelor forex.' } },
       ],
     });
@@ -127,7 +127,7 @@ export default function BestTradingJournalAndroid2026Ro() {
       setMeta('og:type', 'website', 'property');
       setMeta('og:url', `${SITE}/`, 'property');
       setMeta('og:title', 'K.M.F. Trading Journal – Professional Trade Tracking & Analysis', 'property');
-      setMeta('og:description', 'Track your trades, analyze performance with advanced statistics, manage risk with a lot calculator, and improve your trading discipline. Free for Android.', 'property');
+      setMeta('og:description', 'Track your trades, analyze performance with advanced statistics, manage risk with a lot calculator, and improve your trading discipline. 7-day free trial on Android.', 'property');
       setMeta('og:image', `${SITE}/logo.png`, 'property');
       setMeta('og:image:width', '512', 'property');
       setMeta('og:image:height', '512', 'property');
@@ -160,7 +160,7 @@ export default function BestTradingJournalAndroid2026Ro() {
             <span className="mx-2">/</span>
             <Link to="/blog" className="hover:text-kmf-accent transition-colors">Blog</Link>
             <span className="mx-2">/</span>
-            <span className="text-kmf-text-secondary">Cea Mai Bună Aplicație Gratuită de Trading Journal pentru Android 2026</span>
+            <span className="text-kmf-text-secondary">Cea Mai Bună Aplicație de Trading Journal pentru Android 2026</span>
           </nav>
 
           {/* Meta */}
@@ -177,13 +177,13 @@ export default function BestTradingJournalAndroid2026Ro() {
           <h1 className="text-3xl sm:text-4xl font-bold text-kmf-text-primary mb-6 leading-tight"
             style={{ letterSpacing: '-0.02em' }}
             itemProp="headline">
-            Cea Mai Bună Aplicație Gratuită de Trading Journal pentru Android în 2026
+            Cea Mai Bună Aplicație de Trading Journal pentru Android în 2026
           </h1>
 
           {/* Intro */}
           <p className="text-lg text-kmf-text-secondary leading-relaxed mb-10"
             style={{ borderLeft: '3px solid rgba(79,195,247,0.40)', paddingLeft: '1.25rem' }}>
-            Majoritatea traderilor știu că ar trebui să țină un jurnal. Puțini o fac cu adevărat — pentru că majoritatea aplicațiilor de jurnal sunt fie scumpe, fie doar pe web, fie cer conectarea contului de broker. Iată o comparație onestă a celor mai bune opțiuni gratuite disponibile pentru Android în 2026.
+            Majoritatea traderilor știu că ar trebui să țină un jurnal. Puțini o fac cu adevărat — pentru că majoritatea aplicațiilor de jurnal sunt fie scumpe, fie doar pe web, fie cer conectarea contului de broker. Iată o comparație onestă a celor mai bune opțiuni disponibile pentru Android în 2026.
           </p>
 
           <Divider />
@@ -196,7 +196,7 @@ export default function BestTradingJournalAndroid2026Ro() {
             Studiile despre performanța în trading arată constant un lucru: traderii care jurnalizează progresează mai repede decât cei care nu o fac. Nu pentru că scrisul ar fi magic — ci pentru că te forțează să-ți revizuiești deciziile, să găsești pattern-uri în pierderi și să urmărești dacă îți respecți cu adevărat propriile reguli.
           </p>
           <p className="text-kmf-text-secondary leading-relaxed mb-4">
-            Problema e consistența. Dacă jurnalul tău e un spreadsheet pe laptop, nu o să-l completezi imediat după trade. Dacă e o aplicație plătită care costă $30/lună, o să renunți la ea după prima serie de pierderi. Un jurnal bun trebuie să fie rapid, pe mobil și destul de gratuit încât să nu existe nicio scuză să nu-l folosești.
+            Problema e consistența. Dacă jurnalul tău e un spreadsheet pe laptop, nu o să-l completezi imediat după trade. Dacă e o aplicație plătită care costă $30/lună, o să renunți la ea după prima serie de pierderi. Un jurnal bun trebuie să fie rapid, pe mobil și destul de accesibil încât să nu existe nicio scuză să nu-l folosești.
           </p>
 
           <Divider />
@@ -211,7 +211,7 @@ export default function BestTradingJournalAndroid2026Ro() {
               ['Analiză dincolo de P/L', 'Win rate-ul nu e de ajuns. Caută profit factor, R-multiple, expectancy și drawdown.'],
               ['Unelte de disciplină', 'Checklist-uri pre-trade, review-uri săptămânale și scoruri te ajută să-ți tranzacționezi sistemul, nu emoțiile.'],
               ['Confidențialitate', 'Aplicațiile care cer acces API la broker îți expun contul. Introducerea manuală îți păstrează datele ale tale.'],
-              ['Plan gratuit onest', 'Multe aplicații „gratuite" blochează totul în spatele unui paywall. Jurnalizarea de bază ar trebui să fie gratuită.'],
+              ['Preț corect', 'Fără costuri ascunse: ar trebui să poți încerca toate funcțiile mai întâi — și să-ți poți exporta oricând datele.'],
             ].map(([title, desc]) => (
               <li key={title} className="flex gap-3">
                 <FaCheck style={{ color: '#00C853', fontSize: 13, flexShrink: 0, marginTop: 4 }} />
@@ -231,7 +231,7 @@ export default function BestTradingJournalAndroid2026Ro() {
           <AppCard
             rank="1"
             name="K.M.F. Trading Journal"
-            tag="Cea Mai Bună Opțiune Gratuită pe Android"
+            tag="Cea Mai Bună Opțiune pe Android"
             tagColor="#4FC3F7"
             url="https://kmfjournal.com"
             description="K.M.F. (Keep Moving Forward) e o aplicație nativă de Android construită special pentru traderii serioși care vor mai mult decât un log de P/L. Funcționează complet offline, nu cere conexiune la broker și pune accent puternic pe disciplină — nu doar pe cifre."
@@ -244,14 +244,14 @@ export default function BestTradingJournalAndroid2026Ro() {
               'Calculator de lot size integrat, cu prețuri live și R:R',
               'Sincronizare cloud & backup (toate planurile)',
               '7 limbi, inclusiv engleză, română, rusă, japoneză',
-              'Funcțiile de bază gratuite — fără card bancar',
+              '7 zile gratuite cu toate funcțiile incluse',
             ]}
             cons={[
               'Doar Android (iOS nu e disponibil încă)',
               'Nouă pe Google Play — set de funcții în creștere, cu update-uri regulate',
             ]}
-            free="15 trade-uri, jurnalizare completă, calculator de lot, checklist-uri"
-            premium="Trade-uri nelimitate, statistici avansate, review săptămânal, notificări, export, unelte de psihologie"
+            free="7 zile de probă cu toate funcțiile"
+            premium="$5.99/lună, $49.99/an sau $99.99 o singură dată (pe viață) — fiecare plan include toate funcțiile"
             cta={
               <a href={PLAY_STORE_URL}
                 target="_blank"
@@ -259,7 +259,7 @@ export default function BestTradingJournalAndroid2026Ro() {
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold transition-all hover:scale-105"
                 style={{ background: 'linear-gradient(135deg, #FFB300, #FF8F00)', color: '#1A1200' }}>
                 <FaGooglePlay style={{ fontSize: 12 }} />
-                Descarcă Gratuit de pe Google Play
+                Încearcă 7 zile gratuit pe Google Play
               </a>
             }
           />
@@ -353,11 +353,11 @@ export default function BestTradingJournalAndroid2026Ro() {
                 {[
                   ['Aplicație Android',   true,  false, false, false],
                   ['Mod offline',  true,  false, false, false],
-                  ['Plan gratuit',     true,  true,  true,  false],
+                  ['Plan gratuit',     false,  true,  true,  false],
                   ['Fără broker', true,  false, false, true ],
                   ['Unelte de disciplină', true, false, false, false],
                   ['Statistici avansate',true,  true,  true,  true ],
-                  ['Preț',         'Gratuit+','$30/lună','$30/lună','$169/an'],
+                  ['Preț',         '$5.99/lună','$30/lună','$30/lună','$169/an'],
                 ].map(([label, ...vals]) => (
                   <tr key={label} style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
                     <td className="px-4 py-3 text-kmf-text-tertiary font-medium">{label}</td>
@@ -388,7 +388,7 @@ export default function BestTradingJournalAndroid2026Ro() {
             Verdict
           </h2>
           <p className="text-kmf-text-secondary leading-relaxed mb-4">
-            Dacă tranzacționezi de pe telefon sau vrei să loghezi trade-urile imediat după execuție — <strong className="text-kmf-text-primary">K.M.F. Trading Journal e singura opțiune gratuită de Android</strong> care combină analiză reală cu unelte de disciplină, acces offline și confidențialitate.
+            Dacă tranzacționezi de pe telefon sau vrei să loghezi trade-urile imediat după execuție — <strong className="text-kmf-text-primary">K.M.F. Trading Journal e singura aplicație nativă de Android din această comparație</strong> care combină analiză reală cu unelte de disciplină, acces offline și confidențialitate.
           </p>
           <p className="text-kmf-text-secondary leading-relaxed mb-4">
             TraderSync și Tradervue sunt alegeri solide dacă tranzacționezi de pe desktop și vrei import automat de la broker — dar experiența lor pe mobil e slabă și planurile gratuite sunt foarte limitate.
@@ -426,7 +426,7 @@ export default function BestTradingJournalAndroid2026Ro() {
               K.M.F. e disponibilă pe Google Play
             </p>
             <p className="text-sm text-kmf-text-secondary mb-5">
-              Descarcă gratuit și începe să-ți jurnalizezi trade-urile de azi. <strong style={{ color: '#FFB300' }}>Trial Premium de 7 zile inclus</strong> — anulează înainte să expire și nu ești taxat.
+              Începi cu <strong style={{ color: '#FFB300' }}>7 zile gratuite</strong> — toate funcțiile incluse. Dacă anulezi din Google Play înainte să se termine, nu plătești nimic.
             </p>
             <a href={PLAY_STORE_URL}
               target="_blank"

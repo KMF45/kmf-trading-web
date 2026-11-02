@@ -10,19 +10,19 @@ export default function WhatIsKmfTradingJournalDe() {
       lang="de"
       title="Was ist K.M.F. Trading Journal? Die App, gebaut von Tradern, die genug von Tabellen hatten"
       metaTitle="K.M.F. Trading Journal: Der komplette Leitfaden zur App, gebaut von Tradern für Trader | K.M.F."
-      metaDescription="K.M.F. Trading Journal ist eine kostenlose Android-App für Forex-, Aktien- & Krypto-Trader. Psychologie-Tracking, Tilt-Erkennung, Lot-Rechner und fortgeschrittene Statistiken — gebaut von Tradern, die wirklich traden."
+      metaDescription="K.M.F. Trading Journal ist eine Android-App für Forex-, Aktien- & Krypto-Trader — starte mit 7 Tagen gratis. Psychologie-Tracking, Tilt-Erkennung, Lot-Rechner und fortgeschrittene Statistiken — gebaut von Tradern, die wirklich traden."
       date="15. März 2026"
       dateISO="2026-03-15"
       readTime="10 Min. Lesezeit"
       category="App-Tests"
       categoryColor="#4FC3F7"
       relatedArticles={[
-        { slug: 'best-free-trading-journal-app-android-2026', title: 'Best Free Trading Journal App for Android in 2026', category: 'App Reviews' },
+        { slug: 'best-free-trading-journal-app-android-2026', title: 'Best Trading Journal App for Android in 2026', category: 'App Reviews' },
         { slug: 'excel-vs-trading-journal-app', title: 'Why Excel Is Slowly Killing Your Trading Performance', category: 'Improvement' },
         { slug: 'tradingview-kmf-workflow', title: 'TradingView + K.M.F. Journal: The Perfect Workflow for a Modern Trader', category: 'Improvement' },
       ]}
       faqItems={[
-        { question: 'Ist K.M.F. Trading Journal kostenlos?', answer: 'Ja. Die Kern-Journaling-Funktionen sind kostenlos — Trade-Erfassung (15 Trades), Historie, Basis-Statistiken, Lot-Rechner, Checkliste, Tagebuch, Cloud-Sync und Offline-Zugriff. Premium ($5,99/Monat oder $49,99/Jahr) ergänzt unbegrenzte Trades, fortgeschrittene Statistiken, Emotions-Tracking und mehr.' },
+        { question: 'Ist K.M.F. Trading Journal kostenlos?', answer: 'Der Download ist kostenlos und jeder neue Nutzer bekommt 7 Tage gratis mit vollem Zugriff. Danach brauchst du für neue Trades einen Plan: $5,99/Monat, $49,99/Jahr oder einmalig $99,99 für lebenslangen Zugang. Deine Trades bleiben immer deine — jederzeit einsehbar und exportierbar, auch ohne Plan.' },
         { question: 'Welche Märkte unterstützt K.M.F.?', answer: 'K.M.F. unterstützt Forex, Aktien, Krypto, Rohstoffe und Indizes. Der Lot-Size-Rechner passt sich automatisch an unterschiedliche Pip-Werte und Kontraktgrößen an.' },
         { question: 'Verbindet sich K.M.F. mit meinem Broker?', answer: 'Nein. K.M.F. nutzt ausschließlich manuelle Trade-Eingabe. Deine Broker-Zugangsdaten und Trading-Daten bleiben völlig privat — keine API-Keys, kein Kontozugriff, kein Datenaustausch.' },
         { question: 'Ist K.M.F. auf dem iPhone verfügbar?', answer: 'Aktuell ist K.M.F. nur für Android. iOS ist geplant, es gibt aber noch kein bestätigtes Veröffentlichungsdatum.' },
@@ -35,7 +35,7 @@ export default function WhatIsKmfTradingJournalDe() {
 
       <StatsStrip items={[
         { value: 30, decimals: 0, suffix: 's', label: <>typische Zeit, einen Trade in<br />K.M.F. zu loggen — gewohnheitsfreundlich</> },
-        { value: 7, decimals: 0, label: <>Sprachen unterstützt<br />in der kostenlosen Version</> },
+        { value: 7, decimals: 0, label: <>Sprachen<br />in der App</> },
         { value: 4, decimals: 0, label: <>Tilt-Erkennungsstufen<br />bei jedem Einstieg aktiv</> },
       ]} />
 
@@ -76,7 +76,7 @@ export default function WhatIsKmfTradingJournalDe() {
 
       <H3>Smarte Trade-Eingabe</H3>
       <P>
-        Einen Trade zu loggen dauert unter 30 Sekunden. Instrument-Autovervollständigung, Richtung, Ein- und Ausstiegspreise, Stop Loss, Take Profit, Lot-Size und eine optionale Notiz. Die App prüft deinen SL/TP gegen, um Eingabefehler vor dem Speichern zu fangen. Du kannst auch einen Screenshot deines Chart-Setups anhängen (Premium).
+        Einen Trade zu loggen dauert unter 30 Sekunden. Instrument-Autovervollständigung, Richtung, Ein- und Ausstiegspreise, Stop Loss, Take Profit, Lot-Size und eine optionale Notiz. Die App prüft deinen SL/TP gegen, um Eingabefehler vor dem Speichern zu fangen. Du kannst auch einen Screenshot deines Chart-Setups anhängen.
       </P>
       <P>
         Warum Geschwindigkeit zählt: Wenn das Loggen eines Trades 5 Minuten dauert, hörst du in Woche zwei damit auf. Wir wissen das, weil wir es bei jedem anderen Werkzeug, das wir probierten, selbst aufgegeben haben. Dreißig Sekunden sind die Schwelle — darunter wird es zur Gewohnheit. Darüber wird es zur Pflicht.
@@ -87,7 +87,7 @@ export default function WhatIsKmfTradingJournalDe() {
         Das Dashboard zeigt deine Trading-Realität auf einen Blick: Gesamt-Gewinn/Verlust, Win Rate, Trades gesamt, monatlicher Gewinn/Verlust, maximaler Drawdown und Profit Factor. Darunter eine Saldo-Verlaufsgrafik, Leistungsübersicht (Ø-Gewinn, Ø-Verlust, bester Trade, schlechtester Trade) und offene Positionen. Kein Schnickschnack. Keine Motivationssprüche. Nur deine Zahlen.
       </P>
 
-      <H3>Fortgeschrittene Statistiken (Premium)</H3>
+      <H3>Fortgeschrittene Statistiken</H3>
       <P>
         Hier hebt sich K.M.F. von einer Tabelle ab. Die Statistikseite berechnet alles automatisch aus deinen rohen Trade-Daten:
       </P>
@@ -141,12 +141,12 @@ export default function WhatIsKmfTradingJournalDe() {
         K.M.F. überwacht vier Signale in Echtzeit: Verluste in Folge, steigende Lot-Sizes, negative Emotionen und schnelle Trade-Frequenz. Wenn es ein entstehendes Tilt-Muster erkennt, zeigt es ein Warnbanner — von einem sanften gelben Hinweis bis zu einem roten „STOPP TRADEN"-Alarm. Es ist das Sicherheitsnetz, das dich fängt, bevor du den Tag sprengst, nicht danach.
       </P>
 
-      <H3>Honesty Mirror (Premium)</H3>
+      <H3>Honesty Mirror</H3>
       <P>
         Der Honesty Mirror berechnet die Korrelation zwischen deinem selbst bewerteten Selbstvertrauen und deinem tatsächlichen Gewinn/Verlust. Er sagt dir, ob du überheblich bist (dich bei verlierenden Trades hoch bewertest) oder zu wenig Vertrauen hast (an Trades zweifelst, die tatsächlich gewinnen). Die meisten Trader sind schockiert von dem, was das offenbart — <Link to="/blog/de/confidence-vs-overconfidence" className="text-kmf-accent hover:underline">Selbstvertrauen vs Selbstüberschätzung</Link> ist eine der am meisten missverstandenen Dynamiken im Trading.
       </P>
 
-      <H3>Trader Personality Profile (Premium)</H3>
+      <H3>Trader Personality Profile</H3>
       <P>
         Basierend auf deinen tatsächlichen Trading-Daten — nicht auf einem Quiz — identifiziert K.M.F. deinen Trader-Persönlichkeitstyp: Sniper (wenige Trades, hohe Treffsicherheit), Stoic (systematisch, regelbasiert), Gambler (impulsiv, hohe Frequenz), Momentum Rider (aggressiv, aber kalkuliert) oder Revenge Trader (reaktiv, verlustgetrieben). Jedes Profil kommt mit Stärken, Schwächen und konkreten Verbesserungsvorschlägen.
       </P>
@@ -200,44 +200,29 @@ export default function WhatIsKmfTradingJournalDe() {
         Die meisten Journale sind Tabellen mit einer Oberfläche. K.M.F. ist ein Psychologie-Werkzeug, das zufällig Trades trackt. Emotions-Tracking, Tilt-Erkennung, Honesty Mirror, Persönlichkeitsprofilierung und emotionale Pre-Trade-Warnungen — diese Funktionen sind in keinem anderen Trading-Journal am Markt leicht zu finden. Sie existieren in K.M.F., weil wir glauben, dass dich selbst zu verstehen wichtiger ist, als den Markt zu verstehen.
       </P>
 
-      <H3>Ehrliche kostenlose Version</H3>
+      <H3>Ehrliche Preise</H3>
       <P>
-        Die kostenlose Version ist keine Demo. Sie umfasst volle Trade-Erfassung (15 Trades), Trade-Historie mit Suche, Basis-Gewinn/Verlust und Win Rate, den Lot-Size-Rechner, Pre-Trade-Checklisten, Trading-Tagebuch, Offline-Zugriff und 7 Sprachen. Nach 15 Trades kannst du eine kostenlose Testphase starten oder auf Premium upgraden.
+        Jeder neue Nutzer bekommt 7 Tage vollen Zugriff, kostenlos. Danach wählst du: $5,99/Monat, $49,99/Jahr oder einmalig $99,99 für lebenslangen Zugang. Jeder Plan enthält alle Funktionen — keine Stufen, keine gesperrten Extras. Und wenn du nicht mehr zahlst, verschwindet dein Journal nicht: Du kannst weiterhin alles ansehen und exportieren (CSV und vollständiges JSON-Backup).
       </P>
 
       <Divider />
 
-      <H2>Kostenlos vs Premium — die ehrliche Aufschlüsselung</H2>
+      <H2>Pläne und Preise — die ehrliche Aufschlüsselung</H2>
       <Table
-        headers={['Funktion', 'Kostenlos', 'Premium']}
+        headers={['Plan', 'Preis', 'Was du bekommst']}
         rows={[
-          ['Trade-Erfassung', { value: '15 Trades', color: 'gold' }, { value: 'Unbegrenzt', color: 'green' }],
-          ['Trade-Historie & Suche', { value: 'Ja', color: 'green' }, { value: 'Ja', color: 'green' }],
-          ['Win Rate & Basis-Gewinn/Verlust', { value: 'Ja', color: 'green' }, { value: 'Ja', color: 'green' }],
-          ['Lot-Size-Rechner', { value: 'Ja', color: 'green' }, { value: 'Ja', color: 'green' }],
-          ['Pre-Trade-Checkliste', { value: 'Ja', color: 'green' }, { value: 'Ja', color: 'green' }],
-          ['Trading-Tagebuch', { value: 'Ja', color: 'green' }, { value: 'Ja', color: 'green' }],
-          ['Offline-Zugriff', { value: 'Ja', color: 'green' }, { value: 'Ja', color: 'green' }],
-          ['7 Sprachen', { value: 'Ja', color: 'green' }, { value: 'Ja', color: 'green' }],
-          ['Fortgeschrittene Statistiken', { value: 'Nein', color: 'red' }, { value: 'Ja — Profit Factor, Erwartungswert, R-Vielfaches, Drawdown, Equity-Kurve', color: 'green' }],
-          ['Cloud-Sync & Backup', { value: 'Ja', color: 'green' }, { value: 'Ja', color: 'green' }],
-          ['Emotions-Tracking & Tilt-Erkennung', { value: 'Nein', color: 'red' }, { value: 'Ja', color: 'green' }],
-          ['Trader-Persönlichkeitsprofil', { value: 'Nein', color: 'red' }, { value: 'Ja', color: 'green' }],
-          ['Honesty Mirror', { value: 'Nein', color: 'red' }, { value: 'Ja', color: 'green' }],
-          ['Wöchentliches Review & Ziele', { value: 'Nein', color: 'red' }, { value: 'Ja', color: 'green' }],
-          ['Erfolge & XP', { value: 'Nein', color: 'red' }, { value: 'Ja', color: 'green' }],
-          ['Session-Analyse', { value: 'Nein', color: 'red' }, { value: 'Ja — Asien, London, NY', color: 'green' }],
-          ['Screenshot-Upload', { value: 'Nein', color: 'red' }, { value: 'Ja', color: 'green' }],
-          ['Export (CSV/JSON/PDF)', { value: 'Nein', color: 'red' }, { value: 'Ja', color: 'green' }],
-          ['Smarte Benachrichtigungen', { value: 'Nein', color: 'red' }, { value: 'Ja', color: 'green' }],
-          ['Priority-Support', { value: 'Nein', color: 'red' }, { value: 'Ja', color: 'green' }],
+          ['7 Tage gratis', { value: '$0', color: 'green' }, 'Alle Funktionen, voller Zugriff (startet mit dem Monatsplan)'],
+          ['Monatlich', { value: '$5,99 / Monat', color: 'cyan' }, 'Alle Funktionen — jederzeit in Google Play kündbar'],
+          ['Jährlich', { value: '$49,99 / Jahr', color: 'cyan' }, 'Alle Funktionen — 30 % Ersparnis gegenüber monatlich'],
+          ['Lebenslang', { value: '$99,99 einmalig', color: 'gold' }, 'Alle Funktionen, für immer — keine Verlängerung'],
+          ['Kein aktiver Plan', { value: '—', color: 'red' }, 'Vorhandenes Journal ansehen und exportieren; für neue Trades brauchst du einen Plan'],
         ]}
       />
       <P>
-        <strong style={{ color: 'var(--kmf-text-primary, #F0F4FF)' }}>Premium-Preis:</strong> $5,99/Monat oder $49,99/Jahr (30 % Ersparnis). 7-tägige kostenlose Testphase — kündige vor Ablauf über Google Play und es wird dir nichts berechnet.
+        <strong style={{ color: 'var(--kmf-text-primary, #F0F4FF)' }}>Jeder Plan enthält:</strong> unbegrenzte Trades, fortgeschrittene Statistiken (Profit Factor, Expectancy, R-Multiple, Drawdown, Equity-Kurve), Emotions-Tracking und Tilt-Erkennung, Trader Personality Profile, Honesty Mirror, wöchentliches Review und Ziele, Erfolge und XP, Session-Analyse, Screenshots, smarte Benachrichtigungen, Cloud-Sync und Export (CSV, JSON, PDF). Preise in USD; den genauen Preis in deiner Währung siehst du in der App.
       </P>
       <P>
-        Lohnt sich Premium? Wenn du unbegrenzte Trades, die Psychologie-Funktionen (Emotions-Tracking, Tilt-Erkennung, Persönlichkeitsprofil) oder fortgeschrittene Statistiken willst — ja. Die kostenlose Version gibt dir 15 Trades mit vollem Cloud-Sync, um die App vor der Entscheidung zu erleben.
+        Lohnt es sich? Finde es mit den 7 Gratis-Tagen heraus. Logge eine Woche lang jeden Trade, mach dein erstes wöchentliches Review und schau dir die Zahlen an. Wenn dir die App nichts Neues über dein Trading zeigt, kündige vor Ablauf der Testphase in Google Play und du zahlst nichts.
       </P>
 
       <Divider />
@@ -280,14 +265,14 @@ export default function WhatIsKmfTradingJournalDe() {
       ]} />
 
       <Callout title={'Die ehrliche Antwort auf „Lohnt sich K.M.F.?"'} color="#FFB300">
-        Wenn du konstant journalst — selbst in der kostenlosen Version — wirst du schneller besser als 90 % der Trader, die gar nicht journalen. Die App ist das Werkzeug. Die Gewohnheit ist der Edge. K.M.F. macht die Gewohnheit so einfach wie möglich, aber die Arbeit bleibt deine.
+        Wenn du konstant journalst, wirst du schneller besser, als wenn du ohne jede Aufzeichnung tradest. Die App ist das Werkzeug. Die Gewohnheit ist der Edge. K.M.F. macht die Gewohnheit so einfach wie möglich, aber die Arbeit bleibt deine.
       </Callout>
 
       <Divider />
 
       <H2>Loslegen</H2>
       <P>
-        K.M.F. Trading Journal ist jetzt bei Google Play verfügbar. Lade es kostenlos herunter und beginne noch heute, deine Trades zu journalen — keine Kreditkarte für die kostenlose Version nötig. Premium bietet eine 7-tägige kostenlose Testphase.
+        K.M.F. Trading Journal ist jetzt bei Google Play verfügbar. Lade es herunter und starte mit 7 Tagen gratis — alle Funktionen inklusive. Kündigst du vor Ablauf in Google Play, zahlst du nichts.
       </P>
       <Ul items={[
         'Lade K.M.F. bei Google Play herunter',
@@ -304,8 +289,8 @@ export default function WhatIsKmfTradingJournalDe() {
 
       <Takeaways items={[
         'K.M.F. (Keep Moving Forward) ist eine Trading-Journal-App für Android, gebaut von Tradern, die genug von Tabellen und teuren reinen Web-Tools hatten.',
-        'Kernfunktionen für immer kostenlos: Trade-Erfassung, Historie, Basis-Statistiken, Lot-Rechner, Checkliste, Tagebuch, Offline-Zugriff, 7 Sprachen.',
-        'Premium ($5,99/Monat oder $49,99/Jahr) ergänzt unbegrenzte Trades, fortgeschrittene Statistiken, Psychologie-Tracking, Tilt-Erkennung, Erfolge und mehr.',
+        'Starte mit 7 Tagen gratis, alle Funktionen inklusive — danach $5,99/Monat, $49,99/Jahr oder einmalig $99,99 für lebenslangen Zugang.',
+        'Jeder Plan hat alle Funktionen: unbegrenzte Trades, fortgeschrittene Statistiken, Psychologie-Tracking, Tilt-Erkennung, Erfolge und mehr. Ohne Plan bleibt dein Journal einsehbar und exportierbar.',
         'Keine Broker-Verbindung nötig — nur manuelle Eingabe, deine Daten bleiben privat.',
         'Die Psychologie-Engine (Emotions-Tracking, Tilt-Erkennung, Honesty Mirror, Persönlichkeitsprofilierung) ist es, was K.M.F. von jedem anderen Journal am Markt trennt.',
         'Die App macht dich nicht profitabel — sie macht dein Trading sichtbar, damit du schneller besser wirst.',

@@ -10,19 +10,19 @@ export default function WhatIsKmfTradingJournalRo() {
       lang="ro"
       title="Ce este K.M.F. Trading Journal? Aplicatia construita de traderi care s-au saturat de spreadsheet-uri"
       metaTitle="K.M.F. Trading Journal: Ghidul complet al aplicatiei construite de traderi, pentru traderi | K.M.F."
-      metaDescription="K.M.F. Trading Journal este o aplicatie gratuita de trading journal pentru Android. Tracking psihologic, tilt detection, lot calculator si statistici avansate — construita de traderi care chiar tranzactioneaza."
+      metaDescription="K.M.F. Trading Journal este o aplicatie de trading journal pentru Android — incepi cu 7 zile gratuite. Tracking psihologic, tilt detection, lot calculator si statistici avansate — construita de traderi care chiar tranzactioneaza."
       date="15 martie 2026"
       dateISO="2026-03-15"
       readTime="10 min citire"
       category="Recenzii Aplicatii"
       categoryColor="#4FC3F7"
       relatedArticles={[
-        { slug: 'best-free-trading-journal-app-android-2026', title: 'Best Free Trading Journal App for Android in 2026', category: 'App Reviews' },
+        { slug: 'best-free-trading-journal-app-android-2026', title: 'Best Trading Journal App for Android in 2026', category: 'App Reviews' },
         { slug: 'excel-vs-trading-journal-app', title: 'Why Excel Is Slowly Killing Your Trading Performance', category: 'Improvement' },
         { slug: 'tradingview-kmf-workflow', title: 'TradingView + K.M.F. Journal: The Perfect Workflow for a Modern Trader', category: 'Improvement' },
       ]}
       faqItems={[
-        { question: 'K.M.F. Trading Journal este gratuit?', answer: 'Da. Functiile de baza sunt gratuite — trade logging (15 trade-uri), istoric, statistici de baza, lot calculator, checklist, jurnal, cloud sync si acces offline. Premium ($5.99/luna sau $49.99/an) adauga trade-uri nelimitate, statistici avansate, tracking emotional si altele.' },
+        { question: 'K.M.F. Trading Journal este gratuit?', answer: 'Descarcarea e gratuita si fiecare utilizator nou primeste 7 zile gratuite cu acces complet. Dupa aceea, pentru trade-uri noi ai nevoie de un plan: $5.99/luna, $49.99/an sau $99.99 o singura data pentru acces pe viata. Trade-urile tale raman mereu ale tale — le poti vedea si exporta oricand, chiar si fara plan.' },
         { question: 'Ce piete suporta K.M.F.?', answer: 'K.M.F. suporta forex, actiuni, crypto, marfuri si indici. Lot calculator-ul se adapteaza automat la diferite valori de pip si dimensiuni de contract.' },
         { question: 'K.M.F. se conecteaza la broker?', answer: 'Nu. K.M.F. foloseste doar introducere manuala. Credentialele si datele tale de la broker raman complet private — fara chei API, fara acces la cont, fara partajare de date.' },
         { question: 'K.M.F. este disponibil pe iPhone?', answer: 'Momentan K.M.F. este doar pentru Android. iOS este planificat, dar nu exista o data confirmata de lansare.' },
@@ -70,7 +70,7 @@ export default function WhatIsKmfTradingJournalRo() {
 
       <H3>Smart Trade Entry</H3>
       <P>
-        Logharea unui trade dureaza sub 30 de secunde. Autocomplete pentru instrument, directie, entry price si exit price, stop loss, take profit, lot size si o nota optionala. Aplicatia verifica automat daca SL/TP sunt corecte pentru a prinde erori de introducere inainte de salvare. Poti atasa si o captura de ecran a setup-ului tau (Premium).
+        Logharea unui trade dureaza sub 30 de secunde. Autocomplete pentru instrument, directie, entry price si exit price, stop loss, take profit, lot size si o nota optionala. Aplicatia verifica automat daca SL/TP sunt corecte pentru a prinde erori de introducere inainte de salvare. Poti atasa si o captura de ecran a setup-ului tau.
       </P>
       <P>
         De ce conteaza viteza: daca logharea unui trade dureaza 5 minute, vei renunta pana in a doua saptamana. Stim asta pentru ca si noi am renuntat cu fiecare alt instrument pe care l-am incercat. Treizeci de secunde este pragul — sub el devine un obicei. Peste el devine o povara.
@@ -81,7 +81,7 @@ export default function WhatIsKmfTradingJournalRo() {
         Dashboard-ul iti arata realitatea de trading dintr-o privire: P/L total, win rate, numarul total de trade-uri, P/L lunar, maximum drawdown si profit factor. Sub acestea, un grafic de evolutie a balantei, sumar de performanta (average win, average loss, best trade, worst trade) si pozitiile deschise. Fara balast. Fara citate motivationale. Doar numerele tale.
       </P>
 
-      <H3>Statistici avansate (Premium)</H3>
+      <H3>Statistici avansate</H3>
       <P>
         Aici se diferentiaza K.M.F. de un spreadsheet. Pagina de statistici calculeaza totul automat din datele tale brute de trading:
       </P>
@@ -135,12 +135,12 @@ export default function WhatIsKmfTradingJournalRo() {
         K.M.F. monitorizeaza patru semnale in timp real: pierderi consecutive, lot size-uri in crestere, emotii negative si frecventa rapida a trade-urilor. Cand detecteaza un pattern de tilt in formare, afiseaza un banner de avertizare — de la un semnal galben delicat pana la o alerta rosie "STOP TRADING". Este plasa de siguranta care te prinde inainte sa iti distrugi ziua, nu dupa.
       </P>
 
-      <H3>Honesty Mirror (Premium)</H3>
+      <H3>Honesty Mirror</H3>
       <P>
         Honesty Mirror calculeaza corelatia dintre increderea auto-evaluata si P/L-ul tau real. Iti spune daca esti overconfident (te evaluezi bine pe trade-uri care pierd) sau underconfident (te indoiesti de trade-uri care de fapt castiga). Majoritatea traderilor sunt socati de ce le arata — <Link to="/blog/ro/confidence-vs-overconfidence" className="text-kmf-accent hover:underline">confidence vs overconfidence</Link> este una dintre cele mai prost intelese dinamici in trading.
       </P>
 
-      <H3>Trader Personality Profile (Premium)</H3>
+      <H3>Trader Personality Profile</H3>
       <P>
         Bazat pe datele tale reale de trading — nu pe un chestionar — K.M.F. iti identifica tipul de personalitate de trader: Sniper (putine trade-uri, acuratete mare), Stoic (sistematic, bazat pe reguli), Gambler (impulsiv, frecventa mare), Momentum Rider (agresiv dar calculat) sau Revenge Trader (reactiv, condus de pierderi). Fiecare profil vine cu puncte forte, puncte slabe si sugestii specifice de imbunatatire.
       </P>
@@ -194,44 +194,29 @@ export default function WhatIsKmfTradingJournalRo() {
         Majoritatea jurnalelor sunt spreadsheet-uri cu o interfata. K.M.F. este un instrument de psihologie care se intampla sa urmareasca si trade-uri. Emotion tracking, tilt detection, Honesty Mirror, profilare de personalitate si avertizari emotionale pre-trade — aceste functii sunt greu de gasit in orice alt trading journal de pe piata. Exista in K.M.F. pentru ca noi credem ca a te intelege pe tine insuti este mai important decat a intelege piata.
       </P>
 
-      <H3>Free Tier sincer</H3>
+      <H3>Pret corect</H3>
       <P>
-        Free tier-ul nu este un demo. Include trade logging complet (15 trade-uri), istoric cu cautare, P/L de baza si win rate, lot calculator, checklist pre-trade, jurnal de trading, acces offline si 7 limbi. Dupa 15 trade-uri, poti activa un free trial sau sa faci upgrade la Premium.
+        Fiecare utilizator nou primeste 7 zile de acces complet, gratuit. Dupa aceea alegi: $5.99/luna, $49.99/an sau $99.99 o singura data pentru acces pe viata. Fiecare plan include toate functiile — fara niveluri, fara extra-uri blocate. Iar daca nu mai platesti, jurnalul nu dispare: il poti vedea in continuare si exporta (CSV si backup complet JSON).
       </P>
 
       <Divider />
 
-      <H2>Free vs Premium — comparatia sincera</H2>
+      <H2>Planuri si preturi — comparatia sincera</H2>
       <Table
-        headers={['Functie', 'Free', 'Premium']}
+        headers={['Plan', 'Pret', 'Ce primesti']}
         rows={[
-          ['Trade logging', '15 trade-uri', 'Nelimitat'],
-          ['Istoric trade-uri si cautare', 'Da', 'Da'],
-          ['Win rate si P/L de baza', 'Da', 'Da'],
-          ['Lot size calculator', 'Da', 'Da'],
-          ['Checklist pre-trade', 'Da', 'Da'],
-          ['Jurnal de trading', 'Da', 'Da'],
-          ['Acces offline', 'Da', 'Da'],
-          ['7 limbi', 'Da', 'Da'],
-          ['Statistici avansate', 'Nu', 'Da — profit factor, expectancy, R-multiple, drawdown, equity curve'],
-          ['Cloud sync si backup', 'Da', 'Da'],
-          ['Emotion tracking si tilt detection', 'Nu', 'Da'],
-          ['Trader personality profile', 'Nu', 'Da'],
-          ['Honesty Mirror', 'Nu', 'Da'],
-          ['Weekly review si obiective', 'Nu', 'Da'],
-          ['Achievements si XP', 'Nu', 'Da'],
-          ['Analiza pe sesiuni', 'Nu', 'Da — Asian, London, NY'],
-          ['Upload capturi de ecran', 'Nu', 'Da'],
-          ['Export (CSV/JSON/PDF)', 'Nu', 'Da'],
-          ['Notificari inteligente', 'Nu', 'Da'],
-          ['Suport prioritar', 'Nu', 'Da'],
+          ['7 zile gratuite', { value: '$0', color: 'green' }, 'Toate functiile, acces complet (pornesti cu planul lunar)'],
+          ['Lunar', { value: '$5.99 / luna', color: 'cyan' }, 'Toate functiile — anulezi oricand din Google Play'],
+          ['Anual', { value: '$49.99 / an', color: 'cyan' }, 'Toate functiile — economisesti 30% fata de lunar'],
+          ['Pe viata', { value: '$99.99 o singura data', color: 'gold' }, 'Toate functiile, pentru totdeauna — fara reinnoiri'],
+          ['Fara plan activ', { value: '—', color: 'red' }, 'Vezi si exporti jurnalul existent; pentru trade-uri noi ai nevoie de un plan'],
         ]}
       />
       <P>
-        <strong style={{ color: 'var(--kmf-text-primary, #F0F4FF)' }}>Pret Premium:</strong> $5.99/luna sau $49.99/an (economie 30%). 7 zile de incercare gratuita. Anulare oricand prin Google Play.
+        <strong style={{ color: 'var(--kmf-text-primary, #F0F4FF)' }}>Toate planurile includ:</strong> trade-uri nelimitate, statistici avansate (profit factor, expectancy, R-multiple, drawdown, equity curve), emotion tracking si tilt detection, trader personality profile, Honesty Mirror, weekly review si obiective, achievements si XP, analiza pe sesiuni, screenshot-uri, notificari smart, cloud sync si export (CSV, JSON, PDF). Preturile sunt in USD; pretul exact in moneda ta apare in aplicatie.
       </P>
       <P>
-        Merita Premium? Daca vrei trade-uri nelimitate, functiile de psihologie (emotion tracking, tilt detection, personality profile), sau statistici avansate — da. Free tier-ul iti ofera 15 trade-uri cu cloud sync complet ca sa testezi aplicatia inainte de a decide.
+        Merita? Foloseste cele 7 zile gratuite ca sa afli. Logheaza fiecare trade o saptamana, fa primul weekly review si uita-te la cifre. Daca aplicatia nu iti arata ceva nou despre trading-ul tau, anulezi din Google Play inainte sa se termine perioada de proba si nu platesti nimic.
       </P>
 
       <Divider />
@@ -274,14 +259,14 @@ export default function WhatIsKmfTradingJournalRo() {
       ]} />
 
       <Callout title="Raspunsul sincer la 'Merita K.M.F.?'" color="#FFB300">
-        Daca faci journaling consistent — chiar si pe free tier — te vei imbunatati mai repede decat 90% dintre traderii care nu fac journaling deloc. Aplicatia este instrumentul. Obiceiul este edge-ul. K.M.F. face obiceiul cat mai usor posibil, dar munca este tot a ta.
+        Daca faci journaling consistent, te vei imbunatati mai repede decat daca tranzactionezi fara nicio evidenta. Aplicatia este instrumentul. Obiceiul este edge-ul. K.M.F. face obiceiul cat mai usor posibil, dar munca ramane a ta.
       </Callout>
 
       <Divider />
 
       <H2>Cum sa incepi</H2>
       <P>
-        K.M.F. Trading Journal este disponibil acum pe Google Play. Descarca-l gratuit si incepe sa iti loghezi trade-urile azi — fara card de credit. Functiile Premium includ o perioada de incercare gratuita de 7 zile.
+        K.M.F. Trading Journal este disponibil acum pe Google Play. Descarca-l si incepe cu 7 zile gratuite — toate functiile incluse. Daca anulezi din Google Play inainte sa se termine perioada de proba, nu platesti nimic.
       </P>
       <Ul items={[
         'Descarca K.M.F. de pe Google Play',
@@ -298,8 +283,8 @@ export default function WhatIsKmfTradingJournalRo() {
 
       <Takeaways items={[
         'K.M.F. (Keep Moving Forward) este o aplicatie de trading journal pentru Android, construita de traderi care s-au saturat de spreadsheet-uri si instrumente web scumpe.',
-        'Functii de baza gratuite permanent: trade logging, istoric, statistici de baza, lot calculator, checklist, jurnal, acces offline, 7 limbi.',
-        'Premium ($5.99/luna sau $49.99/an) adauga trade-uri nelimitate, statistici avansate, tracking psihologic, tilt detection, achievements si altele.',
+        'Incepi cu 7 zile gratuite, cu toate functiile incluse — apoi $5.99/luna, $49.99/an sau $99.99 o singura data pentru acces pe viata.',
+        'Fiecare plan are toate functiile: trade-uri nelimitate, statistici avansate, tracking psihologic, tilt detection, achievements si altele. Fara plan, jurnalul ramane vizibil si exportabil.',
         'Fara conexiune la broker — doar introducere manuala, datele tale raman private.',
         'Psychology Engine-ul (emotion tracking, tilt detection, Honesty Mirror, profilare de personalitate) este ceea ce separa K.M.F. de orice alt journal de pe piata.',
         'Aplicatia nu te face profitabil — iti face trading-ul vizibil ca sa te poti imbunatati mai rapid.',

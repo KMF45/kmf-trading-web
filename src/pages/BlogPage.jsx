@@ -189,7 +189,7 @@ export const posts = [
   },
   {
     slug: 'best-free-trading-journal-app-android-2026',
-    title: 'Best Free Trading Journal App for Android in 2026',
+    title: 'Best Trading Journal App for Android in 2026',
     excerpt: 'An honest comparison of K.M.F., TraderSync, Tradervue and Edgewonk — features, pricing, and which is actually best for forex, stock and crypto traders on mobile.',
     category: 'App Reviews',
     date: 'February 20, 2026',
@@ -352,7 +352,7 @@ export const posts = [
   {
     slug: 'what-is-kmf-trading-journal',
     title: 'What Is K.M.F. Trading Journal? The App Built by Traders Who Got Tired of Spreadsheets',
-    excerpt: 'A complete guide to K.M.F. — what it is, what it contains, how it helps you grow as a trader, and an honest breakdown of free vs premium. Built by traders, for traders.',
+    excerpt: 'A complete guide to K.M.F. — what it is, what it contains, how it helps you grow as a trader, and an honest look at pricing. Built by traders, for traders.',
     category: 'App Reviews',
     date: 'March 15, 2026',
     readTime: '10 min read',

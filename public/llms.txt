@@ -1,9 +1,9 @@
 # K.M.F. Trading Journal
 
-> K.M.F. Trading Journal is a free trading journal app for Android that helps forex, futures, crypto and prop-firm traders log trades, track statistics (win rate, profit factor, R-multiple, expectancy), enforce risk rules, and improve discipline. This site (kmfjournal.com) is the product's landing page plus an educational blog and a set of free trading calculators. There is no web app and no login — the journal itself runs on Android.
+> K.M.F. Trading Journal is a trading journal app for Android (7-day free trial, then monthly, yearly or lifetime plans) that helps forex, futures, crypto and prop-firm traders log trades, track statistics (win rate, profit factor, R-multiple, expectancy), enforce risk rules, and improve discipline. This site (kmfjournal.com) is the product's landing page plus an educational blog and a set of free trading calculators. There is no web app and no login — the journal itself runs on Android.
 
 ## Key facts
-- Product: K.M.F. Trading Journal — Android trading journal app (free to start).
+- Product: K.M.F. Trading Journal — Android trading journal app. Pricing: 7-day free trial, then $5.99/month, $49.99/year or $99.99 one-time for lifetime access (USD; local price shown in the app).
 - What it does: trade logging, performance analytics, risk management, trading psychology tools, prop-firm drawdown tracking.
 - Audience: retail forex/futures/crypto traders and prop-firm (funded) traders.
 - Languages: site content is available in English (default), Romanian (`/ro/`) and German (`/de/`).
@@ -58,7 +58,7 @@
 
 ## Blog — journaling & product
 - [What Is K.M.F. Trading Journal?](https://kmfjournal.com/blog/what-is-kmf-trading-journal)
-- [Best Free Trading Journal App for Android (2026)](https://kmfjournal.com/blog/best-free-trading-journal-app-android-2026)
+- [Best Trading Journal App for Android (2026)](https://kmfjournal.com/blog/best-free-trading-journal-app-android-2026)
 - [Why Traders Fail at Journaling](https://kmfjournal.com/blog/why-traders-fail-at-journaling)
 - [Excel vs a Trading Journal App](https://kmfjournal.com/blog/excel-vs-trading-journal-app)
 - [Prop Firm Trading Journal](https://kmfjournal.com/blog/prop-firm-trading-journal)

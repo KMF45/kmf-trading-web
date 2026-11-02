@@ -9,8 +9,8 @@ const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.kmf.tr
 
 const SITE = 'https://kmfjournal.com';
 const SLUG = 'best-free-trading-journal-app-android-2026';
-const PAGE_TITLE = 'Best Free Trading Journal App for Android in 2026 | K.M.F. Trading Journal';
-const PAGE_DESC = 'Looking for the best free trading journal app for Android in 2026? Compare K.M.F., TraderSync, Tradervue and Edgewonk — features, pricing, and which is best for forex, stock and crypto traders.';
+const PAGE_TITLE = 'Best Trading Journal App for Android in 2026 | K.M.F. Trading Journal';
+const PAGE_DESC = 'Looking for the best trading journal app for Android in 2026? Compare K.M.F., TraderSync, Tradervue and Edgewonk — features, pricing, and which is best for forex, stock and crypto traders.';
 const PAGE_URL = `${SITE}/blog/${SLUG}`;
 const OG_IMAGE = `${SITE}/blog/og/${SLUG}.png`;
 
@@ -86,7 +86,7 @@ export default function BestTradingJournalAndroid2026() {
     injectLd('ld-article', {
       '@context': 'https://schema.org',
       '@type': 'Article',
-      headline: 'Best Free Trading Journal App for Android in 2026',
+      headline: 'Best Trading Journal App for Android in 2026',
       description: PAGE_DESC,
       datePublished: '2026-02-20',
       dateModified: '2026-02-27',
@@ -102,7 +102,7 @@ export default function BestTradingJournalAndroid2026() {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
         { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE}/blog` },
-        { '@type': 'ListItem', position: 3, name: 'Best Free Trading Journal App for Android 2026', item: PAGE_URL },
+        { '@type': 'ListItem', position: 3, name: 'Best Trading Journal App for Android 2026', item: PAGE_URL },
       ],
     });
 
@@ -110,8 +110,8 @@ export default function BestTradingJournalAndroid2026() {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
       mainEntity: [
-        { '@type': 'Question', name: 'What is the best free trading journal app for Android?', acceptedAnswer: { '@type': 'Answer', text: 'K.M.F. Trading Journal is the best free trading journal for Android in 2026, offering emotion tracking, risk calculators, achievements, and offline support — all free with an optional Premium tier.' } },
-        { '@type': 'Question', name: 'Is K.M.F. Trading Journal really free?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. K.M.F. offers a free tier with 15 trades, basic statistics, risk calculators, and cloud sync. Premium adds unlimited trades, advanced analytics, and behavioral psychology tools.' } },
+        { '@type': 'Question', name: 'What is the best trading journal app for Android?', acceptedAnswer: { '@type': 'Answer', text: 'For traders who journal on their phone, K.M.F. Trading Journal is the strongest Android option in 2026: a native app with emotion tracking, tilt detection, risk calculators, achievements and offline support. It starts with a 7-day free trial, then $5.99/month, $49.99/year, or $99.99 once for lifetime access.' } },
+        { '@type': 'Question', name: 'Is K.M.F. Trading Journal free?', acceptedAnswer: { '@type': 'Answer', text: 'The download is free and every new user gets a 7-day free trial with full access. After that, adding new trades needs a plan: $5.99/month, $49.99/year, or a one-time $99.99 for lifetime access. Your trades always stay yours — you can view and export them anytime, even without a plan.' } },
         { '@type': 'Question', name: 'Which trading journal app is best for forex traders?', acceptedAnswer: { '@type': 'Answer', text: 'K.M.F. Trading Journal is designed for forex, stocks, and crypto traders. It includes a lot size calculator, pip-based stop loss tracking, and session-aware analytics tailored to forex markets.' } },
       ],
     });
@@ -123,7 +123,7 @@ export default function BestTradingJournalAndroid2026() {
       setMeta('og:type', 'website', 'property');
       setMeta('og:url', `${SITE}/`, 'property');
       setMeta('og:title', 'K.M.F. Trading Journal – Professional Trade Tracking & Analysis', 'property');
-      setMeta('og:description', 'Track your trades, analyze performance with advanced statistics, manage risk with a lot calculator, and improve your trading discipline. Free for Android.', 'property');
+      setMeta('og:description', 'Track your trades, analyze performance with advanced statistics, manage risk with a lot calculator, and improve your trading discipline. 7-day free trial on Android.', 'property');
       setMeta('og:image', `${SITE}/logo.png`, 'property');
       setMeta('og:image:width', '512', 'property');
       setMeta('og:image:height', '512', 'property');
@@ -155,7 +155,7 @@ export default function BestTradingJournalAndroid2026() {
             <span className="mx-2">/</span>
             <Link to="/blog" className="hover:text-kmf-accent transition-colors">Blog</Link>
             <span className="mx-2">/</span>
-            <span className="text-kmf-text-secondary">Best Free Trading Journal App for Android 2026</span>
+            <span className="text-kmf-text-secondary">Best Trading Journal App for Android 2026</span>
           </nav>
 
           {/* Meta */}
@@ -172,13 +172,13 @@ export default function BestTradingJournalAndroid2026() {
           <h1 className="text-3xl sm:text-4xl font-bold text-kmf-text-primary mb-6 leading-tight"
             style={{ letterSpacing: '-0.02em' }}
             itemProp="headline">
-            Best Free Trading Journal App for Android in 2026
+            Best Trading Journal App for Android in 2026
           </h1>
 
           {/* Intro */}
           <p className="text-lg text-kmf-text-secondary leading-relaxed mb-10"
             style={{ borderLeft: '3px solid rgba(79,195,247,0.40)', paddingLeft: '1.25rem' }}>
-            Most traders know they should keep a journal. Few actually do — because most journal apps are either expensive, web-only, or require connecting your broker account. Here's an honest comparison of the best free options available for Android in 2026.
+            Most traders know they should keep a journal. Few actually do — because most journal apps are either expensive, web-only, or require connecting your broker account. Here's an honest comparison of the best options available for Android in 2026.
           </p>
 
           <Divider />
@@ -191,7 +191,7 @@ export default function BestTradingJournalAndroid2026() {
             Studies on trading performance consistently show one thing: traders who journal improve faster than those who don't. Not because writing things down is magic — but because it forces you to review your decisions, spot patterns in your losses, and track whether you're actually following your own rules.
           </p>
           <p className="text-kmf-text-secondary leading-relaxed mb-4">
-            The problem is consistency. If your journal is a spreadsheet on your laptop, you won't fill it in right after a trade. If it's a paid app that costs $30/month, you'll stop using it after the first losing streak. A good journal needs to be fast, mobile, and free enough that there's no excuse not to use it.
+            The problem is consistency. If your journal is a spreadsheet on your laptop, you won't fill it in right after a trade. If it's a paid app that costs $30/month, you'll stop using it after the first losing streak. A good journal needs to be fast, mobile, and affordable enough that there's no excuse not to use it.
           </p>
 
           <Divider />
@@ -206,7 +206,7 @@ export default function BestTradingJournalAndroid2026() {
               ['Analytics beyond P/L', 'Win rate is not enough. Look for profit factor, R-multiple, expectancy, and drawdown.'],
               ['Discipline tools', 'Pre-trade checklists, weekly reviews, and scoring help you trade your system, not your emotions.'],
               ['Privacy', 'Apps that require broker API access expose your account. Manual entry keeps your data yours.'],
-              ['Honest free tier', 'Many "free" apps lock everything behind a paywall. Core journaling should be free.'],
+              ['Honest pricing', 'No hidden costs: you should be able to try every feature first — and always export your own data.'],
             ].map(([title, desc]) => (
               <li key={title} className="flex gap-3">
                 <FaCheck style={{ color: '#00C853', fontSize: 13, flexShrink: 0, marginTop: 4 }} />
@@ -226,7 +226,7 @@ export default function BestTradingJournalAndroid2026() {
           <AppCard
             rank="1"
             name="K.M.F. Trading Journal"
-            tag="Best Free Android Option"
+            tag="Best Android Option"
             tagColor="#4FC3F7"
             url="https://kmfjournal.com"
             description="K.M.F. (Keep Moving Forward) is a native Android app built specifically for serious traders who want more than a P/L log. It works fully offline, doesn't require a broker connection, and focuses heavily on discipline — not just numbers."
@@ -239,14 +239,14 @@ export default function BestTradingJournalAndroid2026() {
               'Built-in lot size calculator with live prices and R:R',
               'Cloud sync & backup (all plans)',
               '7 languages including English, Romanian, Russian, Japanese',
-              'Free core features — no credit card required',
+              '7-day free trial with every feature included',
             ]}
             cons={[
               'Android only (iOS not available yet)',
               'New on Google Play — growing feature set with regular updates',
             ]}
-            free="15 trades, full journaling, lot calculator, checklists"
-            premium="Unlimited trades, advanced statistics, weekly review, notifications, export, psychology tools"
+            free="7-day trial with every feature"
+            premium="$5.99/month, $49.99/year or $99.99 one-time (lifetime) — every plan includes every feature"
             cta={
               <a href={PLAY_STORE_URL}
                 target="_blank"
@@ -254,7 +254,7 @@ export default function BestTradingJournalAndroid2026() {
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold transition-all hover:scale-105"
                 style={{ background: 'linear-gradient(135deg, #FFB300, #FF8F00)', color: '#1A1200' }}>
                 <FaGooglePlay style={{ fontSize: 12 }} />
-                Download Free on Google Play
+                Try 7 Days Free on Google Play
               </a>
             }
           />
@@ -348,11 +348,11 @@ export default function BestTradingJournalAndroid2026() {
                 {[
                   ['Android app',   true,  false, false, false],
                   ['Offline mode',  true,  false, false, false],
-                  ['Free tier',     true,  true,  true,  false],
+                  ['Free plan',     false,  true,  true,  false],
                   ['No broker req', true,  false, false, true ],
                   ['Discipline tools', true, false, false, false],
                   ['Advanced stats',true,  true,  true,  true ],
-                  ['Price',         'Free+','$30/mo','$30/mo','$169/yr'],
+                  ['Price',         '$5.99/mo','$30/mo','$30/mo','$169/yr'],
                 ].map(([label, ...vals]) => (
                   <tr key={label} style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
                     <td className="px-4 py-3 text-kmf-text-tertiary font-medium">{label}</td>
@@ -383,7 +383,7 @@ export default function BestTradingJournalAndroid2026() {
             Verdict
           </h2>
           <p className="text-kmf-text-secondary leading-relaxed mb-4">
-            If you trade on your phone or want to log trades immediately after execution — <strong className="text-kmf-text-primary">K.M.F. Trading Journal is the only free Android option</strong> that combines real analytics with discipline tools, offline access, and privacy.
+            If you trade on your phone or want to log trades immediately after execution — <strong className="text-kmf-text-primary">K.M.F. Trading Journal is the only native Android app in this comparison</strong> that combines real analytics with discipline tools, offline access, and privacy.
           </p>
           <p className="text-kmf-text-secondary leading-relaxed mb-4">
             TraderSync and Tradervue are solid choices if you trade from a desktop and want automatic broker import — but their mobile experience is poor and free tiers are very limited.
@@ -421,7 +421,7 @@ export default function BestTradingJournalAndroid2026() {
               K.M.F. is available on Google Play
             </p>
             <p className="text-sm text-kmf-text-secondary mb-5">
-              Download free and start journaling your trades today. <strong style={{ color: '#FFB300' }}>7-day Premium trial included</strong> — cancel before it ends and you won't be charged.
+              Start with a <strong style={{ color: '#FFB300' }}>7-day free trial</strong> — every feature included. Cancel in Google Play before it ends and you won't be charged.
             </p>
             <a href={PLAY_STORE_URL}
               target="_blank"

@@ -123,7 +123,7 @@ export default function ExcelVsTradingJournalRo() {
       <Table
         headers={['Funcție', 'Excel / Google Sheets', 'Aplicație Dedicată de Journal']}
         rows={[
-          ['Preț', { value: 'Gratis', color: 'green' }, 'Gratis (de bază) / $5.99/lună Premium'],
+          ['Preț', { value: 'Gratis', color: 'green' }, '7 zile gratuit, apoi de la $5.99/lună'],
           ['Timp de setup', { value: '2-4 ore (construit formule)', color: 'red' }, { value: '0 minute — loghează primul trade', color: 'green' }],
           ['Calcul win rate', { value: 'Formulă manuală', color: 'gold' }, { value: 'Automat', color: 'green' }],
           ['Profit factor', { value: 'Formulă manuală', color: 'gold' }, { value: 'Automat', color: 'green' }],

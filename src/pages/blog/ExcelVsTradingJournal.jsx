@@ -122,7 +122,7 @@ export default function ExcelVsTradingJournal() {
       <Table
         headers={['Feature', 'Excel / Google Sheets', 'Dedicated Journal App']}
         rows={[
-          ['Price', { value: 'Free', color: 'green' }, 'Free (core) / $5.99/mo Premium'],
+          ['Price', { value: 'Free', color: 'green' }, '7-day free trial, then from $5.99/mo'],
           ['Setup time', { value: '2-4 hours (building formulas)', color: 'red' }, { value: '0 minutes — log your first trade', color: 'green' }],
           ['Win rate calculation', { value: 'Manual formula', color: 'gold' }, { value: 'Automatic', color: 'green' }],
           ['Profit factor', { value: 'Manual formula', color: 'gold' }, { value: 'Automatic', color: 'green' }],
