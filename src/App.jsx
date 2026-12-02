@@ -108,6 +108,18 @@ const SwingVsDayTradingRo = lazy(() => import('./pages/blog/ro/SwingVsDayTrading
 const DrawdownAfterProfitabilityRo = lazy(() => import('./pages/blog/ro/DrawdownAfterProfitabilityRo'));
 const PositionSizeCeilingRo = lazy(() => import('./pages/blog/ro/PositionSizeCeilingRo'));
 const WhenToWithdrawProfitsRo = lazy(() => import('./pages/blog/ro/WhenToWithdrawProfitsRo'));
+const DrawdownAfterProfitabilityDe = lazy(() => import('./pages/blog/de/DrawdownAfterProfitabilityDe'));
+const DrawdownAfterProfitabilityFr = lazy(() => import('./pages/blog/fr/DrawdownAfterProfitabilityFr'));
+const PositionSizeCeilingDe = lazy(() => import('./pages/blog/de/PositionSizeCeilingDe'));
+const PositionSizeCeilingFr = lazy(() => import('./pages/blog/fr/PositionSizeCeilingFr'));
+const WhenToWithdrawProfitsDe = lazy(() => import('./pages/blog/de/WhenToWithdrawProfitsDe'));
+const WhenToWithdrawProfitsFr = lazy(() => import('./pages/blog/fr/WhenToWithdrawProfitsFr'));
+const HowManyTradesToKnowRo = lazy(() => import('./pages/blog/ro/HowManyTradesToKnowRo'));
+const HowManyTradesToKnowDe = lazy(() => import('./pages/blog/de/HowManyTradesToKnowDe'));
+const HowManyTradesToKnowFr = lazy(() => import('./pages/blog/fr/HowManyTradesToKnowFr'));
+const CorrelationRiskRo = lazy(() => import('./pages/blog/ro/CorrelationRiskRo'));
+const CorrelationRiskDe = lazy(() => import('./pages/blog/de/CorrelationRiskDe'));
+const CorrelationRiskFr = lazy(() => import('./pages/blog/fr/CorrelationRiskFr'));
 const BestTradingJournalAndroid2026De = lazy(() => import('./pages/blog/de/BestTradingJournalAndroid2026De'));
 // German blog articles
 const ProfitFactorVsWinRateDe = lazy(() => import('./pages/blog/de/ProfitFactorVsWinRateDe'));
@@ -354,6 +366,18 @@ function App() {
           <Route path="/blog/ro/drawdown-after-profitability" element={<DrawdownAfterProfitabilityRo />} />
           <Route path="/blog/ro/position-size-psychological-ceiling" element={<PositionSizeCeilingRo />} />
           <Route path="/blog/ro/when-to-withdraw-trading-profits" element={<WhenToWithdrawProfitsRo />} />
+          <Route path="/blog/de/drawdown-after-profitability" element={<DrawdownAfterProfitabilityDe />} />
+          <Route path="/blog/fr/drawdown-after-profitability" element={<DrawdownAfterProfitabilityFr />} />
+          <Route path="/blog/de/position-size-psychological-ceiling" element={<PositionSizeCeilingDe />} />
+          <Route path="/blog/fr/position-size-psychological-ceiling" element={<PositionSizeCeilingFr />} />
+          <Route path="/blog/de/when-to-withdraw-trading-profits" element={<WhenToWithdrawProfitsDe />} />
+          <Route path="/blog/fr/when-to-withdraw-trading-profits" element={<WhenToWithdrawProfitsFr />} />
+          <Route path="/blog/ro/how-many-trades-to-know-strategy-works" element={<HowManyTradesToKnowRo />} />
+          <Route path="/blog/de/how-many-trades-to-know-strategy-works" element={<HowManyTradesToKnowDe />} />
+          <Route path="/blog/fr/how-many-trades-to-know-strategy-works" element={<HowManyTradesToKnowFr />} />
+          <Route path="/blog/ro/correlation-risk-trading" element={<CorrelationRiskRo />} />
+          <Route path="/blog/de/correlation-risk-trading" element={<CorrelationRiskDe />} />
+          <Route path="/blog/fr/correlation-risk-trading" element={<CorrelationRiskFr />} />
           <Route path="/blog/de/best-free-trading-journal-app-android-2026" element={<BestTradingJournalAndroid2026De />} />
           {/* German blog articles */}
           <Route path="/blog/de/profit-factor-vs-win-rate" element={<ProfitFactorVsWinRateDe />} />

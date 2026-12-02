@@ -200,6 +200,18 @@ const articles = [
   { slug: 'fr-worst-trading-excuses', title: 'Les 7 pires excuses que\nles traders se racontent\n(et comment ton journal les demasque)', category: 'Psychologie', color: '#CE93D8' },
   { slug: 'fr-best-free-trading-journal-app-android-2026', title: 'La meilleure appli de\njournal de trading\npour Android 2026', category: 'Avis Applications', color: '#4FC3F7' },
   { slug: 'fr-swing-trading-vs-day-trading', title: 'Swing vs Day Trading :\npourquoi le style lent\ngagne le plus souvent', category: 'Amelioration', color: '#FFB300' },
+  { slug: 'ro-how-many-trades-to-know-strategy-works', title: 'De Cate Trade-uri Ai Nevoie\nCa Sa Stii Ca Strategia\nTa Functioneaza?', category: 'Statistici', color: '#4FC3F7' },
+  { slug: 'ro-correlation-risk-trading', title: 'Riscul de Corelatie:\nDe Ce Trei Trade-uri de 1%\nSunt Adesea Unul de 3%', category: 'Managementul Riscului', color: '#00C853' },
+  { slug: 'de-drawdown-after-profitability', title: 'Der Drawdown des\nprofitablen Traders: Warum\nVerlieren dann mehr wehtut', category: 'Psychologie', color: '#CE93D8' },
+  { slug: 'de-position-size-psychological-ceiling', title: 'Die Groessendecke:\n1 % perfekt bei 10k $,\nauseinander bei 100k $', category: 'Psychologie', color: '#CE93D8' },
+  { slug: 'de-when-to-withdraw-trading-profits', title: 'Wann du Trading-Gewinne\nabheben solltest\n(und warum es zaehlt)', category: 'Disziplin', color: '#FFB300' },
+  { slug: 'de-how-many-trades-to-know-strategy-works', title: 'Wie viele Trades, bis du\nweisst, ob deine\nStrategie funktioniert?', category: 'Statistik', color: '#4FC3F7' },
+  { slug: 'de-correlation-risk-trading', title: 'Korrelationsrisiko:\nWarum drei 1-%-Trades oft\nein 3-%-Trade sind', category: 'Risikomanagement', color: '#00C853' },
+  { slug: 'fr-drawdown-after-profitability', title: 'Le drawdown du trader\nrentable : pourquoi perdre\nfait plus mal apres avoir gagne', category: 'Psychologie', color: '#CE93D8' },
+  { slug: 'fr-position-size-psychological-ceiling', title: 'Le plafond de taille :\n1 % parfait a 10k $,\neffondrement a 100k $', category: 'Psychologie', color: '#CE93D8' },
+  { slug: 'fr-when-to-withdraw-trading-profits', title: 'Quand retirer tes\nprofits de trading\n(et pourquoi ca compte)', category: 'Discipline', color: '#FFB300' },
+  { slug: 'fr-how-many-trades-to-know-strategy-works', title: 'Combien de trades\navant de savoir si ta\nstrategie fonctionne ?', category: 'Statistiques', color: '#4FC3F7' },
+  { slug: 'fr-correlation-risk-trading', title: 'Risque de correlation :\ntrois trades a 1 % sont\nsouvent un seul trade a 3 %', category: 'Gestion du risque', color: '#00C853' },
 ];
 
 // Tools OG images (output to /public/tools/og/)

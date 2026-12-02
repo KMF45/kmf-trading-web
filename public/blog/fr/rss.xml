@@ -5,13 +5,58 @@
     <link>https://kmfjournal.com/blog</link>
     <description>Analyses de trading, guides de l'application et conseils pour traders sérieux. Le blog K.M.F. Trading Journal, en français.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Tue, 07 Jul 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Sep 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kmfjournal.com/blog/fr/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://kmfjournal.com/logo.png</url>
       <title>K.M.F. Trading Journal Blog (Français)</title>
       <link>https://kmfjournal.com/blog</link>
     </image>
+
+    <item>
+      <title>Risque de corrélation : pourquoi trois trades à 1 % ne sont souvent qu'un seul trade à 3 %</title>
+      <link>https://kmfjournal.com/blog/fr/correlation-risk-trading</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/fr/correlation-risk-trading</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
+      <category>Gestion du risque</category>
+      <description>Tu as ouvert trois positions risquant 1 % chacune. Avec une corrélation de 0,85, elles se comportent comme une seule position de 2,85 % et sortent toutes les trois au stop ensemble dans 47 % des cas. Les maths, les clusters que la plupart des traders ratent, et comment dimensionner un panier corrélé.</description>
+    </item>
+
+    <item>
+      <title>Combien de trades avant de savoir si ta stratégie fonctionne ?</title>
+      <link>https://kmfjournal.com/blog/fr/how-many-trades-to-know-strategy-works</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/fr/how-many-trades-to-know-strategy-works</guid>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <category>Statistiques</category>
+      <description>La réponse n'est pas 30. Elle dépend de la taille de ton edge et du bruit autour — et une stratégie vraiment rentable est encore en perte après 30 trades dans environ 18 % des cas. Les maths, et ce que tu peux juger bien avant que ton P/L soit concluant.</description>
+    </item>
+
+    <item>
+      <title>Le drawdown du trader rentable : pourquoi perdre fait plus mal après avoir gagné</title>
+      <link>https://kmfjournal.com/blog/fr/drawdown-after-profitability</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/fr/drawdown-after-profitability</guid>
+      <pubDate>Mon, 17 Aug 2026 00:00:00 +0000</pubDate>
+      <category>Psychologie</category>
+      <description>Un drawdown quand tu débutes, c'est un problème d'argent. Un drawdown après onze mois rentables, c'est un problème d'identité. Pourquoi les traders rentables détruisent des systèmes qui fonctionnent — et comment distinguer la variance normale d'un edge cassé.</description>
+    </item>
+
+    <item>
+      <title>Le plafond de taille : pourquoi tu trades 1 % parfaitement à 10 000 $ et tu t'effondres à 100 000 $</title>
+      <link>https://kmfjournal.com/blog/fr/position-size-psychological-ceiling</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/fr/position-size-psychological-ceiling</guid>
+      <pubDate>Mon, 17 Aug 2026 00:00:00 +0000</pubDate>
+      <category>Psychologie</category>
+      <description>Ton pourcentage de risque est identique. Ta stratégie est identique. Alors pourquoi ton exécution s'effondre-t-elle quand tu trades plus gros ? La neuroscience du plafond de taille, et comment relever le tien sans faire sauter ton compte.</description>
+    </item>
+
+    <item>
+      <title>Quand retirer tes profits de trading (et pourquoi ne jamais retirer ruine discrètement ta discipline)</title>
+      <link>https://kmfjournal.com/blog/fr/when-to-withdraw-trading-profits</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/fr/when-to-withdraw-trading-profits</guid>
+      <pubDate>Mon, 17 Aug 2026 00:00:00 +0000</pubDate>
+      <category>Discipline</category>
+      <description>L'argent que tu ne touches jamais cesse de ressembler à de l'argent. Il devient des points sur un écran — et tu prends avec des points des risques que tu ne prendrais jamais avec du cash. Pourquoi retirer fait de toi un meilleur trader, pas seulement un trader plus riche.</description>
+    </item>
 
     <item>
       <title>Swing Trading vs Day Trading : pourquoi le style le plus lent gagne le plus souvent</title>

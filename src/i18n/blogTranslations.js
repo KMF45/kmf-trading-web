@@ -1,17 +1,35 @@
 // Maps article slug → available language versions
 // Used by BlogArticleLayout to show LanguageSwitcher and inject hreflang tags
 const blogTranslations = {
+  'how-many-trades-to-know-strategy-works': {
+    en: '/blog/how-many-trades-to-know-strategy-works',
+    ro: '/blog/ro/how-many-trades-to-know-strategy-works',
+    de: '/blog/de/how-many-trades-to-know-strategy-works',
+    fr: '/blog/fr/how-many-trades-to-know-strategy-works',
+  },
+  'correlation-risk-trading': {
+    en: '/blog/correlation-risk-trading',
+    ro: '/blog/ro/correlation-risk-trading',
+    de: '/blog/de/correlation-risk-trading',
+    fr: '/blog/fr/correlation-risk-trading',
+  },
   'drawdown-after-profitability': {
     en: '/blog/drawdown-after-profitability',
     ro: '/blog/ro/drawdown-after-profitability',
+    de: '/blog/de/drawdown-after-profitability',
+    fr: '/blog/fr/drawdown-after-profitability',
   },
   'position-size-psychological-ceiling': {
     en: '/blog/position-size-psychological-ceiling',
     ro: '/blog/ro/position-size-psychological-ceiling',
+    de: '/blog/de/position-size-psychological-ceiling',
+    fr: '/blog/fr/position-size-psychological-ceiling',
   },
   'when-to-withdraw-trading-profits': {
     en: '/blog/when-to-withdraw-trading-profits',
     ro: '/blog/ro/when-to-withdraw-trading-profits',
+    de: '/blog/de/when-to-withdraw-trading-profits',
+    fr: '/blog/fr/when-to-withdraw-trading-profits',
   },
   'what-is-kmf-trading-journal': {
     en: '/blog/what-is-kmf-trading-journal',
