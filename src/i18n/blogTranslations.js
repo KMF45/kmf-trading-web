@@ -1,6 +1,24 @@
 // Maps article slug → available language versions
 // Used by BlogArticleLayout to show LanguageSwitcher and inject hreflang tags
 const blogTranslations = {
+  'trading-scams-fake-gurus': {
+    en: '/blog/trading-scams-fake-gurus',
+    ro: '/blog/ro/trading-scams-fake-gurus',
+    de: '/blog/de/trading-scams-fake-gurus',
+    fr: '/blog/fr/trading-scams-fake-gurus',
+  },
+  'prop-firm-vs-own-money': {
+    en: '/blog/prop-firm-vs-own-money',
+    ro: '/blog/ro/prop-firm-vs-own-money',
+    de: '/blog/de/prop-firm-vs-own-money',
+    fr: '/blog/fr/prop-firm-vs-own-money',
+  },
+  'copy-trading-pros-and-cons': {
+    en: '/blog/copy-trading-pros-and-cons',
+    ro: '/blog/ro/copy-trading-pros-and-cons',
+    de: '/blog/de/copy-trading-pros-and-cons',
+    fr: '/blog/fr/copy-trading-pros-and-cons',
+  },
   'how-many-trades-to-know-strategy-works': {
     en: '/blog/how-many-trades-to-know-strategy-works',
     ro: '/blog/ro/how-many-trades-to-know-strategy-works',

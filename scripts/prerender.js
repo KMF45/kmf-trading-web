@@ -113,6 +113,15 @@ const routes = [
   '/blog/ro/correlation-risk-trading',
   '/blog/de/correlation-risk-trading',
   '/blog/fr/correlation-risk-trading',
+  '/blog/ro/trading-scams-fake-gurus',
+  '/blog/de/trading-scams-fake-gurus',
+  '/blog/fr/trading-scams-fake-gurus',
+  '/blog/ro/prop-firm-vs-own-money',
+  '/blog/de/prop-firm-vs-own-money',
+  '/blog/fr/prop-firm-vs-own-money',
+  '/blog/ro/copy-trading-pros-and-cons',
+  '/blog/de/copy-trading-pros-and-cons',
+  '/blog/fr/copy-trading-pros-and-cons',
   // German blog articles
   '/blog/de/profit-factor-vs-win-rate',
   '/blog/de/market-order-vs-limit-order',
@@ -253,6 +262,9 @@ const routes = [
   '/blog/when-to-withdraw-trading-profits',
   '/blog/how-many-trades-to-know-strategy-works',
   '/blog/correlation-risk-trading',
+  '/blog/trading-scams-fake-gurus',
+  '/blog/prop-firm-vs-own-money',
+  '/blog/copy-trading-pros-and-cons',
 ];
 
 // Simple static file server that falls back to index.html (SPA)

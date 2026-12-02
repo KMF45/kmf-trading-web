@@ -212,6 +212,18 @@ const articles = [
   { slug: 'fr-when-to-withdraw-trading-profits', title: 'Quand retirer tes\nprofits de trading\n(et pourquoi ca compte)', category: 'Discipline', color: '#FFB300' },
   { slug: 'fr-how-many-trades-to-know-strategy-works', title: 'Combien de trades\navant de savoir si ta\nstrategie fonctionne ?', category: 'Statistiques', color: '#4FC3F7' },
   { slug: 'fr-correlation-risk-trading', title: 'Risque de correlation :\ntrois trades a 1 % sont\nsouvent un seul trade a 3 %', category: 'Gestion du risque', color: '#00C853' },
+  { slug: 'trading-scams-fake-gurus', title: 'The Lambo in the Thumbnail:\nHow to Spot Trading Scams\nand Fake Gurus', category: 'Psychology', color: '#CE93D8' },
+  { slug: 'prop-firm-vs-own-money', title: 'Prop Firm vs Your Own Money:\nWhich Path Actually\nMakes You a Trader?', category: 'Risk Management', color: '#00C853' },
+  { slug: 'copy-trading-pros-and-cons', title: 'Copy Trading: What You Gain\nand What You Quietly\nGive Away', category: 'Improvement', color: '#FFB300' },
+  { slug: 'ro-trading-scams-fake-gurus', title: 'Lamborghini-ul din Thumbnail:\nCum Recunosti Tepele\nsi Falsii Guru', category: 'Psihologie', color: '#CE93D8' },
+  { slug: 'ro-prop-firm-vs-own-money', title: 'Prop Firm sau Banii Tai:\nCare Drum Te Face\nCu Adevarat Trader?', category: 'Managementul Riscului', color: '#00C853' },
+  { slug: 'ro-copy-trading-pros-and-cons', title: 'Copy Trading: Ce Castigi\nsi Ce Cedezi Fara\nSa-ti Dai Seama', category: 'Imbunatatire', color: '#FFB300' },
+  { slug: 'de-trading-scams-fake-gurus', title: 'Der Lambo im Thumbnail:\nTrading-Betrug und\nfalsche Gurus erkennen', category: 'Psychologie', color: '#CE93D8' },
+  { slug: 'de-prop-firm-vs-own-money', title: 'Prop Firm oder eigenes Geld:\nWelcher Weg macht dich\nzum Trader?', category: 'Risikomanagement', color: '#00C853' },
+  { slug: 'de-copy-trading-pros-and-cons', title: 'Copy Trading: Was du\ngewinnst und was du\nunbemerkt abgibst', category: 'Verbesserung', color: '#FFB300' },
+  { slug: 'fr-trading-scams-fake-gurus', title: 'La Lambo de la miniature :\nreperer les arnaques\net les faux gourous', category: 'Psychologie', color: '#CE93D8' },
+  { slug: 'fr-prop-firm-vs-own-money', title: 'Prop firm ou ton argent :\nquel chemin fait de toi\nun vrai trader ?', category: 'Gestion du risque', color: '#00C853' },
+  { slug: 'fr-copy-trading-pros-and-cons', title: 'Copy trading : ce que tu\ngagnes et ce que tu\ncedes sans le voir', category: 'Amelioration', color: '#FFB300' },
 ];
 
 // Tools OG images (output to /public/tools/og/)

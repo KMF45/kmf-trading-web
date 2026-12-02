@@ -61,6 +61,9 @@ const PositionSizeCeiling = lazy(() => import('./pages/blog/PositionSizeCeiling'
 const WhenToWithdrawProfits = lazy(() => import('./pages/blog/WhenToWithdrawProfits'));
 const HowManyTradesToKnow = lazy(() => import('./pages/blog/HowManyTradesToKnow'));
 const CorrelationRisk = lazy(() => import('./pages/blog/CorrelationRisk'));
+const TradingScamsFakeGurus = lazy(() => import('./pages/blog/TradingScamsFakeGurus'));
+const PropFirmVsOwnMoney = lazy(() => import('./pages/blog/PropFirmVsOwnMoney'));
+const CopyTradingProsAndCons = lazy(() => import('./pages/blog/CopyTradingProsAndCons'));
 const WhatIsKmfTradingJournalRo = lazy(() => import('./pages/blog/ro/WhatIsKmfTradingJournalRo'));
 const TradingVsGamblingRo = lazy(() => import('./pages/blog/ro/TradingVsGamblingRo'));
 const AnalysisParalysisTradingRo = lazy(() => import('./pages/blog/ro/AnalysisParalysisTradingRo'));
@@ -120,6 +123,15 @@ const HowManyTradesToKnowFr = lazy(() => import('./pages/blog/fr/HowManyTradesTo
 const CorrelationRiskRo = lazy(() => import('./pages/blog/ro/CorrelationRiskRo'));
 const CorrelationRiskDe = lazy(() => import('./pages/blog/de/CorrelationRiskDe'));
 const CorrelationRiskFr = lazy(() => import('./pages/blog/fr/CorrelationRiskFr'));
+const TradingScamsFakeGurusRo = lazy(() => import('./pages/blog/ro/TradingScamsFakeGurusRo'));
+const TradingScamsFakeGurusDe = lazy(() => import('./pages/blog/de/TradingScamsFakeGurusDe'));
+const TradingScamsFakeGurusFr = lazy(() => import('./pages/blog/fr/TradingScamsFakeGurusFr'));
+const PropFirmVsOwnMoneyRo = lazy(() => import('./pages/blog/ro/PropFirmVsOwnMoneyRo'));
+const PropFirmVsOwnMoneyDe = lazy(() => import('./pages/blog/de/PropFirmVsOwnMoneyDe'));
+const PropFirmVsOwnMoneyFr = lazy(() => import('./pages/blog/fr/PropFirmVsOwnMoneyFr'));
+const CopyTradingProsAndConsRo = lazy(() => import('./pages/blog/ro/CopyTradingProsAndConsRo'));
+const CopyTradingProsAndConsDe = lazy(() => import('./pages/blog/de/CopyTradingProsAndConsDe'));
+const CopyTradingProsAndConsFr = lazy(() => import('./pages/blog/fr/CopyTradingProsAndConsFr'));
 const BestTradingJournalAndroid2026De = lazy(() => import('./pages/blog/de/BestTradingJournalAndroid2026De'));
 // German blog articles
 const ProfitFactorVsWinRateDe = lazy(() => import('./pages/blog/de/ProfitFactorVsWinRateDe'));
@@ -307,6 +319,9 @@ function App() {
           <Route path="/blog/when-to-withdraw-trading-profits" element={<WhenToWithdrawProfits />} />
           <Route path="/blog/how-many-trades-to-know-strategy-works" element={<HowManyTradesToKnow />} />
           <Route path="/blog/correlation-risk-trading" element={<CorrelationRisk />} />
+          <Route path="/blog/trading-scams-fake-gurus" element={<TradingScamsFakeGurus />} />
+          <Route path="/blog/prop-firm-vs-own-money" element={<PropFirmVsOwnMoney />} />
+          <Route path="/blog/copy-trading-pros-and-cons" element={<CopyTradingProsAndCons />} />
 
           {/* Tools */}
           <Route path="/tools" element={<ToolsPage />} />
@@ -378,6 +393,15 @@ function App() {
           <Route path="/blog/ro/correlation-risk-trading" element={<CorrelationRiskRo />} />
           <Route path="/blog/de/correlation-risk-trading" element={<CorrelationRiskDe />} />
           <Route path="/blog/fr/correlation-risk-trading" element={<CorrelationRiskFr />} />
+          <Route path="/blog/ro/trading-scams-fake-gurus" element={<TradingScamsFakeGurusRo />} />
+          <Route path="/blog/de/trading-scams-fake-gurus" element={<TradingScamsFakeGurusDe />} />
+          <Route path="/blog/fr/trading-scams-fake-gurus" element={<TradingScamsFakeGurusFr />} />
+          <Route path="/blog/ro/prop-firm-vs-own-money" element={<PropFirmVsOwnMoneyRo />} />
+          <Route path="/blog/de/prop-firm-vs-own-money" element={<PropFirmVsOwnMoneyDe />} />
+          <Route path="/blog/fr/prop-firm-vs-own-money" element={<PropFirmVsOwnMoneyFr />} />
+          <Route path="/blog/ro/copy-trading-pros-and-cons" element={<CopyTradingProsAndConsRo />} />
+          <Route path="/blog/de/copy-trading-pros-and-cons" element={<CopyTradingProsAndConsDe />} />
+          <Route path="/blog/fr/copy-trading-pros-and-cons" element={<CopyTradingProsAndConsFr />} />
           <Route path="/blog/de/best-free-trading-journal-app-android-2026" element={<BestTradingJournalAndroid2026De />} />
           {/* German blog articles */}
           <Route path="/blog/de/profit-factor-vs-win-rate" element={<ProfitFactorVsWinRateDe />} />

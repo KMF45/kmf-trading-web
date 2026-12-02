@@ -5,13 +5,40 @@
     <link>https://kmfjournal.com/blog</link>
     <description>Analyses de trading, guides de l'application et conseils pour traders sérieux. Le blog K.M.F. Trading Journal, en français.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Wed, 02 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kmfjournal.com/blog/fr/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://kmfjournal.com/logo.png</url>
       <title>K.M.F. Trading Journal Blog (Français)</title>
       <link>https://kmfjournal.com/blog</link>
     </image>
+
+    <item>
+      <title>Copy trading : ce que c'est, ce que tu gagnes et ce que tu cèdes sans t'en rendre compte</title>
+      <link>https://kmfjournal.com/blog/fr/copy-trading-pros-and-cons</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/fr/copy-trading-pros-and-cons</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Amélioration</category>
+      <description>Le copy trading te permet de reproduire automatiquement les positions d'un autre trader. Ça ressemble au raccourci dont rêve tout débutant. Comment ça marche vraiment, ce que dit la recherche sur la copie, les coûts cachés, et comment le faire sans abandonner ton propre jugement.</description>
+    </item>
+
+    <item>
+      <title>Prop firm ou ton propre argent : quel chemin fait vraiment de toi un trader ?</title>
+      <link>https://kmfjournal.com/blog/fr/prop-firm-vs-own-money</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/fr/prop-firm-vs-own-money</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Gestion du risque</category>
+      <description>Un compte financé de 100 000 $ pour quelques centaines de dollars, ou un petit compte qui t'appartient vraiment ? Taux de réussite, données sur les payouts, coûts cachés et psychologie des deux chemins — et comment choisir celui qui correspond à qui tu es aujourd'hui.</description>
+    </item>
+
+    <item>
+      <title>La Lambo de la miniature : comment repérer les arnaques au trading et les faux gourous avant qu'ils te repèrent</title>
+      <link>https://kmfjournal.com/blog/fr/trading-scams-fake-gurus</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/fr/trading-scams-fake-gurus</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Psychologie</category>
+      <description>Les Américains ont déclaré 5,7 milliards de dollars de pertes liées aux arnaques à l'investissement en 2024 — plus que pour tout autre type de fraude. Comment fonctionnent les faux gourous, les groupes de signaux et les « account managers », les signaux d'alerte qu'ils partagent tous, et un test de 60 secondes qui protège ton argent.</description>
+    </item>
 
     <item>
       <title>Risque de corrélation : pourquoi trois trades à 1 % ne sont souvent qu'un seul trade à 3 %</title>

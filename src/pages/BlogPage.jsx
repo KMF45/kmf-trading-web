@@ -8,6 +8,33 @@ import blogTranslations from '../i18n/blogTranslations';
 
 export const posts = [
   {
+    slug: 'trading-scams-fake-gurus',
+    title: "The Lambo in the Thumbnail: How to Spot Trading Scams and Fake Gurus Before They Spot You",
+    excerpt: "Americans reported $5.7 billion lost to investment scams in 2024 — more than any other fraud type. How fake gurus, signal groups and \"account managers\" really work, the red flags they all share, and a 60-second test that protects your money.",
+    category: 'Psychology',
+    date: 'December 2, 2026',
+    readTime: '12 min read',
+    categoryColor: '#CE93D8',
+  },
+  {
+    slug: 'prop-firm-vs-own-money',
+    title: "Prop Firm vs Your Own Money: Which Path Actually Makes You a Trader?",
+    excerpt: "A $100,000 funded account for a few hundred dollars, or a small account that is truly yours? Pass rates, payout data, hidden costs and the psychology of both paths — and how to choose the one that fits who you are right now.",
+    category: 'Risk Management',
+    date: 'December 2, 2026',
+    readTime: '12 min read',
+    categoryColor: '#00C853',
+  },
+  {
+    slug: 'copy-trading-pros-and-cons',
+    title: "Copy Trading: What It Is, What You Gain, and What You Quietly Give Away",
+    excerpt: "Copy trading lets you mirror another trader's positions automatically. It sounds like the shortcut every beginner dreams of. How it really works, what the research says about copying, the hidden costs, and how to do it without handing over your judgement.",
+    category: 'Improvement',
+    date: 'December 2, 2026',
+    readTime: '12 min read',
+    categoryColor: '#FFB300',
+  },
+  {
     slug: 'correlation-risk-trading',
     title: 'Correlation Risk: Why Three 1% Trades Are Often One 3% Trade',
     excerpt: "You opened three positions risking 1% each. If they share a driver, they behave like a single 2.85% position — and all three stop out together 47% of the time instead of 22%. The math, the clusters nobody sees, and how to size a correlated basket.",

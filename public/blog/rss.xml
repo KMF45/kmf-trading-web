@@ -5,13 +5,40 @@
     <link>https://kmfjournal.com/blog</link>
     <description>Trading insights, app guides, and tips for serious traders. The K.M.F. Trading Journal blog.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kmfjournal.com/blog/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://kmfjournal.com/logo.png</url>
       <title>K.M.F. Trading Journal Blog</title>
       <link>https://kmfjournal.com/blog</link>
     </image>
+
+    <item>
+      <title>The Lambo in the Thumbnail: How to Spot Trading Scams and Fake Gurus Before They Spot You</title>
+      <link>https://kmfjournal.com/blog/trading-scams-fake-gurus</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/trading-scams-fake-gurus</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Psychology</category>
+      <description>Americans reported $5.7 billion lost to investment scams in 2024 — more than any other fraud type. How fake gurus, signal groups and "account managers" really work, the red flags they all share, and a 60-second test that protects your money.</description>
+    </item>
+
+    <item>
+      <title>Prop Firm vs Your Own Money: Which Path Actually Makes You a Trader?</title>
+      <link>https://kmfjournal.com/blog/prop-firm-vs-own-money</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/prop-firm-vs-own-money</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Risk Management</category>
+      <description>A $100,000 funded account for a few hundred dollars, or a small account that is truly yours? Pass rates, payout data, hidden costs and the psychology of both paths — and how to choose the one that fits who you are right now.</description>
+    </item>
+
+    <item>
+      <title>Copy Trading: What It Is, What You Gain, and What You Quietly Give Away</title>
+      <link>https://kmfjournal.com/blog/copy-trading-pros-and-cons</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/copy-trading-pros-and-cons</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Improvement</category>
+      <description>Copy trading lets you mirror another trader's positions automatically. It sounds like the shortcut every beginner dreams of. How it really works, what the research says about copying, the hidden costs, and how to do it without handing over your judgement.</description>
+    </item>
 
     <item>
       <title>Correlation Risk: Why Three 1% Trades Are Often One 3% Trade</title>
