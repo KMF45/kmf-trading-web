@@ -15,7 +15,9 @@ import { fileURLToPath } from 'url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DIST = join(__dirname, '..', 'dist');
-const PORT = 4173;
+const PORT = Number(process.env.PRERENDER_PORT) || 4173;
+const CONCURRENCY = Number(process.env.PRERENDER_CONCURRENCY) || 4;
+const ROUTE_TIMEOUT_MS = 60000; // hard cap per page — a hung Chromium never stalls the build
 
 const routes = [
   // Priority pages first (homepage, about, blog index, categories)
@@ -296,46 +298,15 @@ function startServer() {
     res.end(indexHtml);
   });
 
-  return new Promise(resolve => server.listen(PORT, () => resolve(server)));
+  return new Promise((resolve, reject) => {
+    server.once('error', err => reject(err.code === 'EADDRINUSE'
+      ? new Error(`port ${PORT} is busy — free it or run with PRERENDER_PORT=<other port>`)
+      : err));
+    server.listen(PORT, () => resolve(server));
+  });
 }
 
-async function prerender() {
-  console.log('Starting prerender...');
-  const server = await startServer();
-
-  const browser = await puppeteer.launch({
-    args: chromium.args,
-    defaultViewport: chromium.defaultViewport,
-    executablePath: await chromium.executablePath(),
-    headless: chromium.headless,
-  });
-
-  let rendered = 0;
-  const page = await browser.newPage();
-
-  for (const route of routes) {
-    try {
-      const url = `http://localhost:${PORT}${route}`;
-      await page.goto(url, { waitUntil: 'networkidle0', timeout: 15000 });
-
-      // Wait a bit for React to settle and useEffect to fire
-      await new Promise(r => setTimeout(r, 1500));
-
-      // Scroll the whole page so every IntersectionObserver fires. Without this,
-      // count-up components (StatsStrip) are snapshotted at their initial 0 and
-      // Google indexes "0%" instead of the real figure.
-      await page.evaluate(async () => {
-        const step = window.innerHeight;
-        for (let y = 0; y < document.body.scrollHeight; y += step) {
-          window.scrollTo(0, y);
-          await new Promise(r => setTimeout(r, 120));
-        }
-        window.scrollTo(0, 0);
-      });
-      // Let the count-up animations (1200ms + stagger) run to completion.
-      await new Promise(r => setTimeout(r, 1800));
-
-      var html = await page.content();
+function postProcess(route, html) {
 
     // Remove homepage-only JSON-LD from non-homepage routes
     // (SoftwareApplication, FAQPage, Organization, WebSite, homepage BreadcrumbList)
@@ -366,26 +337,110 @@ async function prerender() {
       );
     }
 
-    // Write to dist
-    const outDir = route === '/' ? DIST : join(DIST, route);
-    mkdirSync(outDir, { recursive: true });
-    const outFile = join(outDir, 'index.html');
-    writeFileSync(outFile, html);
-    rendered++;
-    console.log(`  ✓ ${route}`);
-    } catch (err) {
-      console.error(`  ✗ ${route} — ${err.message}`);
+    return html;
+}
+
+// Resolved once: chromium.executablePath() unpacks the binary to /tmp, and parallel
+// calls race on that file (spawn ETXTBSY).
+let executablePathPromise;
+
+async function launchBrowser() {
+  executablePathPromise ??= chromium.executablePath();
+  return puppeteer.launch({
+    args: chromium.args,
+    defaultViewport: chromium.defaultViewport,
+    executablePath: await executablePathPromise,
+    headless: chromium.headless,
+  });
+}
+
+async function renderRoute(page, route) {
+  const url = `http://localhost:${PORT}${route}`;
+  await page.goto(url, { waitUntil: 'networkidle0', timeout: 15000 });
+
+  // Wait a bit for React to settle and useEffect to fire
+  await new Promise(r => setTimeout(r, 1500));
+
+  // Scroll the whole page so every IntersectionObserver fires. Without this,
+  // count-up components (StatsStrip) are snapshotted at their initial 0 and
+  // Google indexes "0%" instead of the real figure.
+  await page.evaluate(async () => {
+    const step = window.innerHeight;
+    for (let y = 0; y < document.body.scrollHeight; y += step) {
+      window.scrollTo(0, y);
+      await new Promise(r => setTimeout(r, 120));
     }
+    window.scrollTo(0, 0);
+  });
+  // Let the count-up animations (1200ms + stagger) run to completion.
+  await new Promise(r => setTimeout(r, 1800));
+
+  return page.content();
+}
+
+function withTimeout(promise, ms) {
+  let timer;
+  const timeout = new Promise((_, reject) => {
+    timer = setTimeout(() => reject(new Error(`timed out after ${ms / 1000}s`)), ms);
+  });
+  return Promise.race([promise, timeout]).finally(() => clearTimeout(timer));
+}
+
+async function prerender() {
+  console.log(`Starting prerender (${routes.length} routes, ${CONCURRENCY} workers)...`);
+  const server = await startServer();
+
+  const queue = [...routes];
+  const failed = [];
+  let rendered = 0;
+
+  // Each worker owns its own browser: @sparticuz/chromium runs --single-process,
+  // so sharing one browser between parallel pages is unreliable.
+  async function worker() {
+    let browser = await launchBrowser();
+    let page = await browser.newPage();
+
+    const restart = async () => {
+      try { await browser.close(); } catch {}
+      browser = await launchBrowser();
+      page = await browser.newPage();
+    };
+
+    while (queue.length) {
+      const route = queue.shift();
+      for (let attempt = 1; attempt <= 2; attempt++) {
+        try {
+          const html = postProcess(route, await withTimeout(renderRoute(page, route), ROUTE_TIMEOUT_MS));
+          const outDir = route === '/' ? DIST : join(DIST, route);
+          mkdirSync(outDir, { recursive: true });
+          writeFileSync(join(outDir, 'index.html'), html);
+          rendered++;
+          console.log(`  ✓ ${route}`);
+          break;
+        } catch (err) {
+          console.error(`  ✗ ${route} (attempt ${attempt}) — ${err.message}`);
+          await restart(); // a hung or crashed page leaves the browser unusable
+          if (attempt === 2) failed.push(route);
+        }
+      }
+    }
+
+    try { await browser.close(); } catch {}
   }
 
-  await page.close();
-  await browser.close();
+  await Promise.all(Array.from({ length: Math.min(CONCURRENCY, routes.length) }, worker));
+
   server.close();
   console.log(`Done — ${rendered}/${routes.length} pages prerendered.`);
+  if (failed.length) {
+    // Fail the build: shipping a page without prerendered HTML hides it from Google.
+    throw new Error(`${failed.length} route(s) failed after retry: ${failed.join(', ')}`);
+  }
 }
 
 prerender().catch(err => {
   console.error('Prerender failed:', err.message);
-  console.log('Build will continue without prerendering.');
-  process.exit(0); // Don't fail the build
+  // Exit non-zero so the build (and the Vercel deploy) stops instead of
+  // silently shipping pages without prerendered HTML.
+  process.exit(1);
 });
