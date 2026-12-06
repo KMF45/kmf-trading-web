@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LiquidHours Session Clock</title>
+<meta name="description" content="A 24-hour forex session clock for Android. See which sessions are open, when they overlap and how long is left, in your own time zone.">
+<meta name="theme-color" content="#060b14">
+<link rel="canonical" href="https://kmfjournal.com/liquidhours">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LiquidHours: forex session clock for Android">
+<meta property="og:description" content="See which forex sessions are open right now, in your own time zone.">
+<meta property="og:url" content="https://kmfjournal.com/liquidhours">
+<meta property="og:image" content="https://kmfjournal.com/liquidhours/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='20 10 160 180'%3E%3Cpath fill='%234a9fff' d='M48 36h22v92c0 14 8 22 22 22h14s-2 14-16 14H70c-14 0-22-8-22-22z'/%3E%3Cpath fill='%237ad6ff' opacity='.6' d='M132 36h22v128h-22v-46h-30c-8 0-10-6-10-10v-8c0-4 4-10 10-10h30z'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"LiquidHours","operatingSystem":"Android","applicationCategory":"FinanceApplication","url":"https://kmfjournal.com/liquidhours","installUrl":"https://play.google.com/store/apps/details?id=com.kmf.fxsessions.pro","author":{"@type":"Organization","name":"KMF Development"}}</script>
+<style>
+/* VOICE a precise instrument, shown off like a poster
+   IDEA the page is one trading day; scrolling turns the clock's hand through it
+   PICTURE the app's own 24h dial, live, liquidity drawn as light flowing along open sessions
+   COLOUR the app's navy and four session colours; gold reserved for the overlap and the closing field
+   TYPE Archivo, expanded like dial lettering for titles, normal width for text
+   LAYOUT laptop: text left, dial pinned right; phone: text above, dial pinned to the bottom */
+@font-face{font-family:Archivo;src:url(/liquidhours/fonts/archivo-latin.woff2) format("woff2"),url(fonts/archivo-latin.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Archivo;src:url(/liquidhours/fonts/archivo-latin-ext.woff2) format("woff2"),url(fonts/archivo-latin-ext.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
+@property --tint{syntax:"<color>";inherits:true;initial-value:#4a9fff}
+:root{color-scheme:dark;--bg:#060b14;--card:#101c2e;--line:#1e3050;--ink:#e8edf2;--soft:#a3b4c8;--syd:#a855f7;--tok:#ff8c42;--lon:#4a9fff;--ny:#36d399;--gold:#ffd93d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2{font-stretch:118%;font-weight:650;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,4.6vw,66px)}
+h2{font-size:clamp(30px,3.6vw,50px)}
+p{margin:0;max-width:36em;text-wrap:pretty}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:1400px;margin:auto;padding-inline:max(4vw,18px)}
+.band{padding-block:clamp(64px,9vw,130px)}
+.soft{color:var(--soft)}
+
+header{position:fixed;inset:0 0 auto;z-index:9;background:linear-gradient(var(--bg) 55%,transparent)}
+header .wrap{display:flex;align-items:center;gap:26px;height:72px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:650;font-stretch:112%;text-decoration:none;margin-right:auto;min-height:44px}
+.logo svg{width:26px;height:30px}
+header nav{display:flex;gap:26px}
+header nav a{text-decoration:none;color:var(--soft);padding:10px 0;transition:color .2s}
+header nav a:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:22px;background:var(--bg)}
+.lang button{border:0;background:none;min-width:46px;height:42px;border-radius:21px;color:var(--soft);font-size:15px}
+.lang button[aria-pressed=true]{background:var(--card);color:var(--ink)}
+
+.cta{position:relative;display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 26px;border-radius:28px;background:var(--ink);color:var(--bg);font-weight:650;text-decoration:none;overflow:hidden;isolation:isolate;transition:transform .25s cubic-bezier(.2,1.6,.4,1)}
+.cta svg{width:18px;height:20px;flex:none}
+.cta::before{content:"";position:absolute;z-index:-1;left:-10%;width:120%;aspect-ratio:1;top:110%;border-radius:42%;background:var(--gold);transition:top .7s cubic-bezier(.2,.7,.2,1),rotate 1s}
+.cta:hover::before{top:-60%;rotate:140deg}
+.cta:active{transform:scale(.96)}
+
+.track{position:relative;display:grid;transition:--tint 1.1s}
+.track::before{content:"";grid-area:1/1;position:sticky;top:0;height:100svh;background:radial-gradient(circle at 72% 52%,color-mix(in srgb,var(--tint) 24%,transparent),transparent 56%);pointer-events:none}
+.days{grid-area:1/1;position:relative;width:100%;max-width:1400px;margin:auto;padding-inline:max(4vw,18px)}
+.days article{min-height:100svh;width:41%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:22px;padding-block:80px}
+.days article>p:not(.hrs):not(.live){color:var(--soft)}
+.live{font-size:clamp(18px,1.6vw,23px);line-height:1.4;min-height:2.8em}
+.hrs{display:flex;align-items:center;gap:12px;font-weight:600;font-variant-numeric:tabular-nums}
+.hrs::before{content:"";width:34px;height:10px;border-radius:5px;background:var(--c);flex:none}
+.dialcol{grid-area:1/1;pointer-events:none}
+.stick{position:sticky;top:0;height:100svh;max-width:1400px;margin:auto;padding:72px max(4vw,18px) 24px;display:flex;justify-content:flex-end;align-items:center}
+.dial{position:relative;width:min(54%,calc(100svh - 104px));aspect-ratio:1;container-type:inline-size;pointer-events:auto}
+.dial canvas{position:absolute;inset:0;width:100%;height:100%}
+.hub{position:absolute;inset:0;display:grid;place-content:center;text-align:center;pointer-events:none}
+.hub b{font-size:8cqw;font-weight:600;font-stretch:108%;line-height:1;font-variant-numeric:tabular-nums}
+.hub span{font-size:max(13px,2.3cqw);color:var(--soft);line-height:1.2;margin-top:1cqw}
+@media(hover:hover){.dial canvas{cursor:grab}.dial canvas:active{cursor:grabbing}}
+
+.strip{margin-top:48px;position:relative}
+.row{display:grid;grid-template-columns:7.5em 1fr;align-items:center;margin-bottom:12px}
+.row>b{font-weight:600}
+.lane{position:relative;height:58px;border-radius:12px;background:#0a1120;overflow:hidden}
+.seg{position:absolute;inset-block:0;background:var(--c);opacity:.36;transition:opacity .6s}
+.on .seg{opacity:1}
+.row small{grid-column:2;font-size:15px;color:var(--soft);font-variant-numeric:tabular-nums;padding-top:3px}
+.nowbox{position:absolute;inset:0 0 0 7.5em;pointer-events:none}
+.now{position:absolute;top:-10px;bottom:0;width:2px;background:var(--ink)}
+.now::before{content:"";position:absolute;top:-6px;left:-5px;width:12px;height:12px;border-radius:50%;background:var(--ink);animation:ping 2.4s infinite}
+@keyframes ping{from{box-shadow:0 0 0 0 #e8edf288}to{box-shadow:0 0 0 18px #e8edf200}}
+.axis{margin-left:127.5px;display:flex;justify-content:space-between;color:var(--soft);font-size:14px;font-variant-numeric:tabular-nums}
+
+.alerts{background:#0b1a33;overflow:clip}
+.alerts .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6vw;align-items:end}
+.ctl{padding-block:clamp(64px,9vw,130px);display:grid;gap:26px}
+fieldset{border:0;padding:0;margin:0}
+legend{padding:0;margin-bottom:10px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:46px;padding:0 17px;border-radius:23px;border:1px solid #2c4872;background:none;transition:background .2s,color .2s,transform .2s}
+.chips button:hover{border-color:var(--soft)}
+.chips button:active{transform:scale(.94)}
+.chips button[aria-pressed=true]{background:var(--c,var(--ink));border-color:transparent;color:#060b14;font-weight:600}
+.phone{width:min(100%,390px);height:600px;margin:64px auto 0;border-radius:52px 52px 0 0;padding:11px 11px 0;background:linear-gradient(100deg,#42536b,#141c29 12% 88%,#33435a)}
+.scr{height:100%;border-radius:42px 42px 0 0;padding:16px 16px 0;overflow:hidden;background:radial-gradient(90% 60% at 80% 100%,#1f5aa5,transparent),radial-gradient(80% 50% at 0 60%,#4b2a86,transparent),#0a1428;display:flex;flex-direction:column;gap:16px;position:relative}
+.bar{display:flex;justify-content:space-between;font-size:14px;font-weight:600;padding:0 14px}
+.bar i{width:24px;height:12px;border:1.5px solid;border-radius:4px;background:linear-gradient(90deg,currentColor 70%,transparent 70%);margin-top:5px}
+.note{display:grid;grid-template-columns:42px 1fr auto;gap:2px 12px;padding:14px;border-radius:22px;background:#1b2b45;font-size:15px;line-height:1.35}
+.note svg{grid-row:1/3;width:42px;height:42px;padding:8px;border-radius:50%;background:#060b14}
+.note time{font-size:13px;color:var(--soft);white-space:nowrap}
+.note span{grid-column:2/4;color:#c9d6e6}
+.wid{background:#080e1a;border-radius:24px;padding:16px 18px;font-size:14px}
+.wid .top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1a2740;padding-bottom:10px;margin-bottom:8px;line-height:1.2}
+.wid .top b{display:block;font-size:30px;font-weight:600;font-variant-numeric:tabular-nums}
+.pill{font-size:13px;font-weight:700;padding:5px 12px;border-radius:12px}
+.wr{display:grid;grid-template-columns:4px 5.4em 1fr auto;gap:11px;align-items:center;height:31px;color:#8395ab}
+.wr i{width:4px;height:20px;border-radius:2px;background:var(--c);opacity:.35}
+.wr.on{color:var(--ink);font-weight:600}.wr.on i{opacity:1}.wr.on em{color:var(--c)}
+.wr em{font-style:normal}
+.wid .ft{padding-top:8px;color:var(--soft)}
+.apps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:8px 10px}
+.apps i{aspect-ratio:1;border-radius:34%;background:#ffffff1c}
+.apps svg{width:100%;aspect-ratio:1;border-radius:34%;background:#060b14;padding:20%}
+
+.pairs{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:6vw;align-items:stretch}
+.pk{display:grid;gap:22px;align-content:start}
+.vol{background:var(--card);border-radius:28px;padding:clamp(20px,3vw,38px);display:flex;flex-direction:column;min-height:420px}
+.vol>b{font-size:clamp(34px,4vw,54px);font-stretch:118%;font-weight:650;line-height:1.1}
+.cols{flex:1;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(8px,1.5vw,18px);margin-top:24px;text-align:center;font-size:14px;line-height:1.3}
+.cols div{display:flex;flex-direction:column;gap:8px}
+.cols span{min-height:2.6em}
+.tube{flex:1;min-height:200px;position:relative;border-radius:18px;overflow:hidden;background:#0a1120}
+.tube i{position:absolute;inset:0;background:var(--c);transform:translateY(calc(100% - var(--v)*25%));transition:transform .9s cubic-bezier(.3,1.35,.5,1)}
+.tube i::before{content:"";position:absolute;left:-60%;width:220%;bottom:calc(100% - 9px);height:15px;background:radial-gradient(50% 100% at 50% 100%,var(--c) 98%,transparent) 0/50% 100%;animation:wave 3.6s linear infinite}
+@keyframes wave{to{transform:translateX(-25%)}}
+
+.end{background:var(--gold);color:#0a1120}
+.end .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:40px 6vw;align-items:center}
+.end h2{font-size:clamp(44px,7.6vw,108px);font-weight:750}
+.end ul{list-style:none;margin:0 0 28px;padding:0;font-size:19px}
+.end li{padding:11px 0;border-bottom:1.5px solid #0a112030}
+.end .cta{background:#060b14;color:var(--ink)}
+.end .cta::before{background:var(--lon)}
+.end .cta:hover{color:#060b14}
+footer{padding-block:44px;color:var(--soft);font-size:15px}
+footer .wrap{display:grid;gap:18px}
+footer p{max-width:62em}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 26px}
+footer nav a{padding:10px 0}
+
+@media(max-width:860px){header nav{display:none}}
+@media(max-width:700px){
+.days article{width:100%;justify-content:flex-start;padding-top:88px;gap:15px;font-size:16px;line-height:1.45}
+.live{min-height:0;font-size:17px}
+.track::before{background:none}
+.stick{top:52svh;height:48svh;padding:20px 12px 12px;justify-content:center;background:radial-gradient(circle at 50% 55%,color-mix(in srgb,var(--tint) 26%,transparent),transparent 68%),linear-gradient(transparent,#060b14 44px)}
+.dialcol{padding-top:52svh}
+.dial{width:min(100%,calc(48svh - 32px))}
+.hub b{font-size:8.4cqw}.hub span{display:none}
+.row{grid-template-columns:1fr}.row small{grid-column:1;order:2}.row>b{padding-bottom:4px}.lane{height:40px}
+.nowbox{left:0}.axis{margin-left:0}
+.alerts .wrap,.pairs,.end .wrap{grid-template-columns:minmax(0,1fr)}
+.alerts .wrap{gap:0}.ctl{padding-bottom:0}.phone{margin-top:44px;height:560px}
+#cp{display:grid;grid-template-rows:repeat(3,auto);grid-auto-flow:column;grid-auto-columns:max-content;overflow-x:auto;margin-inline:-18px;padding:4px 18px 10px}
+}
+@media(max-width:700px) and (max-height:700px){.days article{padding-top:72px;gap:10px}h1{font-size:30px}}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="lg" x2="0" y2="1"><stop stop-color="#7ad6ff"/><stop offset="1" stop-color="#1f7fd6"/></linearGradient>
+<symbol id="mk" viewBox="40 30 122 146"><path fill="url(#lg)" d="M48 36h22v92c0 14 8 22 22 22h14s-2 14-16 14H70c-14 0-22-8-22-22z"/><path fill="url(#lg)" opacity=".55" d="M132 36h22v128h-22v-46h-30c-8 0-10-6-10-10v-8c0-4 4-10 10-10h30z"/><circle cx="100" cy="170" r="4" fill="#7ad6ff"/></symbol>
+<symbol id="pl" viewBox="0 0 18 20"><path fill="currentColor" d="M1 1.6v16.8c0 .9 1 1.5 1.8 1l14-8.4c.8-.5.8-1.5 0-2L2.8.6C2 .1 1 .7 1 1.6z"/></symbol></defs></svg>
+
+<header><div class="wrap">
+<a class="logo" href="#top"><svg aria-hidden="true"><use href="#mk"/></svg>LiquidHours</a>
+<nav><a href="#hours" data-ro="Program">Hours</a><a href="#alerts" data-ro="Alerte">Alerts</a><a href="#pairs" data-ro="Perechi">Pairs</a></nav>
+<div class="lang" role="group" aria-label="Language"><button id="en" lang="en">EN</button><button id="ro" lang="ro">RO</button></div>
+</div></header>
+
+<main id="top">
+<section class="track" id="track">
+<div class="days">
+<article><h1 data-ro="Ce piață forex e deschisă acum?">Which forex market is open now?</h1><p class="live" id="live"></p><a class="cta play"><svg aria-hidden="true"><use href="#pl"/></svg><span data-ro="Ia-o de pe Google Play">Get it on Google Play</span></a></article>
+<article><h2 data-ro="Sydney începe ziua în liniște">Sydney starts the day quietly</h2><p class="hrs" style="--c:var(--syd)"></p><p data-ro="Mișcări mici, spread-uri mai largi. Perechile cu AUD și NZD sunt cele mai active.">Small ranges and wider spreads. AUD and NZD pairs see most of the action.</p></article>
+<article><h2 data-ro="Tokyo pune yenul în mișcare">Tokyo gets the yen moving</h2><p class="hrs" style="--c:var(--tok)"></p><p data-ro="Perechile cu JPY prind viteză. Începutul luminos al fiecărui arc este kill zone, primele două ore ale sesiunii.">JPY pairs pick up. The brighter start of every arc is the kill zone, the session’s first two hours.</p></article>
+<article><h2 data-ro="Londra trezește piața">London wakes the market up</h2><p class="hrs" style="--c:var(--lon)"></p><p data-ro="Lichiditatea crește și spread-urile se strâng. Ora de vară se ajustează singură, deci deschiderea e corectă și în săptămânile în care Londra și New York o schimbă la date diferite.">Liquidity builds and spreads tighten. Daylight saving is handled for you, even in the weeks when London and New York change on different dates.</p></article>
+<article><h2 data-ro="Apoi Londra și New York se suprapun">Then London and New York overlap</h2><p class="hrs" style="--c:var(--gold)"></p><p data-ro="Câteva ore, ambele centre sunt deschise. De obicei e cea mai lichidă parte a zilei, iar ceasul o arată cu auriu.">For a few hours both centres are open. It is usually the most liquid part of the day, and the clock marks it in gold.</p></article>
+<article><h2 data-ro="New York închide ziua">New York closes the day</h2><p class="hrs" style="--c:var(--ny)"></p><p data-ro="Perechile cu USD conduc până când Londra pleacă acasă și ritmul scade. Apoi cercul o ia de la capăt, cinci zile pe săptămână.">USD pairs lead until London goes home and the pace drops. Then the circle starts again, five days a week.</p></article>
+</div>
+<div class="dialcol"><div class="stick"><div class="dial"><canvas id="cv" role="img" aria-label="24-hour clock with the Sydney, Tokyo, London and New York sessions"></canvas><div class="hub" aria-hidden="true"><b id="hub"></b><span data-ro="ora ta">your time</span></div></div></div></div>
+</section>
+
+<section class="band wrap" id="hours"><h2 data-ro="Programul sesiunilor, la ora ta">Session hours, in your time</h2>
+<div class="strip" id="strip"></div><div class="axis"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div></section>
+
+<section class="alerts" id="alerts"><div class="wrap">
+<div class="ctl"><h2 data-ro="Te anunță înainte să se deschidă">It tells you before they open</h2><p class="soft" data-ro="Alege ce urmărești și cu cât timp înainte. Widgetul ține ora și sesiunile pe ecranul principal, fără să deschizi aplicația.">Choose what to follow and how early. The widget keeps the time and sessions on your home screen, so you can check without opening the app.</p>
+<fieldset><legend data-ro="Anunță-mă pentru">Alert me for</legend><div class="chips" id="cs"></div></fieldset>
+<fieldset><legend data-ro="Cu cât timp înainte">How early</legend><div class="chips" id="cm"></div></fieldset></div>
+<div class="phone"><div class="scr"><div class="bar"><span id="st"></span><i></i></div><div class="note" id="note" aria-live="polite"><svg aria-hidden="true"><use href="#mk"/></svg><b id="nt"></b><time id="nd"></time><span id="nm"></span></div><div class="wid" id="wid"></div><div class="apps" aria-hidden="true"><svg><use href="#mk"/></svg><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
+</div></section>
+
+<section class="band wrap pairs" id="pairs">
+<div class="pk"><h2 data-ro="Perechea ta, sesiune cu sesiune">Your pair, session by session</h2><p class="soft" data-ro="38 de instrumente: perechi forex, metale, indici și mărfuri. Atinge unul ca să vezi când e de obicei activ.">38 instruments across forex, metals, indices and commodities. Tap one to see when it usually moves.</p><div class="chips" id="cp"></div></div>
+<div class="vol"><b id="vn"></b><div class="cols" id="vc"></div></div></section>
+
+<section class="band end"><div class="wrap"><h2 data-ro="Plătești o dată. E a ta.">Pay once. It’s yours.</h2><div><ul><li data-ro="Fără abonament">No subscription</li><li data-ro="Fără reclame">No ads</li><li data-ro="Fără cont, fără date colectate">No account, no data collected</li><li data-ro="În română și engleză">In English and Romanian</li></ul><a class="cta play"><svg aria-hidden="true"><use href="#pl"/></svg><span data-ro="Ia-o de pe Google Play">Get it on Google Play</span></a></div></div></section>
+</main>
+<footer><div class="wrap"><p data-ro="LiquidHours este o aplicație informativă și nu oferă sfaturi financiare. Tranzacționarea forex implică un risc ridicat și poți pierde banii investiți. Nivelurile de volatilitate sunt tipice, nu predicții.">LiquidHours is for information only and is not financial advice. Trading forex carries a high level of risk and you can lose your money. Volatility levels are typical patterns, not predictions.</p>
+<nav><a href="https://kmfjournal.com/liquidhours/privacy-policy" data-ro="Confidențialitate">Privacy policy</a><a href="https://kmfjournal.com/liquidhours/terms-of-use" data-ro="Termeni">Terms of use</a><a href="mailto:contact@kmfjournal.com">contact@kmfjournal.com</a><a href="https://kmfjournal.com/">KMF Trading Journal</a></nav>
+<p>© 2026 KMF Development. <span data-ro="Google Play este marcă înregistrată a Google LLC.">Google Play is a trademark of Google LLC.</span></p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),all=q=>[...document.querySelectorAll(q)];
+const S=[{n:'Sydney',r:'Sydney',k:'SYD',z:'Australia/Sydney',o:8,c:'#a855f7'},{n:'Tokyo',r:'Tokyo',k:'TKY',z:'Asia/Tokyo',o:9,c:'#ff8c42'},{n:'London',r:'Londra',k:'LDN',z:'Europe/London',o:8,c:'#4a9fff'},{n:'New York',r:'New York',k:'NYC',z:'America/New_York',o:8,c:'#36d399'}];
+const GOLD='#ffd93d',DAY=1440,MIN=6e4,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let ro=(navigator.language||'').startsWith('ro');
+try{const l=localStorage.getItem('lh-lang');if(l)ro=l==='ro'}catch(e){}
+const T=(e,r)=>ro?r:e,nm=s=>ro?s.r:s.n,mod=(a,b)=>((a%b)+b)%b,p2=n=>String(n).padStart(2,'0');
+const hm=m=>{m=mod(Math.floor(m),DAY);return p2(Math.floor(m/60))+':'+p2(m%60)};
+const dur=m=>{const d=Math.floor(m/DAY),h=Math.floor(m%DAY/60),q=Math.floor(m%60);return d?d+T(d>1?' days ':' day ',d>1?' zile ':' zi ')+h+' h':(h?h+' h ':'')+q+' min'};
+// time zones
+const fm={};
+const parts=(z,t)=>{fm[z]??=new Intl.DateTimeFormat('en-US',{timeZone:z,hourCycle:'h23',weekday:'short',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric'});const o={};for(const p of fm[z].formatToParts(t))o[p.type]=p.value;return o};
+const off=(z,t)=>{const p=parts(z,t);return Math.round((Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute)-Math.floor(t/MIN)*MIN)/MIN)};
+const market=t=>{const p=parts('America/New_York',t);if((p.month==='1'&&p.day==='1')||(p.month==='12'&&p.day==='25'))return false;if(p.weekday==='Sat')return false;if(p.weekday==='Sun')return +p.hour>=17;if(p.weekday==='Fri')return +p.hour<17;return true};
+let st={};
+const lm=()=>{const d=new Date();return d.getHours()*60+d.getMinutes()+d.getSeconds()/60};
+const inS=(i,m)=>mod(m-st.a[i],DAY)<540;
+function compute(){
+ const t=Date.now(),lo=-new Date().getTimezoneOffset();
+ st.utc=S.map(s=>mod(s.o*60-off(s.z,t),DAY));
+ st.a=st.utc.map(u=>mod(u+lo,DAY));
+ st.mk=market(t);st.m=Math.floor(lm());
+ st.open=S.map((s,i)=>st.mk&&inS(i,st.m));
+ st.ov=mod(st.a[3]-st.a[2],DAY);st.ovA=st.a[3];st.ovE=st.a[2]+540;
+ st.re=0;
+ if(!st.mk){let x=Math.ceil(t/(15*MIN))*15*MIN;for(let i=0;i<500&&!market(x);i++)x+=15*MIN;st.re=Math.ceil((x-t)/MIN)}
+}
+const left=i=>st.open[i]?540-mod(st.m-st.a[i],DAY):mod(st.a[i]-st.m,DAY);
+function nextOpen(u){const t=Date.now(),d=new Date();const b=Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate());for(let k=0;k<9;k++){const x=b+k*DAY*MIN+u*MIN;if(x>t&&market(x))return new Date(x)}return new Date(t)}
+
+// text that changes every minute
+let sel=2,mins=15,pair='EUR/USD';
+const row=i=>{const a=st.a[i],e=a+540,seg=(x,y)=>`<i class="seg" style="left:${x/14.4}%;width:${(y-x)/14.4}%"></i>`;
+ return `<div class="row ${st.open[i]?'on':''}" style="--c:${S[i].c}"><b>${nm(S[i])}</b><div class="lane">${e>DAY?seg(a,DAY)+seg(0,e-DAY):seg(a,e)}</div><small>${hm(a)} – ${hm(e)}${st.mk?', '+(st.open[i]?T('closes in ','se închide în '):T('opens in ','se deschide în '))+dur(left(i)):''}</small></div>`};
+function tell(){
+ const o=S.map((s,i)=>i).filter(i=>st.open[i]);
+ if(!st.mk)return T(`None. Forex is closed, and it reopens in ${dur(st.re)}.`,`Niciuna. Forex e închis și se redeschide în ${dur(st.re)}.`);
+ if(!o.length){const i=[0,1,2,3].sort((x,y)=>left(x)-left(y))[0];return T(`None for the moment. ${S[i].n} opens in ${dur(left(i))}.`,`Niciuna pe moment. ${S[i].r} se deschide în ${dur(left(i))}.`)}
+ const first=o.reduce((x,y)=>left(y)<left(x)?y:x),list=o.map(i=>nm(S[i])),txt=list.length>1?list.slice(0,-1).join(', ')+T(' and ',' și ')+list.at(-1):list[0];
+ return o.length>1?T(`${txt}. ${S[first].n} closes first, in ${dur(left(first))}.`,`${txt}. ${S[first].r} se închide prima, în ${dur(left(first))}.`):T(`${txt}, for another ${dur(left(first))}.`,`${txt}, încă ${dur(left(first))}.`);
+}
+function render(){
+ compute();
+ $('live').textContent=tell();
+ all('.hrs').forEach((e,i)=>{const[a,b]=i<3?[st.a[i],st.a[i]+540]:i===3?[st.ovA,st.ovE]:[st.a[3],st.a[3]+540];e.textContent=T(`${hm(a)} to ${hm(b)}, your time`,`${hm(a)} – ${hm(b)}, ora ta`)});
+ $('strip').innerHTML=S.map((s,i)=>row(i)).join('')+`<div class="nowbox"><i class="now" style="left:${st.m/14.4}%"></i></div>`;
+ $('st').textContent=hm(st.m);
+ const day=new Intl.DateTimeFormat(ro?'ro':'en',{weekday:'long'}).format(new Date());
+ const both=st.open[2]&&st.open[3],toOv=mod(st.ovA-st.m,DAY);
+ $('wid').innerHTML=`<div class="top"><div><b>${hm(st.m)}</b><span class="soft">${day}</span></div><span class="pill" style="color:${st.mk?'#36d399':'#ff7b7b'};background:${st.mk?'#36d39926':'#ff5c5c26'}">${st.mk?'OPEN':'CLOSED'}</span></div>`+S.map((s,i)=>`<div class="wr ${st.open[i]?'on':''}" style="--c:${s.c}"><i></i><span>${s.n}</span><em>${st.mk?(st.open[i]?'Open':'Closed'):'—'}</em><span>${st.mk?dur(left(i)):''}</span></div>`).join('')+`<div class="ft"${both?' style="color:#ffd93d;font-weight:600"':''}>${!st.mk?T('Market opens in ','Piața se deschide în ')+dur(st.re):both?'Overlap':T('London + New York in ','Londra + New York în ')+dur(toOv)}</div>`;
+ notif(false);
+}
+function notif(anim){
+ const ov=sel===4,x=nextOpen(ov?st.utc[3]:st.utc[sel]),at=new Date(+x-mins*MIN),mi=mins+T(' minutes',mins>19?' de minute':' minute');
+ $('nt').textContent=ov?T('London + New York Overlap','Overlap Londra + New York'):nm(S[sel]);
+ $('nm').textContent=ov?T('Maximum liquidity in ','Lichiditate maximă în ')+mi:T('Opens in ','Se deschide în ')+mi;
+ $('nd').textContent=new Intl.DateTimeFormat(ro?'ro':'en',{weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(at);
+ if(anim&&!calm)$('note').animate([{transform:'translateY(-130px) scale(.92)',opacity:0},{transform:'translateY(9px) scale(1.01)',opacity:1,offset:.6},{transform:'none'}],{duration:620,easing:'cubic-bezier(.2,.8,.3,1)'});
+}
+const P='EUR/USD:1143 GBP/USD:1143 USD/JPY:2323 USD/CHF:1133 USD/CAD:1123 AUD/USD:3222 NZD/USD:3212 EUR/GBP:1141 EUR/JPY:1332 GBP/JPY:1343 EUR/CHF:1132 EUR/AUD:3232 EUR/CAD:1133 GBP/AUD:3242 GBP/CAD:1133 AUD/CAD:3222 AUD/JPY:3321 CAD/JPY:1223 CHF/JPY:1232 NZD/JPY:3311 XAU/USD:1234 XAG/USD:1234 XPT/USD:1133 XPD/USD:1133 XAU/EUR:1243 US30:1134 SPX500:1134 NAS100:1134 DE40:1142 UK100:1142 JP225:2411 AUS200:4211 FR40:1142 ES35:1142 HK50:2411 USOIL:1234 UKOIL:1243 NATGAS:1124'.split(' ').map(x=>x.split(':'));
+function chips(){
+ $('cs').innerHTML=[...S,{n:'Overlap',r:'Overlap',c:GOLD}].map((s,i)=>`<button data-i="${i}" style="--c:${s.c}" aria-pressed="${i===sel}">${nm(s)}</button>`).join('');
+ $('cm').innerHTML=[5,10,15,30].map(m=>`<button data-m="${m}" aria-pressed="${m===mins}">${m} min</button>`).join('');
+ $('cp').innerHTML=P.map(p=>`<button data-p="${p[0]}" aria-pressed="${p[0]===pair}">${p[0]}</button>`).join('');
+ const L=ro?['Scăzută','Medie','Ridicată','Foarte ridicată']:['Low','Medium','High','Very high'];
+ if(!$('vc').children.length)$('vc').innerHTML=S.map(s=>`<div style="--c:${s.c}"><div class="tube"><i style="--v:0"></i></div><b></b><span class="soft"></span></div>`).join('');
+ const v=P.find(p=>p[0]===pair)[1];$('vn').textContent=pair;
+ [...$('vc').children].forEach((d,i)=>{d.querySelector('i').style.setProperty('--v',v[i]);d.querySelector('b').textContent=nm(S[i]);d.querySelector('span').textContent=L[v[i]-1]});
+}
+const press=(box,key,fn)=>$(box).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;fn(b.dataset[key]);for(const x of $(box).children)x.setAttribute('aria-pressed',x===b)});
+press('cs','i',v=>{sel=+v;notif(true)});
+press('cm','m',v=>{mins=+v;notif(true)});
+press('cp','p',v=>{pair=v;const q=P.find(p=>p[0]===v)[1];$('vn').textContent=v;const L=ro?['Scăzută','Medie','Ridicată','Foarte ridicată']:['Low','Medium','High','Very high'];[...$('vc').children].forEach((d,i)=>{d.querySelector('i').style.setProperty('--v',q[i]);d.querySelector('span').textContent=L[q[i]-1]})});
+function lang(){
+ document.documentElement.lang=ro?'ro':'en';
+ all('[data-ro]').forEach(e=>{e.dataset.en??=e.textContent;e.textContent=ro?e.dataset.ro:e.dataset.en});
+ $('en').setAttribute('aria-pressed',!ro);$('ro').setAttribute('aria-pressed',ro);
+ render();chips();
+}
+for(const l of['en','ro'])$(l).addEventListener('click',()=>{ro=l==='ro';try{localStorage.setItem('lh-lang',l)}catch(e){}document.startViewTransition&&!calm?document.startViewTransition(lang):lang()});
+all('.play').forEach(a=>a.href='https://play.google.com/store/apps/details?id=com.kmf.fxsessions.pro&referrer=utm_source%3Dkmfjournal%26utm_medium%3Dlanding');
+lang();
+setInterval(()=>{if(Math.floor(lm())!==st.m)render()},1000);
+
+// the dial
+const cv=$('cv'),g=cv.getContext('2d'),track=$('track'),arts=all('.days article');
+let W=0,lit=[.4,.4,.4,.4],goldA=0,cur=null,drag=null,dragEnd=0,t0=performance.now(),last=t0,seen=true,run=false;
+const dots=[];for(let i=0;i<4;i++)for(let j=0;j<46;j++)dots.push({i,u:Math.random(),y:Math.random()*2-1,v:.02+Math.random()*.05,s:.6+Math.random()*1.3});
+const ang=m=>m/DAY*Math.PI*2-Math.PI/2;
+function target(){
+ const c=scrollY+innerHeight/2;let f=0;
+ for(let i=0;i<arts.length-1;i++){const a=track.offsetTop+arts[i].offsetTop+arts[i].offsetHeight/2,b=track.offsetTop+arts[i+1].offsetTop+arts[i+1].offsetHeight/2;if(c>=b)f=i+1;else if(c>a){let k=(c-a)/(b-a);k=Math.max(0,Math.min(1,(k-.15)/.7));f=i+k*k*(3-2*k);break}else break}
+ const stops=[lm(),st.a[0]+170,st.a[1]+200,st.a[2]+95,st.ovA+110,st.a[3]+440];
+ for(let i=1;i<stops.length;i++)while(stops[i]<stops[i-1])stops[i]+=DAY;
+ const i=Math.floor(f),n=Math.min(i+1,5);
+ return{m:stops[i]+(stops[n]-stops[i])*(f-i),f};
+}
+function txt(s,r,a,size,col,w){g.save();g.translate(r*Math.cos(a),r*Math.sin(a));let q=mod(a+Math.PI/2,Math.PI*2);if(q>Math.PI/2&&q<Math.PI*1.5)q+=Math.PI;g.rotate(w?q:0);g.font=`${w||500} ${size}px Archivo,sans-serif`;g.fillStyle=col;g.textAlign='center';g.textBaseline='middle';g.fillText(s,0,size*.06);g.restore()}
+function arc(r,a,b,w,col,al,cap){g.globalAlpha=al;g.strokeStyle=col;g.lineWidth=w;g.lineCap=cap||'butt';g.beginPath();g.arc(0,0,r,a,b);g.stroke();g.globalAlpha=1}
+function draw(now){
+ const dt=Math.min(.05,(now-last)/1000);last=now;
+ const intro=calm?1:Math.min(1,(now-t0)/2000),ease=1-(1-intro)**4;
+ const tg=target();let live=tg.f<.02,want=tg.m;
+ if(drag!==null){want=drag;live=false}
+ if(cur===null)cur=want;
+ let d=want-cur;if(drag!==null||Math.abs(d)>DAY)d=mod(d+DAY/2,DAY)-DAY/2;
+ cur+=calm?d:d*Math.min(1,dt*(drag!==null?18:7));
+ const m=mod(cur,DAY),mk=live?st.mk:true,k=W/340,R=164*k,rw=20*k,rc=i=>138*k-i*22.5*k-10*k,inner=50.5*k;
+ const shown=intro<1?m*ease:m;
+ g.setTransform(dpr,0,0,dpr,W/2*dpr,W/2*dpr);g.clearRect(-W/2,-W/2,W,W);
+ const fg=g.createRadialGradient(0,-R*.3,0,0,0,R);fg.addColorStop(0,'#101d30');fg.addColorStop(.7,'#0a1220');fg.addColorStop(1,'#060b13');
+ g.fillStyle=fg;g.beginPath();g.arc(0,0,R,0,7);g.fill();
+ const rim=g.createLinearGradient(0,-R,0,R);rim.addColorStop(0,'#5b7da8');rim.addColorStop(.5,'#1a2840');rim.addColorStop(1,'#304868');arc(R,0,7,1.6*k,rim,1);
+ const op=S.map((s,i)=>mk&&inS(i,m)),both=op[2]&&op[3];
+ goldA+=((both?1:0)-goldA)*Math.min(1,dt*4);
+ const pulse=calm?.5:.5+.5*Math.sin(now/(both?420:900));
+ S.forEach((s,i)=>{
+  const to=intro<1?.85:op[i]?1:mk?.26:.62;lit[i]+=(to-lit[i])*(calm?1:Math.min(1,dt*4));
+  const r=rc(i),a=ang(st.a[i]),q=calm?1:1-(1-Math.max(0,Math.min(1,(now-t0-i*160)/1300)))**4,b=a+Math.PI*.75*q,hot=Math.max(0,(lit[i]-.45)/.55);
+  arc(r,0,7,rw,s.c,.06);
+  if(hot>0)for(let z=3;z;z--)arc(r,a,b,rw+z*(4+pulse*3)*k,s.c,.07*hot);
+  arc(r,a,b,rw-k,s.c,lit[i]);
+  if(q>.9)arc(r,a,a+Math.PI/6,rw-k,'#fff',op[i]?.24+pulse*.08:.08);
+  arc(r+rw/2-1.2*k,a,b,1.2*k,'#fff',.08+.22*hot);arc(r-rw/2+1.5*k,a,b,2*k,'#000',.2);
+ });
+ if(goldA>.01){const a=ang(st.ovA),b=ang(st.ovE),e=b<a?b+Math.PI*2:b;
+  for(let z=4;z;z--)arc(inner,a,e,(3+z*4)*k,GOLD,.06*goldA*(1+pulse),'round');
+  arc(inner,a,e,3.4*k,GOLD,goldA,'round');
+  for(const x of[a,e]){g.globalAlpha=goldA*.8;g.strokeStyle=GOLD;g.lineWidth=1.2*k;g.beginPath();g.moveTo(inner*Math.cos(x),inner*Math.sin(x));g.lineTo(138*k*Math.cos(x),138*k*Math.sin(x));g.stroke();g.globalAlpha=1}}
+ // liquidity: light flowing along the open arcs
+ g.globalCompositeOperation='lighter';
+ for(const p of dots){if(!calm)p.u=(p.u+p.v*dt*(both?2.2:1))%1;const h=Math.max(0,(lit[p.i]-.5)*2);if(h<.02||intro<.6)continue;
+  const r=rc(p.i)+p.y*rw*.38,a=ang(st.a[p.i])+p.u*Math.PI*.75,al=h*Math.sin(p.u*Math.PI);
+  arc(r,a-.05-p.v*.5,a,p.s*k*.7,both&&p.i>1?'#fff0a8':'#fff',al*.34,'round')}
+ g.globalCompositeOperation='source-over';
+ S.forEach((s,i)=>txt(s.k,rc(i),ang(st.a[i]+330),Math.max(9.5,9*k),lit[i]>.6?'#06101c':'#e8edf2',750));
+ for(let h=0;h<24;h++){const a=ang(h*60),M=h%6===0,q=h%3===0,o=144*k,l=(M?9:q?6:3)*k,c=Math.cos(a),n=Math.sin(a);
+  g.strokeStyle=M?'#b0c4de':q?'#7d95b0':'#3a5068';g.lineWidth=(M?1.8:1)*k;g.lineCap='round';g.beginPath();g.moveTo(o*c,o*n);g.lineTo((o-l)*c,(o-l)*n);g.stroke();
+  if(q)txt(p2(h),154*k,a,(M?11.5:9.5)*k,M?'#dbe6f3':'#8da3bc',0)}
+ const a=ang(shown),c=Math.cos(a),n=Math.sin(a);
+ for(let z=0;z<26;z++)arc(95*k,a-(z+1)*.011,a-z*.011,88*k,'#fff',.075*(1-z/26));
+ const hand=(x,col,w)=>{g.strokeStyle=col;g.lineWidth=w;g.lineCap='round';g.beginPath();g.moveTo(inner*c+x,inner*n+x);g.lineTo(140*k*c+x,140*k*n+x);g.stroke()};
+ hand(2*k,'#0008',3*k);hand(0,'#fff',2.2*k);
+ const hc=both?GOLD:S[op.lastIndexOf(true)]?.c||'#4a9fff';
+ g.fillStyle=hc;g.globalAlpha=.3;g.beginPath();g.arc(140*k*c,140*k*n,(7+pulse*3)*k,0,7);g.fill();g.globalAlpha=1;g.beginPath();g.arc(140*k*c,140*k*n,4.5*k,0,7);g.fill();
+ $('hub').textContent=hm(shown);
+ if(track.dataset.c!==hc){track.dataset.c=hc;track.style.setProperty('--tint',hc)}
+}
+let dpr=1;
+function loop(n){if(!seen||document.hidden){run=false;return}draw(n);requestAnimationFrame(loop)}
+function start(){if(!run){run=true;last=performance.now();requestAnimationFrame(loop)}}
+const ro1=new ResizeObserver(()=>{W=cv.clientWidth;dpr=Math.min(2,devicePixelRatio||1);cv.width=cv.height=W*dpr;if(W)start()});ro1.observe(cv);
+const io=new IntersectionObserver(e=>{seen=e[0].isIntersecting;if(seen)start()});io.observe(cv);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)start()});
+const at=e=>{const b=cv.getBoundingClientRect();return mod((Math.atan2(e.clientY-b.top-b.height/2,e.clientX-b.left-b.width/2)+Math.PI/2)/(Math.PI*2)*DAY,DAY)};
+cv.addEventListener('pointerdown',e=>{if(e.pointerType==='touch')return;clearTimeout(dragEnd);cv.setPointerCapture(e.pointerId);drag=at(e)});
+cv.addEventListener('pointermove',e=>{if(cv.hasPointerCapture(e.pointerId))drag=at(e)});
+cv.addEventListener('lostpointercapture',()=>{dragEnd=setTimeout(()=>{drag=null},1800)});
+}
+</script>
+</body>
+</html>
