@@ -83,7 +83,7 @@
 .lp-who[aria-selected='true'] { color: #fff; padding-left: 16px; }
 
 /* Phone rail */
-.lp-rail { display: flex; gap: 28px; width: max-content; padding: 8px 20px 24px; }
+.lp-rail { display: flex; align-items: flex-start; gap: 28px; width: max-content; padding: 8px 20px 24px; }
 .lp-rail .lp-phone { width: clamp(200px, 21vw, 270px); flex: none; }
 .lp-rail .lp-phone:nth-child(even) { margin-top: 46px; }
 
