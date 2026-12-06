@@ -1,15 +1,18 @@
 import { useEffect } from 'react';
 import Navbar from '../components/landing/Navbar';
-import Hero from '../components/Hero';
-import WhyKMF from '../components/WhyKMF';
-import Features from '../components/Features';
+import ShowcaseHero from '../components/landing/ShowcaseHero';
+import TwoSides from '../components/landing/TwoSides';
+import ProductTour from '../components/landing/ProductTour';
+import WhereAreYou from '../components/landing/WhereAreYou';
+import PhoneRail from '../components/landing/PhoneRail';
+import Included from '../components/landing/Included';
 import HowItWorks from '../components/HowItWorks';
-import Testimonials from '../components/Testimonials';
 import Pricing from '../components/Pricing';
 import Download from '../components/Download';
 import BlogHighlights from '../components/BlogHighlights';
 import FAQ from '../components/FAQ';
 import Footer from '../components/Footer';
+import '../styles/landing.css';
 
 const FAQ_SCHEMA = {
   '@context': 'https://schema.org',
@@ -44,12 +47,14 @@ const LandingPage = () => {
   return (
     <>
       <Navbar />
-      <main id="main-content">
-        <Hero />
-        <WhyKMF />
-        <Features />
+      <main id="main-content" className="lp">
+        <ShowcaseHero />
+        <TwoSides />
+        <ProductTour />
         <HowItWorks />
-        <Testimonials />
+        <PhoneRail />
+        <WhereAreYou />
+        <Included />
         <Pricing />
         <Download />
         <BlogHighlights />

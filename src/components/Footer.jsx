@@ -2,10 +2,11 @@ import { FaEnvelope, FaInstagram, FaTiktok, FaYoutube, FaPinterest } from 'react
 import { FaXTwitter } from 'react-icons/fa6';
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../i18n/LanguageContext';
+import blogTranslations from '../i18n/blogTranslations';
 import { openCookieBanner } from './CookieConsent';
 
 const Footer = () => {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   const currentYear = new Date().getFullYear();
 
   return (
@@ -124,7 +125,7 @@ const Footer = () => {
                   className="text-kmf-text-secondary hover:text-kmf-accent transition-colors
                            inline-block hover:translate-x-1 duration-200"
                 >
-                  About
+                  {t('footer.about')}
                 </Link>
               </li>
             </ul>
@@ -132,7 +133,7 @@ const Footer = () => {
 
           {/* Tools */}
           <div>
-            <h4 className="text-lg font-semibold text-kmf-text-primary mb-4">Tools</h4>
+            <h4 className="text-lg font-semibold text-kmf-text-primary mb-4">{t('footer.tools')}</h4>
             <ul className="space-y-2">
               <li>
                 <Link
@@ -194,7 +195,7 @@ const Footer = () => {
                   className="text-kmf-accent/90 hover:text-kmf-accent transition-colors font-medium
                            inline-block hover:translate-x-1 duration-200"
                 >
-                  All tools →
+                  {t('footer.allTools')} →
                 </Link>
               </li>
             </ul>
@@ -205,18 +206,18 @@ const Footer = () => {
             <h4 className="text-lg font-semibold text-kmf-text-primary mb-4">{t('footer.fromBlog')}</h4>
             <ul className="space-y-2">
               {[
-                { slug: 'best-free-trading-journal-app-android-2026', title: 'Best Trading Journal App 2026' },
-                { slug: 'profit-factor-vs-win-rate', title: 'Profit Factor vs Win Rate' },
-                { slug: 'revenge-trading', title: 'Revenge Trading: How to Stop' },
-                { slug: '1-percent-risk-rule', title: 'The 1% Risk Rule Explained' },
-              ].map((post) => (
-                <li key={post.slug}>
+                'best-free-trading-journal-app-android-2026',
+                'profit-factor-vs-win-rate',
+                'revenge-trading',
+                '1-percent-risk-rule',
+              ].map((slug, i) => (
+                <li key={slug}>
                   <Link
-                    to={`/blog/${post.slug}`}
+                    to={blogTranslations[slug]?.[lang] || `/blog/${slug}`}
                     className="text-kmf-text-secondary hover:text-kmf-accent transition-colors
                              inline-block hover:translate-x-1 duration-200"
                   >
-                    {post.title}
+                    {t('footer.posts')[i]}
                   </Link>
                 </li>
               ))}

@@ -1,4 +1,86 @@
 const de = {
+  "lp": {
+    "hero": {
+      "line1": "Dein Konto zeigt das Ergebnis.",
+      "line2": "Dein Journal zeigt, warum.",
+      "sub": "Mit K.M.F. siehst du Ergebnisse und Emotionen nebeneinander – und erkennst, welche Entscheidungen dir Geld bringen und welche Stimmungen dich Geld kosten.",
+      "cta": "Gratis starten bei Google Play",
+      "tour": "App ansehen",
+      "note": "7 Tage gratis. Ohne Broker-Login. Jederzeit kündbar.",
+      "altDesktop": "K.M.F.-Dashboard mit Kontostand, Equity-Kurve und Gewinnkalender (Beispieldaten)",
+      "altPhone": "K.M.F.-Dashboard auf dem Smartphone (Beispieldaten)"
+    },
+    "sides": {
+      "title": "Ein Monat, zwei Geschichten.",
+      "money": "Ergebnisse",
+      "mind": "Emotionen",
+      "moneyText": "Grüne Tage, rote Tage. Bei den meisten Journalen ist hier Schluss – und du rätselst, warum dich ein Mittwoch 102 $ gekostet hat.",
+      "mindText": "Dieselben Tage, diesmal nach Emotion: ruhig, selbstsicher, nervös, euphorisch. Mit einem Tipp festgehalten – und du siehst, in welcher Verfassung du am besten tradest.",
+      "flip": "Zwischen Ergebnissen und Emotionen wechseln",
+      "altMoney": "Kalender mit Gewinn und Verlust pro Tag",
+      "altMind": "Kalender mit den Emotionen pro Tag"
+    },
+    "tour": {
+      "title": "Vom gerade geschlossenen Trade zur Gewohnheit, die du ändern musst.",
+      "steps": [
+        {
+          "title": "Halte ihn fest, solange er frisch ist",
+          "text": "Richtung, Instrument, Größe, Ergebnis. Der Schnellmodus fragt nur das Nötigste ab, die Session ergänzt K.M.F. selbst. Den Rest trägst du nach, wann du willst.",
+          "alt": "Schnelleingabe für einen Trade"
+        },
+        {
+          "title": "Finde heraus, ob du wirklich einen Edge hast",
+          "text": "Win Rate, Profit Factor, Drawdown und Equity-Kurve, nach jedem Trade neu berechnet. Ganz ohne Excel-Tabelle.",
+          "alt": "Statistikseite mit Win Rate und Equity-Kurve"
+        },
+        {
+          "title": "Finde den Schritt, der dich am meisten kostet",
+          "text": "K.M.F. vergleicht Trades, bei denen du deine Checkliste befolgt hast, mit denen, bei denen du Schritte ausgelassen hast. In diesem Beispiel liegt die Win Rate mit Blick in den Wirtschaftskalender bei 84 %, ohne bei 42 %.",
+          "alt": "Auswertung ausgelassener Checklisten-Schritte"
+        },
+        {
+          "title": "Jede Woche eine Sache besser machen",
+          "text": "Fünf Minuten am Sonntag: dein Score, ausgelassene Schritte, deine Ziele. Mit einem Klick wird aus einem Fehler das Ziel für nächste Woche.",
+          "alt": "Wochenrückblick mit Score und Zielen"
+        }
+      ]
+    },
+    "who": {
+      "title": "Worin erkennst du dich wieder?",
+      "items": [
+        {
+          "say": "„Erst gewinne ich, dann gebe ich alles zurück.“",
+          "text": "Du kennst deine Regeln. Nach einem Verlust brichst du sie trotzdem. Wenn du vor jedem Trade notierst, wie du dich fühlst, merkst du, wann es losgeht – und kannst noch aufhören.",
+          "reads": [
+            "Warum es zu Revenge Trading kommt",
+            "Warum Trader ihre eigenen Regeln brechen"
+          ]
+        },
+        {
+          "say": "„Ich arbeite hart und trete auf der Stelle.“",
+          "text": "Irgendwo geht dein Gewinn verloren: durch ein Setup, eine Session oder einen ausgelassenen Schritt. Deine Statistik zeigt dir, wo.",
+          "reads": [
+            "Profit Factor oder Win Rate?",
+            "Was ein Trade im Schnitt wirklich bringt"
+          ]
+        },
+        {
+          "say": "„Ich bin profitabel, schaffe es aber nicht, größer zu traden.“",
+          "text": "Mit größeren Positionen bleibt die Strategie dieselbe. Nur du reagierst anders. Beobachte, wie sich deine Entscheidungen ändern, wenn mehr auf dem Spiel steht.",
+          "reads": [
+            "Wo deine persönliche Grenze liegt",
+            "Wann du Gewinne auszahlen solltest"
+          ]
+        }
+      ]
+    },
+    "rail": {
+      "title": "Trade geschlossen? Gleich am Handy eintragen.",
+      "text": "Dein Journal synchronisiert sich über die Cloud und funktioniert auch offline. Nach deinem Broker-Passwort oder API-Keys fragen wir nie."
+    },
+    "sample": "Die Bilder zeigen Beispieldaten, keine echten Handelsergebnisse.",
+    "included": "In jedem Plan ist alles drin."
+  },
   "nav": {
     "features": "Funktionen",
     "pricing": "Preise",
@@ -55,7 +137,7 @@ const de = {
     "primary": [
       {
         "title": "Erweiterte Statistiken",
-        "description": "Win rate, profit factor, expectancy, R-multiple-Verteilung, max drawdown und Disziplin-Score — alles automatisch berechnet.",
+        "description": "Win Rate, Profit Factor, Expectancy, R-Multiple-Verteilung, maximaler Drawdown und Disziplin-Score – alles automatisch berechnet.",
         "tags": [
           "Win Rate",
           "Profit Factor",
@@ -65,7 +147,7 @@ const de = {
       },
       {
         "title": "Live-Dashboard",
-        "description": "Echtzeit-Balance-Chart, monatlicher P/L, offene Trades und Trader-Badge — deine Performance auf einen Blick.",
+        "description": "Kontoentwicklung, Monatsergebnis, offene Trades und dein Trader-Badge – alles auf einen Blick.",
         "tags": [
           "Balance Curve",
           "Monthly P/L",
@@ -74,8 +156,8 @@ const de = {
         ]
       },
       {
-        "title": "Lot-Size-Rechner",
-        "description": "Risikobasierte Positionsgrößenberechnung mit Live-Preisen, Wechselkursumrechnung, Leverage-Optionen und R:R-Analyse.",
+        "title": "Lotgrößen-Rechner",
+        "description": "Berechne deine Positionsgröße nach Risiko – mit Live-Kursen, Währungsumrechnung, Hebel und R:R.",
         "tags": [
           "Risk %",
           "Live Prices",
@@ -84,8 +166,8 @@ const de = {
         ]
       },
       {
-        "title": "Wöchentliches Review",
-        "description": "Selbstbewertung mit 5 Disziplin-Metriken, Reflexionsnotizen und wöchentlichem Ziel-Tracking für kontinuierliche Verbesserung.",
+        "title": "Wochenrückblick",
+        "description": "Bewerte deine Disziplin in 5 Kategorien, notiere Erkenntnisse und behalte deine Wochenziele im Blick.",
         "tags": [
           "Discipline Score",
           "Goals",
@@ -93,8 +175,8 @@ const de = {
         ]
       },
       {
-        "title": "Smarte Trade-Eingabe",
-        "description": "Schnelle Eingabe mit Instrumenten-Autocomplete, SL/TP-Kreuzvalidierung, Pre-Trade-Checkliste, Emotionstracking und Screenshot-Upload.",
+        "title": "Schnelle Trade-Eingabe",
+        "description": "Instrumente werden vervollständigt, SL und TP geprüft. Dazu Checkliste, Emotionen und Screenshots.",
         "tags": [
           "< 30 Sek. Eingabe",
           "SL/TP Validation",
@@ -104,7 +186,7 @@ const de = {
       },
       {
         "title": "Trading-Psychologie",
-        "description": "Erfasse Emotionen vor und nach dem Trade, erkenne Tilt-Muster, entdecke dein Trader-Persönlichkeitsprofil und miss deine Ehrlichkeit mit dem Honesty Mirror.",
+        "description": "Halte Emotionen vor und nach dem Trade fest, erkenne Tilt, entdecke deinen Trader-Typ und sieh mit dem Honesty Mirror, wie ehrlich du zu dir bist.",
         "tags": [
           "Emotion Tracking",
           "Tilt Detection",
@@ -114,7 +196,7 @@ const de = {
       },
       {
         "title": "Erfolge & Gamification",
-        "description": "Verdiene XP, schalte Badges frei, baue Streaks auf und steige in Trader-Rängen auf — von Novice bis Master Strategist. Bleib motiviert mit Fortschrittstracking.",
+        "description": "Sammle XP, schalte Badges frei, halte deine Serie und steig vom Novice zum Master Strategist auf.",
         "tags": [
           "XP & Levels",
           "Badges",
@@ -124,7 +206,7 @@ const de = {
       },
       {
         "title": "Trade-Historie",
-        "description": "Vollständige Historie mit Suche, Ergebnisfiltern, Abschluss offener Trades, Datum/Zeit-Bearbeitung und Löschbestätigung.",
+        "description": "Alle Trades an einem Ort: suchen, nach Ergebnis filtern, offene abschließen, Datum und Uhrzeit anpassen.",
         "tags": [
           "Search",
           "Filter by Result",
@@ -139,15 +221,15 @@ const de = {
       },
       {
         "title": "Smarte Benachrichtigungen",
-        "description": "Tägliche Erinnerungen und wöchentliche Review-Alerts"
+        "description": "Tägliche Erinnerungen und Hinweis auf den Wochenrückblick"
       },
       {
         "title": "Trading-Tagebuch",
-        "description": "Freitext-Journal für Reflexionen und Lektionen"
+        "description": "Platz für Gedanken und alles, was du gelernt hast"
       },
       {
         "title": "Session-Analyse",
-        "description": "Verfolge die Performance über Asian-, London- & NY-Sessions"
+        "description": "Sieh, wie du in der Asien-, London- und New-York-Session abschneidest"
       },
       {
         "title": "Export & Backup",
@@ -160,26 +242,26 @@ const de = {
     ]
   },
   "howItWorks": {
-    "badge": "Einfacher Workflow",
-    "heading": "So funktioniert es",
-    "subtitle": "Sieh, wie K.M.F. jeden Trade in deinen nächsten Edge verwandelt.",
-    "cta": "Jetzt mit dem Journaling starten",
+    "badge": "Einfach und schnell",
+    "heading": "So funktioniert’s",
+    "subtitle": "So lernst du aus jedem Trade.",
+    "cta": "Journal starten",
     "demo": {
       "titlePart1": "Dein Trade.",
       "titleAccent": "In Sekunden festgehalten.",
-      "intro": "Quick Mode nimmt die Reibung aus dem Journaling — bleib fokussiert auf den Markt, nicht auf den Prozess.",
+      "intro": "Im Schnellmodus ist ein Trade in Sekunden eingetragen. So behältst du den Markt im Blick.",
       "features": [
         {
-          "title": "Festhalten, bevor Emotionen einsetzen",
-          "desc": "Erfasse jeden Trade, solange er frisch ist — keine Ausreden, keine Lücken."
+          "title": "Eintragen, bevor Emotionen mitreden",
+          "desc": "Jeder Trade wird notiert, solange er frisch ist. Ohne Ausreden, ohne Lücken."
         },
         {
-          "title": "Sieh dein echtes Risiko sofort",
-          "desc": "Wisse, was du riskierst, bevor du bestätigst — kein Zögern."
+          "title": "Dein Risiko sofort im Blick",
+          "desc": "Du weißt, was du riskierst, bevor du bestätigst."
         },
         {
-          "title": "Baue Konstanz, nicht nur Streaks",
-          "desc": "XP hält dich am Loggen — tägliche Wiederholungen, die zu einem echten Edge werden."
+          "title": "Eine Gewohnheit, nicht nur eine Serie",
+          "desc": "XP motivieren dich, täglich einzutragen. Dranbleiben zahlt sich aus."
         }
       ]
     }
@@ -208,21 +290,21 @@ const de = {
   "pricing": {
     "badge": "Einfache Preise",
     "heading1": "Alle Funktionen.",
-    "heading2": "Eine einfache Wahl.",
-    "subtitle": "Starte mit 7 Tagen gratis. Dann zahlst du monatlich, jährlich — oder einmal, für immer.",
+    "heading2": "Du wählst nur, wie du zahlst.",
+    "subtitle": "7 Tage gratis testen. Danach zahlst du monatlich, jährlich oder einmal für immer.",
     "monthly": {
       "label": "Monatlich",
       "period": "/ Monat",
-      "tagline": "Starte mit 7 Tagen gratis. Jederzeit kündbar.",
+      "tagline": "7 Tage gratis testen. Jederzeit kündbar.",
       "cta": "Gratis testen",
       "trialBadge": "7 TAGE GRATIS"
     },
     "annual": {
       "label": "Jährlich",
       "period": "/ Jahr",
-      "tagline": "Gleiche Funktionen, mehr sparen.",
+      "tagline": "Gleiche Funktionen, kleinerer Preis.",
       "cta": "Jahresplan wählen",
-      "bestValue": "BESTER WERT",
+      "bestValue": "BESTER PREIS",
       "save": "SPARE"
     },
     "promo": "Angebot für Neukunden: 50% Rabatt auf Premium für die ersten 3 Monate!",
@@ -230,7 +312,7 @@ const de = {
     "premiumFeatures": [
       "Unbegrenzte Trades",
       "Erweiterte Statistiken",
-      "Wöchentliches Review & Ziele",
+      "Wochenrückblick & Ziele",
       "Emotionstracking & Tilt-Erkennung",
       "Trader-Persönlichkeitsprofil",
       "Honesty Mirror",
@@ -239,9 +321,9 @@ const de = {
       "Smarte Benachrichtigungen",
       "Screenshot-Upload",
       "Export & Backup (CSV / JSON / PDF)",
-      "Balance Curve & Drawdown-Chart",
+      "Kontokurve & Drawdown-Chart",
       "R-multiple & Expectancy",
-      "Prioritäts-Support"
+      "Bevorzugter Support"
     ],
     "lifetime": {
       "label": "Lebenslang",
@@ -252,19 +334,19 @@ const de = {
     "includesTitle": "Jeder Plan enthält"
   },
   "download": {
-    "badge": "Verfügbar im Google Play",
-    "heading": "Jetzt herunterladen",
-    "subtitle": "K.M.F. Trading Journal ist bei Google Play erhältlich. Starte mit 7 Tagen gratis — danach wählst du monatlich, jährlich oder lebenslangen Zugang.",
-    "submitBtn": "Im Google Play herunterladen",
+    "badge": "Jetzt bei Google Play",
+    "heading": "Hol dir die App",
+    "subtitle": "K.M.F. Trading Journal gibt es bei Google Play. Teste 7 Tage gratis und wähle dann monatlich, jährlich oder lebenslang.",
+    "submitBtn": "Bei Google Play laden",
     "features": [
-      "7 Tage gratis, dann dein Plan",
+      "7 Tage gratis, dann der Plan deiner Wahl",
       "Emotionstracking & Psychologie-Tools",
       "Erfolge, XP & Trader-Ränge",
-      "Offline-Funktionalität",
+      "Funktioniert auch offline",
       "Google Sign-In & Cloud-Sync",
       "Export & Backup (PDF/CSV/JSON)"
     ],
-    "trustLine": "Datenschutzorientiert • Cloud-synchronisiert • Professionelle Tools",
+    "trustLine": "Deine Daten bleiben privat • Cloud-Sync • Professionelle Tools",
     "trustBadges": [
       "SSL-gesichert",
       "Daten verschlüsselt",
@@ -273,12 +355,34 @@ const de = {
     ]
   },
   "blogHighlights": {
-    "badge": "Trading-Einblicke",
+    "badge": "Aus dem Blog",
     "heading1": "Lernen.",
-    "heading2": "Verbessern. Wiederholen.",
-    "subtitle": "Expertenartikel zu Statistik, Risikomanagement und Trading-Psychologie.",
+    "heading2": "Besser werden. Dranbleiben.",
+    "subtitle": "Artikel über Statistik, Risikomanagement und Trading-Psychologie.",
     "readArticle": "Artikel lesen →",
-    "viewAll": "Alle Artikel ansehen →"
+    "viewAll": "Alle Artikel ansehen →",
+    "posts": [
+      {
+        "title": "Profit Factor oder Win Rate: Was sagt wirklich etwas über deinen Erfolg?",
+        "excerpt": "Viele Trader starren auf die Win Rate. Langfristig verrät der Profit Factor deutlich mehr.",
+        "category": "Statistik"
+      },
+      {
+        "title": "Die 1-%-Regel: So schützen Profis ihr Konto",
+        "excerpt": "Warum Profis nie mehr als 1 % pro Trade riskieren und wie du die passende Positionsgröße berechnest.",
+        "category": "Risikomanagement"
+      },
+      {
+        "title": "Revenge Trading: was es ist, warum es passiert und wie du da rauskommst",
+        "excerpt": "Wie Verlustangst zum Revenge Trading führt und was dagegen hilft.",
+        "category": "Psychologie"
+      },
+      {
+        "title": "Die Pre-Trade-Checkliste: 10 Punkte vor jedem Einstieg",
+        "excerpt": "Piloten und Chirurgen nutzen Checklisten. Trader sollten das auch: 10 Punkte zu Technik, Risiko und Psyche.",
+        "category": "Disziplin"
+      }
+    ]
   },
   "faq": {
     "heading": "Häufig gestellte Fragen",
@@ -331,14 +435,23 @@ const de = {
     ]
   },
   "footer": {
-    "description": "Mobile-first trading journal that tracks how you trade, not just what you trade.",
+    "description": "Das Trading-Journal fürs Smartphone, das zeigt, wie du tradest – nicht nur, was du tradest.",
     "quickLinks": "Schnellzugriff",
     "fromBlog": "Aus dem Blog",
     "legal": "Rechtliches",
     "privacy": "Datenschutzrichtlinie",
     "terms": "Nutzungsbedingungen",
     "cookiePrefs": "Cookie-Einstellungen",
-    "copyright": "K.M.F. Trading Journal. Alle Rechte vorbehalten."
+    "copyright": "K.M.F. Trading Journal. Alle Rechte vorbehalten.",
+    "tools": "Tools",
+    "about": "Über uns",
+    "allTools": "Alle Tools",
+    "posts": [
+      "Die beste Trading-Journal-App 2026",
+      "Profit Factor oder Win Rate",
+      "Revenge Trading stoppen",
+      "Die 1-%-Regel einfach erklärt"
+    ]
   },
   "consent": {
     "title": "Wir schätzen deine Privatsphäre",

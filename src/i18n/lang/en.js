@@ -1,4 +1,86 @@
 const en = {
+  "lp": {
+    "hero": {
+      "line1": "Your trades show you what.",
+      "line2": "Your journal shows you why.",
+      "sub": "K.M.F. puts your results and your emotions side by side, so you can see which decisions make you money and which moods cost you.",
+      "cta": "Start free on Google Play",
+      "tour": "Take the tour",
+      "note": "7 days free. No broker login. Cancel anytime.",
+      "altDesktop": "K.M.F. dashboard with account balance, equity curve and profit calendar (sample data)",
+      "altPhone": "K.M.F. dashboard on a phone (sample data)"
+    },
+    "sides": {
+      "title": "The same month has two stories.",
+      "money": "What you made",
+      "mind": "How you felt",
+      "moneyText": "Green days and red days. Most journals stop here, and leave you guessing why one Wednesday cost you $102.",
+      "mindText": "The same days, by emotion. Calm, confident, anxious, excited: log it in one tap and see which state you trade best in.",
+      "flip": "Switch between profit and emotions",
+      "altMoney": "Calendar of daily profit and loss",
+      "altMind": "Calendar of daily emotions"
+    },
+    "tour": {
+      "title": "From the trade you just closed to the habit you need to fix.",
+      "steps": [
+        {
+          "title": "Log it while you still remember",
+          "text": "Direction, instrument, size, result. Quick mode asks for the essentials and K.M.F. fills in the session. Add the rest whenever you like.",
+          "alt": "Quick trade entry form"
+        },
+        {
+          "title": "See if you really have an edge",
+          "text": "Win rate, profit factor, drawdown and your equity curve, worked out after every trade. No spreadsheet to maintain.",
+          "alt": "Statistics page with win rate and equity curve"
+        },
+        {
+          "title": "Find the step that costs you most",
+          "text": "K.M.F. compares trades where you followed your checklist with trades where you didn't. In this sample, checking the calendar is the gap between 84% and 42% wins.",
+          "alt": "Checklist analysis showing skipped steps"
+        },
+        {
+          "title": "Fix one thing a week",
+          "text": "Five minutes on Sunday: your score, your skipped steps, your goals. Turn a mistake into next week's goal with one click.",
+          "alt": "Weekly review with score and goals"
+        }
+      ]
+    },
+    "who": {
+      "title": "Which one sounds like you?",
+      "items": [
+        {
+          "say": "“I make it, then I give it back.”",
+          "text": "You know your rules. You break them after a loss. Logging how you feel before each trade shows you the moment it starts, while you can still walk away.",
+          "reads": [
+            "Why revenge trading happens",
+            "Why traders break their own rules"
+          ]
+        },
+        {
+          "say": "“I work hard and go nowhere.”",
+          "text": "Somewhere a setup, a session or a skipped step is eating your profit. Your statistics show you where it leaks.",
+          "reads": [
+            "Profit factor or win rate?",
+            "What each trade is really worth"
+          ]
+        },
+        {
+          "say": "“I'm profitable. I can't size up.”",
+          "text": "The strategy is the same at a bigger size. You aren't. Track how your execution changes as the numbers grow.",
+          "reads": [
+            "Find your size ceiling",
+            "When to withdraw your profits"
+          ]
+        }
+      ]
+    },
+    "rail": {
+      "title": "Close the trade. Log it before you put the phone down.",
+      "text": "Your journal syncs to the cloud and works offline. We never ask for your broker password or API keys."
+    },
+    "sample": "Screens show sample data, not real trading results.",
+    "included": "Everything is in every plan."
+  },
   "nav": {
     "features": "Features",
     "pricing": "Pricing",
@@ -278,7 +360,29 @@ const en = {
     "heading2": "Improve. Repeat.",
     "subtitle": "Expert articles on statistics, risk management, and trading psychology.",
     "readArticle": "Read article →",
-    "viewAll": "View All Articles →"
+    "viewAll": "View All Articles →",
+    "posts": [
+      {
+        "title": "Profit Factor vs Win Rate: Which Metric Actually Predicts Trading Success?",
+        "excerpt": "Most traders obsess over win rate, but profit factor is a far better predictor of long-term success.",
+        "category": "Statistics"
+      },
+      {
+        "title": "The 1% Risk Rule: The Trading Rule That Keeps Professional Traders Alive",
+        "excerpt": "Learn why professional traders never risk more than 1% per trade and how to calculate exact position sizes.",
+        "category": "Risk Management"
+      },
+      {
+        "title": "Revenge Trading: What It Is, Why It Happens, and How to Break the Cycle",
+        "excerpt": "Understand the psychology of loss aversion that drives revenge trading and learn how to stop it.",
+        "category": "Psychology"
+      },
+      {
+        "title": "The Pre-Trade Checklist: 10 Things to Verify Before Every Trade Entry",
+        "excerpt": "Pilots and surgeons use checklists. Traders should too. A 10-point checklist covering technical, risk, and psychology.",
+        "category": "Discipline"
+      }
+    ]
   },
   "faq": {
     "heading": "Frequently Asked Questions",
@@ -338,7 +442,16 @@ const en = {
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "cookiePrefs": "Cookie Preferences",
-    "copyright": "K.M.F. Trading Journal. All rights reserved."
+    "copyright": "K.M.F. Trading Journal. All rights reserved.",
+    "tools": "Tools",
+    "about": "About",
+    "allTools": "All tools",
+    "posts": [
+      "Best Trading Journal App 2026",
+      "Profit Factor vs Win Rate",
+      "Revenge Trading: How to Stop",
+      "The 1% Risk Rule Explained"
+    ]
   },
   "consent": {
     "title": "We value your privacy",

@@ -1,4 +1,86 @@
 const ro = {
+  "lp": {
+    "hero": {
+      "line1": "Contul îți arată rezultatul.",
+      "line2": "Jurnalul îți arată de ce.",
+      "sub": "Vezi rezultatele și emoțiile la un loc și afli ce decizii îți aduc bani și ce stări te costă.",
+      "cta": "Începe gratuit pe Google Play",
+      "tour": "Vezi aplicația",
+      "note": "7 zile gratuite. Fără conectare la broker. Anulezi oricând.",
+      "altDesktop": "Dashboard K.M.F. cu soldul contului, curba de equity și calendarul de profit (date demonstrative)",
+      "altPhone": "Dashboard K.M.F. pe telefon (date demonstrative)"
+    },
+    "sides": {
+      "title": "Aceeași lună, două povești.",
+      "money": "Rezultatele",
+      "mind": "Emoțiile",
+      "moneyText": "Zile pe plus și zile pe minus. Majoritatea jurnalelor se opresc aici, iar tu rămâi să ghicești de ce ai pierdut 102 $ într-o miercuri.",
+      "mindText": "Aceleași zile, văzute prin emoții: calm, încredere, anxietate, entuziasm. Le notezi dintr-o atingere și vezi în ce stare tranzacționezi cel mai bine.",
+      "flip": "Comută între rezultate și emoții",
+      "altMoney": "Calendar cu profitul și pierderea din fiecare zi",
+      "altMind": "Calendar cu emoțiile din fiecare zi"
+    },
+    "tour": {
+      "title": "De la trade-ul abia închis la obiceiul pe care trebuie să-l schimbi.",
+      "steps": [
+        {
+          "title": "Notează-l cât e proaspăt",
+          "text": "Direcție, instrument, lot, rezultat. Modul rapid îți cere doar esențialul, iar sesiunea se completează singură. Restul îl adaugi când ai timp.",
+          "alt": "Formularul rapid pentru un trade nou"
+        },
+        {
+          "title": "Află dacă ai cu adevărat un edge",
+          "text": "Win rate, profit factor, drawdown și curba de equity, recalculate după fiecare trade. Scapi de Excel.",
+          "alt": "Pagina de statistici cu win rate și curba de equity"
+        },
+        {
+          "title": "Vezi ce pas sărit te costă cel mai mult",
+          "text": "K.M.F. compară trade-urile în care ai bifat un pas din checklist cu cele în care l-ai sărit. În exemplul de aici, win rate-ul e de 84% când verifici calendarul economic și de doar 42% când nu o faci.",
+          "alt": "Analiza pașilor săriți din checklist"
+        },
+        {
+          "title": "Corectează câte un lucru pe săptămână",
+          "text": "Cinci minute duminica: îți vezi scorul, pașii săriți și obiectivele. Dintr-un click, o greșeală devine obiectiv pentru săptămâna viitoare.",
+          "alt": "Evaluarea săptămânală, cu scor și obiective"
+        }
+      ]
+    },
+    "who": {
+      "title": "În care te regăsești?",
+      "items": [
+        {
+          "say": "„Câștig, apoi dau totul înapoi.”",
+          "text": "Îți știi regulile, dar după o pierdere le încalci. Dacă notezi ce simți înainte de fiecare trade, îți dai seama când începe și te poți opri la timp.",
+          "reads": [
+            "De ce apare revenge trading-ul",
+            "De ce își încalcă traderii propriile reguli"
+          ]
+        },
+        {
+          "say": "„Muncesc mult, dar stau pe loc.”",
+          "text": "Undeva pierzi profit: un setup slab, o sesiune nepotrivită sau un pas sărit. Statisticile îți arată unde.",
+          "reads": [
+            "Profit factor sau win rate?",
+            "Cât valorează, de fapt, fiecare trade"
+          ]
+        },
+        {
+          "say": "„Sunt pe profit, dar nu reușesc să cresc lotul.”",
+          "text": "Cu un lot mai mare, strategia rămâne aceeași, dar tu reacționezi altfel. Urmărește cum ți se schimbă deciziile pe măsură ce crește miza.",
+          "reads": [
+            "Până unde poți crește lotul",
+            "Când să-ți retragi profitul"
+          ]
+        }
+      ]
+    },
+    "rail": {
+      "title": "Închizi trade-ul și îl notezi pe loc, de pe telefon.",
+      "text": "Jurnalul se sincronizează în cloud și merge și fără internet. Nu-ți cerem niciodată parola de la broker sau chei API."
+    },
+    "sample": "Imaginile conțin date demonstrative, nu rezultate reale.",
+    "included": "Orice plan include totul."
+  },
   "nav": {
     "features": "Funcționalități",
     "pricing": "Prețuri",
@@ -55,7 +137,7 @@ const ro = {
     "primary": [
       {
         "title": "Statistici avansate",
-        "description": "Win rate, profit factor, expectancy, distribuția R-multiple, max drawdown și scorul de disciplină — toate calculate automat.",
+        "description": "Win rate, profit factor, expectancy, distribuția R-multiple, max drawdown și scorul de disciplină, toate calculate automat.",
         "tags": [
           "Win Rate",
           "Profit Factor",
@@ -64,8 +146,8 @@ const ro = {
         ]
       },
       {
-        "title": "Dashboard în timp real",
-        "description": "Grafic de evoluție a balanței în timp real, P/L lunar, trade-uri deschise și badge de trader — performanța ta dintr-o privire.",
+        "title": "Dashboard live",
+        "description": "Evoluția soldului, P/L-ul lunar, trade-urile deschise și badge-ul tău de trader. Vezi dintr-o privire cum stai.",
         "tags": [
           "Balance Curve",
           "P/L lunar",
@@ -74,8 +156,8 @@ const ro = {
         ]
       },
       {
-        "title": "Lot Size Calculator",
-        "description": "Dimensionarea pozițiilor bazată pe risc, cu prețuri live, conversie valutară, opțiuni de leverage și analiză R:R.",
+        "title": "Calculator de lot",
+        "description": "Calculezi mărimea poziției în funcție de risc, cu prețuri live, conversie valutară, leverage și raport R:R.",
         "tags": [
           "Risk %",
           "Prețuri live",
@@ -85,7 +167,7 @@ const ro = {
       },
       {
         "title": "Evaluare săptămânală",
-        "description": "Autoevaluare cu 5 metrici de disciplină, note de reflecție și urmărirea obiectivelor săptămânale pentru îmbunătățire continuă.",
+        "description": "Te autoevaluezi la 5 criterii de disciplină, îți notezi concluziile și îți urmărești obiectivele săptămânii.",
         "tags": [
           "Discipline Score",
           "Obiective",
@@ -93,8 +175,8 @@ const ro = {
         ]
       },
       {
-        "title": "Intrare rapidă a trade-urilor",
-        "description": "Intrare rapidă cu autocompletare instrument, validare încrucișată SL/TP, checklist pre-trade, emotion tracking și încărcare capturi de ecran.",
+        "title": "Adaugi rapid un trade",
+        "description": "Instrumentul se completează automat, SL-ul și TP-ul sunt verificate, iar tu adaugi checklist-ul, emoțiile și capturile de ecran.",
         "tags": [
           "< 30 sec intrare",
           "Validare SL/TP",
@@ -103,8 +185,8 @@ const ro = {
         ]
       },
       {
-        "title": "Psihologia trading-ului",
-        "description": "Urmărește emoțiile pre-trade și post-trade, detectează pattern-uri de tilt, descoperă profilul tău de trader și măsoară onestitatea cu Honesty Mirror.",
+        "title": "Psihologia tradingului",
+        "description": "Îți notezi emoțiile înainte și după trade, observi când intri în tilt, îți descoperi profilul de trader și afli, cu Honesty Mirror, cât de sincer ești cu tine.",
         "tags": [
           "Emotion Tracking",
           "Tilt Detection",
@@ -113,8 +195,8 @@ const ro = {
         ]
       },
       {
-        "title": "Realizări și gamification",
-        "description": "Câștigă XP, deblochează badge-uri, construiește streak-uri și urcă prin nivelurile de trader, de la Novice la Master Strategist. Rămâi motivat cu urmărirea progresului.",
+        "title": "Realizări și niveluri",
+        "description": "Câștigi XP, deblochezi badge-uri, îți menții seria și avansezi de la Novice la Master Strategist.",
         "tags": [
           "XP & Niveluri",
           "Badge-uri",
@@ -123,8 +205,8 @@ const ro = {
         ]
       },
       {
-        "title": "Istoric trade-uri",
-        "description": "Istoric complet cu căutare, filtre pe rezultat, finalizare trade-uri pendinte, editare dată/oră și confirmare la ștergere.",
+        "title": "Istoricul trade-urilor",
+        "description": "Toate trade-urile într-un loc: le cauți, le filtrezi după rezultat, le închizi pe cele deschise și corectezi data sau ora.",
         "tags": [
           "Căutare",
           "Filtrare după rezultat",
@@ -135,51 +217,51 @@ const ro = {
     "secondary": [
       {
         "title": "Checklist-uri personalizate",
-        "description": "Creează și gestionează propriile checklist-uri pre-trade"
+        "description": "Îți faci propriile checklist-uri pentru dinainte de trade"
       },
       {
         "title": "Notificări inteligente",
-        "description": "Remindere zilnice și alerte pentru evaluarea săptămânală"
+        "description": "Îți amintim zilnic de jurnal și, săptămânal, de evaluare"
       },
       {
-        "title": "Jurnal de trading",
-        "description": "Jurnal liber pentru reflecții și lecții învățate"
+        "title": "Jurnal de reflecții",
+        "description": "Scrii liber ce ai observat și ce ai învățat"
       },
       {
         "title": "Analiză pe sesiuni",
-        "description": "Urmărește performanța pe sesiunile Asian, London și NY"
+        "description": "Vezi cum te descurci în sesiunile Asia, Londra și New York"
       },
       {
         "title": "Export și backup",
-        "description": "Exportă trade-uri în JSON, CSV sau PDF. Cloud backup și restaurare"
+        "description": "Exporți în JSON, CSV sau PDF. Backup și restaurare din cloud"
       },
       {
-        "title": "7 Limbi",
+        "title": "7 limbi",
         "description": "EN, RO, RU, JA, FR, DE, ZH"
       }
     ]
   },
   "howItWorks": {
-    "badge": "Flux simplu de lucru",
+    "badge": "Simplu și rapid",
     "heading": "Cum funcționează",
-    "subtitle": "Vezi cum K.M.F. transformă fiecare trade în următorul tău edge.",
-    "cta": "Începe să jurnalizezi acum",
+    "subtitle": "Vezi cum înveți ceva din fiecare trade.",
+    "cta": "Începe-ți jurnalul",
     "demo": {
       "titlePart1": "Trade-ul tău.",
       "titleAccent": "Notat în câteva secunde.",
-      "intro": "Quick Mode elimină frecarea din journaling ca să rămâi concentrat pe piață, nu pe proces.",
+      "intro": "Cu modul rapid notezi un trade în câteva secunde și rămâi cu ochii pe piață.",
       "features": [
         {
-          "title": "Notează înainte să intre emoția",
-          "desc": "Captează fiecare trade cât e proaspăt — fără scuze, fără înregistrări lipsă."
+          "title": "Notează înainte să intervină emoțiile",
+          "desc": "Treci fiecare trade cât îl ai proaspăt în minte, fără scuze și fără goluri în jurnal."
         },
         {
-          "title": "Vezi expunerea reală instant",
-          "desc": "Știi exact ce riști înainte de a confirma — fără ezitări."
+          "title": "Vezi imediat cât riști",
+          "desc": "Știi exact cât poți pierde înainte să confirmi."
         },
         {
-          "title": "Construiește consistență, nu doar streak-uri",
-          "desc": "XP te ține în ritm — repetiții zilnice care compun un edge real."
+          "title": "Fă-ți un obicei, nu doar o serie",
+          "desc": "XP-ul te ține motivat să notezi zilnic, iar consecvența se vede în rezultate."
         }
       ]
     }
@@ -208,77 +290,99 @@ const ro = {
   "pricing": {
     "badge": "Prețuri simple",
     "heading1": "Toate funcțiile.",
-    "heading2": "O alegere simplă.",
-    "subtitle": "Începi cu 7 zile gratuite. Apoi plătești lunar, anual — sau o singură dată, pe viață.",
+    "heading2": "Alegi doar cum plătești.",
+    "subtitle": "Primele 7 zile sunt gratuite. Apoi plătești lunar, anual sau o singură dată, pe viață.",
     "monthly": {
       "label": "Lunar",
       "period": "/ lună",
-      "tagline": "Începi cu 7 zile gratuite. Anulezi oricând.",
+      "tagline": "Primele 7 zile gratuite. Anulezi oricând.",
       "cta": "Începe gratuit",
-      "trialBadge": "7 ZILE GRATUIT"
+      "trialBadge": "7 ZILE GRATUITE"
     },
     "annual": {
       "label": "Anual",
       "period": "/ an",
-      "tagline": "Aceleași funcționalități, economii mai mari.",
-      "cta": "Alege anual",
+      "tagline": "Aceleași funcții, la un preț mai bun.",
+      "cta": "Alege planul anual",
       "bestValue": "CEL MAI BUN PREȚ",
       "save": "ECONOMISEȘTI"
     },
     "promo": "Ofertă pentru utilizatori noi: 50% reducere la Premium pentru primele 3 luni!",
-    "footer": "Prețuri în USD; prețul exact, în moneda ta, îl vezi în aplicație. Plata se face prin Google Play. Abonamentele se reînnoiesc până le anulezi — poți anula oricând.",
+    "footer": "Prețurile sunt în USD; prețul exact, în moneda ta, îl vezi în aplicație. Plata se face prin Google Play. Abonamentele se reînnoiesc automat și le poți anula oricând.",
     "premiumFeatures": [
       "Trade-uri nelimitate",
       "Statistici avansate",
       "Evaluare săptămânală și obiective",
-      "Emotion tracking și tilt detection",
-      "Profilul de personalitate al traderului",
+      "Urmărirea emoțiilor și detectarea tilt-ului",
+      "Profilul tău de trader",
       "Honesty Mirror",
       "Realizări, XP și niveluri de trader",
-      "Analiză pe sesiuni (Asia/London/NY)",
+      "Analiză pe sesiuni (Asia/Londra/NY)",
       "Notificări inteligente",
-      "Încărcare capturi de ecran",
+      "Capturi de ecran la trade-uri",
       "Export și backup (CSV / JSON / PDF)",
-      "Balance curve și grafic drawdown",
-      "R-multiple și Expectancy",
+      "Curba soldului și graficul de drawdown",
+      "R-multiple și expectancy",
       "Suport prioritar"
     ],
     "lifetime": {
       "label": "Pe viață",
       "period": "o singură plată",
-      "tagline": "Plătești o dată. Păstrezi toate funcțiile pentru totdeauna.",
+      "tagline": "Plătești o dată și ai toate funcțiile pentru totdeauna.",
       "cta": "Ia acces pe viață"
     },
     "includesTitle": "Toate planurile includ"
   },
   "download": {
     "badge": "Disponibil pe Google Play",
-    "heading": "Descarcă acum",
-    "subtitle": "K.M.F. Trading Journal este disponibil pe Google Play. Începi cu 7 zile gratuite — apoi alegi lunar, anual sau acces pe viață.",
+    "heading": "Descarcă aplicația",
+    "subtitle": "K.M.F. Trading Journal e disponibil pe Google Play. Ai 7 zile gratuite, apoi alegi planul lunar, anual sau pe viață.",
     "submitBtn": "Descarcă de pe Google Play",
     "features": [
       "7 zile gratuite, apoi alegi planul",
-      "Emotion tracking și instrumente de psihologie",
+      "Urmărirea emoțiilor și instrumente de psihologie",
       "Realizări, XP și niveluri de trader",
-      "Funcționalitate offline",
-      "Google Sign-In și cloud sync",
+      "Merge și fără internet",
+      "Conectare cu Google și sincronizare în cloud",
       "Export și backup (PDF/CSV/JSON)"
     ],
-    "trustLine": "Axat pe confidențialitate • Sincronizat în cloud • Instrumente profesionale",
+    "trustLine": "Datele tale rămân private • Sincronizare în cloud • Instrumente profesionale",
     "trustBadges": [
-      "SSL securizat",
+      "Conexiune SSL",
       "Date criptate",
-      "7 Limbi",
-      "Cloud Sync"
+      "7 limbi",
+      "Sincronizare cloud"
     ]
   },
   "blogHighlights": {
-    "badge": "Informații despre trading",
-    "heading1": "Învață.",
-    "heading2": "Îmbunătățește. Repetă.",
-    "subtitle": "Articole de specialitate despre statistici, managementul riscului și psihologia trading-ului.",
+    "badge": "De pe blog",
+    "heading1": "Înveți.",
+    "heading2": "Corectezi. Repeți.",
+    "subtitle": "Articole despre statistici, managementul riscului și psihologia tradingului.",
     "readArticle": "Citește articolul →",
-    "viewAll": "Vezi toate articolele →"
+    "viewAll": "Vezi toate articolele →",
+    "posts": [
+      {
+        "title": "Profit factor sau win rate: care îți arată dacă vei avea succes?",
+        "excerpt": "Mulți traderi sunt obsedați de win rate, dar profit factor-ul spune mult mai multe pe termen lung.",
+        "category": "Statistici"
+      },
+      {
+        "title": "Regula de 1%: cum își protejează contul traderii profesioniști",
+        "excerpt": "De ce profesioniștii nu riscă mai mult de 1% pe trade și cum îți calculezi exact mărimea poziției.",
+        "category": "Managementul riscului"
+      },
+      {
+        "title": "Revenge trading: ce este, de ce apare și cum ieși din cerc",
+        "excerpt": "Cum te împinge teama de pierdere spre revenge trading și ce poți face ca să te oprești.",
+        "category": "Psihologie"
+      },
+      {
+        "title": "Checklist pre-trade: 10 lucruri de verificat înainte de fiecare intrare",
+        "excerpt": "Piloții și chirurgii folosesc checklist-uri. Și traderii ar trebui. 10 puncte despre analiză, risc și psihologie.",
+        "category": "Disciplină"
+      }
+    ]
   },
   "faq": {
     "heading": "Întrebări frecvente",
@@ -286,7 +390,7 @@ const ro = {
     "items": [
       {
         "question": "Ce este K.M.F. Trading Journal?",
-        "answer": "K.M.F. Trading Journal este o aplicație profesională de jurnalizare pentru traderi de forex, acțiuni și crypto. Te ajută să înregistrezi trade-uri, să analizezi performanța cu statistici avansate, să gestionezi riscul cu lot size calculator, să urmărești emoțiile și psihologia de trading, să deblochezi realizări și să îți îmbunătățești disciplina cu evaluări săptămânale și checklist-uri pre-trade."
+        "answer": "K.M.F. Trading Journal este un jurnal de trading pentru cei care tranzacționează forex, acțiuni și crypto. Îți notezi trade-urile, îți analizezi rezultatele, îți calculezi riscul cu calculatorul de lot și îți urmărești emoțiile. Evaluările săptămânale, checklist-urile și realizările te ajută să rămâi disciplinat."
       },
       {
         "question": "Este K.M.F. Trading Journal gratuit?",
@@ -294,55 +398,64 @@ const ro = {
       },
       {
         "question": "Ce este perioada de probă gratuită de 7 zile?",
-        "answer": "Perioada de probă îți dă 7 zile de acces complet pe planul lunar. Dacă anulezi din Google Play înainte să se termine, nu plătești nimic, iar jurnalul rămâne vizibil și exportabil. Dacă nu anulezi, continuă ca abonament lunar."
+        "answer": "Ai 7 zile de acces complet pe planul lunar. Dacă anulezi din Google Play înainte să se termine, nu plătești nimic, iar jurnalul îl poți vedea și exporta în continuare. Dacă nu anulezi, devine abonament lunar."
       },
       {
         "question": "Pe ce platforme este disponibil K.M.F. Trading Journal?",
         "answer": "K.M.F. Trading Journal este disponibil pe dispozitive Android (Android 7.0+). Îl descarci din Google Play."
       },
       {
-        "question": "Cum funcționează emotion tracking și tilt detection?",
-        "answer": "Înainte și după fiecare trade, îți înregistrezi starea emoțională (Calm, Confident, Anxious, Frustrated, Fearful sau Excited). Aplicația construiește un calendar heatmap al emoțiilor, detectează pattern-uri de tilt cu un sistem de avertizare pe 4 niveluri și folosește Honesty Mirror pentru a corela autoevaluările tale cu P/L-ul real — ajutându-te să identifici punctele oarbe psihologice."
+        "question": "Cum funcționează urmărirea emoțiilor și detectarea tilt-ului?",
+        "answer": "Înainte și după fiecare trade îți notezi starea: calm, încrezător, anxios, frustrat, temător sau entuziasmat. Aplicația îți arată emoțiile pe calendar, te avertizează pe 4 niveluri când intri în tilt și, prin Honesty Mirror, compară notele pe care ți le dai cu P/L-ul real, ca să vezi ce îți scapă."
       },
       {
         "question": "Ce este profilul de personalitate al traderului?",
-        "answer": "Pe baza comportamentului tău de trading, aplicația îți identifică arhetipul de trader: Sniper (disciplinat, frecvență scăzută), Stoic (calm, bazat pe reguli), Momentum Rider (urmăritor de trend), Gambler (intrări riscante) sau Revenge Trader (overtrading emoțional). Asta te ajută să înțelegi pattern-urile și să te îmbunătățești. Poți face și testul gratuit de personalitate pe web — 16 întrebări, nouă arhetipuri — la kmfjournal.com/tools/trader-personality-test."
+        "answer": "În funcție de cum tranzacționezi, aplicația îți spune ce tip de trader ești: Sniper (disciplinat, puține trade-uri), Stoic (calm, respectă regulile), Momentum Rider (merge cu trendul), Gambler (intrări riscante) sau Revenge Trader (tranzacționează la nervi). Așa îți înțelegi mai ușor obiceiurile. Poți face și testul gratuit de pe site, cu 16 întrebări și nouă arhetipuri: kmfjournal.com/tools/trader-personality-test."
       },
       {
-        "question": "Cum funcționează sistemul de realizări și gamification?",
-        "answer": "Câștigi XP pentru înregistrarea trade-urilor, completarea checklist-urilor, realizarea evaluărilor săptămânale și menținerea disciplinei. Deblochezi badge-uri de bronz, argint și aur, construiești streak-uri și urci prin patru niveluri de trader: Novice, Disciplined Trader, Risk Manager și Master Strategist. Te menține motivat și consecvent."
+        "question": "Cum funcționează realizările și nivelurile?",
+        "answer": "Câștigi XP când notezi trade-uri, completezi checklist-uri, faci evaluarea săptămânală și îți respecți regulile. Deblochezi badge-uri de bronz, argint și aur, îți menții seria și treci prin patru niveluri: Novice, Disciplined Trader, Risk Manager și Master Strategist."
       },
       {
         "question": "Ce statistici urmărește K.M.F. Trading Journal?",
-        "answer": "Aplicația urmărește win rate, profit factor, expectancy, R-multiple mediu, max drawdown, P/L lunar, scoruri de disciplină, cele mai bune și cele mai slabe trade-uri, instrumentele cu cea mai bună performanță, evoluția balanței și performanța pe sesiuni (Asian/London/NY)."
+        "answer": "Win rate, profit factor, expectancy, R-multiple mediu, max drawdown, P/L lunar, scorul de disciplină, cele mai bune și cele mai slabe trade-uri, instrumentele cu cele mai bune rezultate, evoluția soldului și rezultatele pe sesiuni (Asia/Londra/New York)."
       },
       {
         "question": "Pot exporta datele de trading?",
         "answer": "Da, oricând și gratuit: CSV și backup complet (JSON) cu toate datele tale. Rapoartele PDF sunt incluse în orice plan. Jurnalul are și backup automat în cloud."
       },
       {
-        "question": "Are K.M.F. Trading Journal un lot size calculator?",
-        "answer": "Da. Lot size calculator-ul integrat îți permite să introduci balanța contului, procentul de risc, entry price, stop loss, leverage și instrumentul pentru a calcula dimensiunea optimă a poziției pentru orice trade."
+        "question": "Are K.M.F. Trading Journal un calculator de lot?",
+        "answer": "Da. Introduci soldul contului, procentul de risc, prețul de intrare, stop loss-ul, leverage-ul și instrumentul, iar aplicația îți calculează mărimea potrivită a poziției."
       },
       {
-        "question": "Ce limbi sunt suportate?",
-        "answer": "Aplicația suportă 7 limbi: engleză, română, rusă, japoneză, franceză, germană și chineză."
+        "question": "În ce limbi este disponibilă aplicația?",
+        "answer": "În 7 limbi: engleză, română, rusă, japoneză, franceză, germană și chineză."
       }
     ]
   },
   "footer": {
-    "description": "Mobile-first trading journal that tracks how you trade, not just what you trade.",
+    "description": "Jurnalul de trading de pe telefon care îți arată cum tranzacționezi, nu doar ce tranzacționezi.",
     "quickLinks": "Linkuri rapide",
     "fromBlog": "De pe blog",
     "legal": "Legal",
     "privacy": "Politica de confidențialitate",
     "terms": "Termeni și condiții",
     "cookiePrefs": "Preferințe cookie",
-    "copyright": "K.M.F. Trading Journal. Toate drepturile rezervate."
+    "copyright": "K.M.F. Trading Journal. Toate drepturile rezervate.",
+    "tools": "Instrumente",
+    "about": "Despre noi",
+    "allTools": "Toate instrumentele",
+    "posts": [
+      "Cea mai bună aplicație de jurnal 2026",
+      "Profit factor sau win rate",
+      "Cum te oprești din revenge trading",
+      "Regula de 1%, pe înțeles"
+    ]
   },
   "consent": {
-    "title": "Apreciem confidențialitatea ta",
-    "body": "Folosim cookie-uri pentru analytics ca să înțelegem cum este folosit site-ul. Poți accepta sau refuza — alegerea ta e reținută.",
+    "title": "Îți respectăm confidențialitatea",
+    "body": "Folosim cookie-uri de analiză ca să înțelegem cum e folosit site-ul. Poți accepta sau refuza, iar noi ținem minte alegerea ta.",
     "accept": "Accept",
     "reject": "Refuz",
     "learnMore": "Află mai mult"

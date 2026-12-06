@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { useLanguage } from '../i18n/LanguageContext';
+import blogTranslations from '../i18n/blogTranslations';
 import { revealProps } from './common/Reveal';
 
 const MotionLink = motion.create(Link);
@@ -8,36 +9,25 @@ const MotionLink = motion.create(Link);
 const highlights = [
   {
     slug: 'profit-factor-vs-win-rate',
-    title: 'Profit Factor vs Win Rate: Which Metric Actually Predicts Trading Success?',
-    excerpt: 'Most traders obsess over win rate, but profit factor is a far better predictor of long-term success.',
-    category: 'Statistics',
     categoryColor: '#4FC3F7',
   },
   {
     slug: '1-percent-risk-rule',
-    title: 'The 1% Risk Rule: The Trading Rule That Keeps Professional Traders Alive',
-    excerpt: 'Learn why professional traders never risk more than 1% per trade and how to calculate exact position sizes.',
-    category: 'Risk Management',
     categoryColor: '#00C853',
   },
   {
     slug: 'revenge-trading',
-    title: 'Revenge Trading: What It Is, Why It Happens, and How to Break the Cycle',
-    excerpt: 'Understand the psychology of loss aversion that drives revenge trading and learn how to stop it.',
-    category: 'Psychology',
     categoryColor: '#CE93D8',
   },
   {
     slug: 'pre-trade-checklist',
-    title: 'The Pre-Trade Checklist: 10 Things to Verify Before Every Trade Entry',
-    excerpt: 'Pilots and surgeons use checklists. Traders should too. A 10-point checklist covering technical, risk, and psychology.',
-    category: 'Discipline',
     categoryColor: '#FFB300',
   },
 ];
 
 const BlogHighlights = () => {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
+  const posts = highlights.map((h, i) => ({ ...h, ...t('blogHighlights.posts')[i] }));
 
   return (
     <section className="py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden" aria-label="Featured blog articles">
@@ -60,10 +50,10 @@ const BlogHighlights = () => {
         </motion.div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 max-w-4xl mx-auto">
-          {highlights.map((post, i) => (
+          {posts.map((post, i) => (
             <MotionLink
               key={post.slug}
-              to={`/blog/${post.slug}`}
+              to={blogTranslations[post.slug]?.[lang] || `/blog/${post.slug}`}
               viewTransition
               {...revealProps(i * 0.07)}
               className="block rounded-2xl p-6 border transition-all duration-200 group"
