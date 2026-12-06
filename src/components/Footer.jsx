@@ -99,6 +99,7 @@ const Footer = () => {
                 { label: t('nav.pricing'), href: '/#pricing' },
                 { label: t('nav.download'), href: '/#download' },
                 { label: t('nav.faq'), href: '/#faq' },
+                { label: 'LiquidHours Session Clock', href: '/liquidhours' },
               ].map((link) => (
                 <li key={link.href}>
                   <a

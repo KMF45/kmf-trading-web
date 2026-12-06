@@ -20,7 +20,7 @@ const TermsOfUsePage = () => {
         <div style={{ textAlign: 'center', marginBottom: 40 }}>
           <h1 style={{ fontSize: 28, fontWeight: 700, color: '#fff', marginBottom: 8 }}>Terms of Use</h1>
           <p style={{ fontSize: 14, color: '#7B5EA7', fontWeight: 600 }}>LiquidHours</p>
-          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Last updated: April 4, 2026</p>
+          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Last updated: December 6, 2026</p>
         </div>
 
         <p style={styles.text}>
@@ -32,7 +32,7 @@ const TermsOfUsePage = () => {
 
         <h2 style={styles.h2}>1. Description of the App</h2>
         <p style={styles.text}>
-          LiquidHours is a free informational tool that displays forex (foreign exchange) market trading session times, session overlaps, and trading pair volatility information. The App provides a visual 24-hour clock showing when major forex sessions (Sydney, Tokyo, London, New York) are open, and a guide to trading pair activity across sessions.
+          LiquidHours is a paid informational tool (one-time purchase on Google Play) that displays forex (foreign exchange) market trading session times, session overlaps, and trading pair volatility information. The App provides a visual 24-hour clock showing when major forex sessions (Sydney, Tokyo, London, New York) are open, and a guide to trading pair activity across sessions.
         </p>
 
         <h2 style={styles.h2}>2. Not Financial Advice</h2>
