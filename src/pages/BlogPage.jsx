@@ -2,7 +2,10 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Navbar from '../components/landing/Navbar';
 import Footer from '../components/Footer';
-import BlogCoverArt from '../components/blog/BlogCoverArt';
+import Cover from '../components/blog/Cover';
+import PageHero from '../components/common/PageHero';
+import { CategoryTabs, PostList } from '../components/blog/PostList';
+import { useBlogTitles, categoryName, postTime } from '../i18n/blogMeta';
 import { useLanguage } from '../i18n/LanguageContext';
 import blogTranslations from '../i18n/blogTranslations';
 
@@ -522,8 +525,6 @@ const BLOG_UI = {
   en: {
     metaTitle: 'Blog | K.M.F. Trading Journal',
     metaDesc: 'Trading insights, app guides, and tips for serious traders. The K.M.F. Trading Journal blog.',
-    backHome: '← Back to home',
-    badge: '✦ Trading Education',
     h1: 'Learn to trade smarter every day',
     subtitle: 'Honest, no-fluff articles on psychology, risk management, statistics, and the daily discipline that separates pros from amateurs.',
     searchPlaceholder: 'Search articles — e.g. profit factor, stop loss, tilt…',
@@ -531,19 +532,14 @@ const BLOG_UI = {
     clearAria: 'Clear search',
     moreBelow: (n) => `${n} more result${n === 1 ? '' : 's'} below`,
     noMatchA: 'No articles match ', noMatchB: '. Try a different term.',
-    linkFeatures: 'Features', linkPricing: 'Pricing', linkDownload: 'Download', linkFaq: 'FAQ',
-    noMatchShort: 'No articles match ',
     showingA: 'Showing ', showingB: (n) => ` result${n === 1 ? '' : 's'} for `, showingC: '.',
     emptyTitle: 'No matching articles',
     emptyBody: 'Try searching for a broader term, or browse by category above.',
     clearSearch: 'Clear search',
-    readArticle: 'Read article →',
   },
   ro: {
     metaTitle: 'Blog | K.M.F. Trading Journal',
     metaDesc: 'Idei de trading, ghiduri pentru aplicație și sfaturi pentru traderi serioși. Blogul K.M.F. Trading Journal.',
-    backHome: '← Înapoi acasă',
-    badge: '✦ Educație de Trading',
     h1: 'Învață să tranzacționezi mai inteligent în fiecare zi',
     subtitle: 'Articole oneste, fără umplutură, despre psihologie, risk management, statistici și disciplina zilnică ce desparte profesioniștii de amatori.',
     searchPlaceholder: 'Caută articole — ex. profit factor, stop loss, tilt…',
@@ -551,25 +547,73 @@ const BLOG_UI = {
     clearAria: 'Șterge căutarea',
     moreBelow: (n) => `încă ${n} ${n === 1 ? 'rezultat' : 'rezultate'} mai jos`,
     noMatchA: 'Niciun articol nu se potrivește cu ', noMatchB: '. Încearcă alt termen.',
-    linkFeatures: 'Funcții', linkPricing: 'Prețuri', linkDownload: 'Descarcă', linkFaq: 'FAQ',
-    noMatchShort: 'Niciun articol nu se potrivește cu ',
     showingA: 'Se afișează ', showingB: (n) => ` ${n === 1 ? 'rezultat' : 'rezultate'} pentru `, showingC: '.',
     emptyTitle: 'Niciun articol potrivit',
     emptyBody: 'Încearcă un termen mai general sau răsfoiește pe categorii mai sus.',
     clearSearch: 'Șterge căutarea',
-    readArticle: 'Citește articolul →',
+  },
+  de: {
+    h1: 'Trade jeden Tag ein bisschen besser',
+    subtitle: 'Ehrliche Artikel ohne Füllmaterial: Psychologie, Risikomanagement, Statistik und die Disziplin, die Profis von Amateuren trennt.',
+    searchPlaceholder: 'Artikel suchen, z. B. Profit Factor, Tilt…', searchAria: 'Artikel suchen', clearAria: 'Suche löschen',
+    moreBelow: (n) => `${n} weitere unten`,
+    noMatchA: 'Kein Artikel passt zu ', noMatchB: '. Versuch einen anderen Begriff.',
+    showingA: '', showingB: () => ' Treffer für ', showingC: '',
+    emptyTitle: 'Keine passenden Artikel', emptyBody: 'Versuch einen allgemeineren Begriff oder stöbere in den Kategorien oben.', clearSearch: 'Suche löschen',
+  },
+  fr: {
+    h1: 'Tradez un peu mieux chaque jour',
+    subtitle: 'Des articles honnêtes, sans remplissage : psychologie, gestion du risque, statistiques et la discipline qui distingue les pros des amateurs.',
+    searchPlaceholder: 'Chercher : profit factor, stop loss, tilt…', searchAria: 'Chercher un article', clearAria: 'Effacer la recherche',
+    moreBelow: (n) => `${n} de plus ci-dessous`,
+    noMatchA: 'Aucun article pour ', noMatchB: '. Essayez un autre mot.',
+    showingA: '', showingB: (n) => ` résultat${n === 1 ? '' : 's'} pour `, showingC: '',
+    emptyTitle: 'Aucun article trouvé', emptyBody: 'Essayez un terme plus général ou parcourez les catégories ci-dessus.', clearSearch: 'Effacer la recherche',
+  },
+  ru: {
+    h1: 'Торгуйте лучше с каждым днём',
+    subtitle: 'Честные статьи без воды: психология, риски, статистика и дисциплина, которая отличает профессионалов от любителей. На английском языке.',
+    searchPlaceholder: 'Поиск на английском: stop loss, tilt…', searchAria: 'Поиск статей', clearAria: 'Очистить поиск',
+    moreBelow: (n) => `Ещё ниже: ${n}`,
+    noMatchA: 'Ничего не найдено: ', noMatchB: '. Попробуйте другое слово.',
+    showingA: 'Найдено: ', showingB: () => ' по запросу ', showingC: '',
+    emptyTitle: 'Ничего не найдено', emptyBody: 'Попробуйте более общий запрос или выберите раздел выше.', clearSearch: 'Очистить поиск',
+  },
+  ja: {
+    h1: '毎日少しずつ、うまくなる',
+    subtitle: '心理、リスク管理、統計、そしてプロとアマを分ける規律について、率直に書いた記事です（英語）。',
+    searchPlaceholder: '英語で検索：stop loss、tilt…', searchAria: '記事を検索', clearAria: '検索をクリア',
+    moreBelow: (n) => `ほか${n}件`,
+    noMatchA: '該当する記事がありません：', noMatchB: '',
+    showingA: '', showingB: () => '件見つかりました：', showingC: '',
+    emptyTitle: '記事が見つかりません', emptyBody: '別の言葉で検索するか、上のカテゴリーからお探しください。', clearSearch: '検索をクリア',
+  },
+  zh: {
+    h1: '每天进步一点点',
+    subtitle: '关于交易心理、风险管理、统计，以及区分职业与业余的纪律。文章实在，不说空话（英文）。',
+    searchPlaceholder: '用英文搜索：stop loss、tilt…', searchAria: '搜索文章', clearAria: '清除搜索',
+    moreBelow: (n) => `下方还有 ${n} 篇`,
+    noMatchA: '没有找到与此相关的文章：', noMatchB: '',
+    showingA: '找到 ', showingB: () => ' 篇：', showingC: '',
+    emptyTitle: '没有找到文章', emptyBody: '换个更宽泛的词，或浏览上方的分类。', clearSearch: '清除搜索',
   },
 };
 
 export default function BlogPage() {
   const { lang } = useLanguage();
-  const ui = BLOG_UI[lang] || BLOG_UI.en;
+  const ui = useMemo(() => ({ ...BLOG_UI.en, ...BLOG_UI[lang] }), [lang]);
   // Link each post to its localized version when one exists, else fall back to EN.
   // Keeps EN untouched (lang === 'en' always returns /blog/<slug>).
   const localizedHref = (slug) =>
     (lang !== 'en' && blogTranslations[slug] && blogTranslations[slug][lang])
       ? blogTranslations[slug][lang]
       : `/blog/${slug}`;
+  const titles = useBlogTitles(lang);
+  // Same posts, with title and summary in the reader's language where the article exists.
+  const shown = useMemo(() => posts.map((p) => {
+    const x = titles[p.slug];
+    return x ? { ...p, title: x.t, excerpt: x.d || p.excerpt } : p;
+  }), [titles]);
   const [searchQuery, setSearchQuery] = useState('');
   const [showDropdown, setShowDropdown] = useState(false);
   const [activeIdx, setActiveIdx] = useState(0);
@@ -589,13 +633,13 @@ export default function BlogPage() {
 
   const filteredPosts = useMemo(() => {
     const q = searchQuery.trim();
-    if (!q) return posts;
-    return posts
+    if (!q) return shown;
+    return shown
       .map((p) => ({ post: p, score: matchScore(p, q) }))
       .filter((x) => x.score > 0)
       .sort((a, b) => b.score - a.score)
       .map((x) => x.post);
-  }, [searchQuery]);
+  }, [searchQuery, shown]);
 
   const autocomplete = filteredPosts.slice(0, 5);
 
@@ -672,111 +716,43 @@ export default function BlogPage() {
     };
   }, [ui]);
 
-  // Category counts for filter pills
-  const categoryCounts = useMemo(() => {
-    const counts = {};
-    posts.forEach((p) => { counts[p.category] = (counts[p.category] || 0) + 1; });
-    return counts;
-  }, []);
-
-  const CATEGORY_FILTERS = [
-    { label: 'Psychology', slug: 'psychology', color: '#CE93D8' },
-    { label: 'Risk Management', slug: 'risk-management', color: '#00C853' },
-    { label: 'Statistics', slug: 'statistics', color: '#4FC3F7' },
-    { label: 'Improvement', slug: 'improvement', color: '#FFB300' },
-    { label: 'Discipline', slug: 'discipline', color: '#FFB300' },
-    { label: 'App Reviews', slug: 'app-reviews', color: '#4FC3F7' },
-  ];
+  const newest = filteredPosts[0];
 
   return (
     <>
       <Navbar />
-      <main id="main-content" className="bg-kmf-bg min-h-screen pt-24 pb-20 px-4 sm:px-6">
-        <div className="mx-auto" style={{ maxWidth: 1200 }}>
-
-          {/* Back link */}
-          <Link to="/" className="text-sm text-kmf-text-tertiary hover:text-kmf-accent transition-colors">
-            {ui.backHome}
-          </Link>
-
-          {/* Hero Header */}
-          <div className="text-center mt-8 mb-10">
-            <span
-              className="inline-block text-[11px] font-semibold tracking-widest uppercase px-3 py-1 rounded-full mb-5"
-              style={{
-                color: '#4FC3F7',
-                background: 'rgba(79,195,247,0.08)',
-                border: '1px solid rgba(79,195,247,0.22)',
-              }}
-            >
-              {ui.badge}
-            </span>
-            <h1
-              className="font-bold mb-4 mx-auto"
-              style={{
-                fontSize: 'clamp(2rem, 5vw, 3rem)',
-                lineHeight: 1.1,
-                letterSpacing: '-0.025em',
-                maxWidth: 760,
-                background: 'linear-gradient(135deg, #F0F4FF 0%, #4FC3F7 60%, #81D4FA 100%)',
-                WebkitBackgroundClip: 'text',
-                WebkitTextFillColor: 'transparent',
-                backgroundClip: 'text',
-              }}
-            >
-              {ui.h1}
-            </h1>
-            <p
-              className="text-kmf-text-tertiary mx-auto"
-              style={{ maxWidth: 580, fontSize: 16, lineHeight: 1.6 }}
-            >
-              {ui.subtitle}
-            </p>
-          </div>
-
-          {/* Search */}
-          <div ref={searchRef} className="relative mb-6 mx-auto" style={{ maxWidth: 520 }}>
-            <div className="relative">
-              <svg
-                className="absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none"
-                width="18" height="18" viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"
-                style={{ color: searchQuery ? '#4FC3F7' : 'rgba(240,244,255,0.35)' }}
-              >
-                <circle cx="11" cy="11" r="7"></circle>
-                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              </svg>
-              <input
-                ref={inputRef}
-                type="search"
-                value={searchQuery}
-                onChange={(e) => { setSearchQuery(e.target.value); setActiveIdx(0); setShowDropdown(true); }}
-                onFocus={() => setShowDropdown(true)}
-                onKeyDown={handleKeyDown}
-                placeholder={ui.searchPlaceholder}
-                className="w-full pl-11 pr-10 py-3 rounded-xl text-sm text-kmf-text-primary placeholder:text-kmf-text-tertiary/60 outline-none transition-all"
-                style={{
-                  background: 'rgba(26,29,36,0.85)',
-                  border: `1px solid ${searchQuery || showDropdown ? 'rgba(79,195,247,0.35)' : 'rgba(255,255,255,0.07)'}`,
-                  boxShadow: searchQuery || showDropdown ? '0 0 0 3px rgba(79,195,247,0.08)' : 'none',
-                }}
-                aria-label={ui.searchAria}
-                aria-autocomplete="list"
-                aria-expanded={showDropdown && autocomplete.length > 0}
-              />
-              {searchQuery && (
-                <button
-                  onClick={() => { setSearchQuery(''); setActiveIdx(0); inputRef.current?.focus(); }}
-                  className="absolute right-3 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full flex items-center justify-center text-kmf-text-tertiary hover:text-kmf-text-primary hover:bg-white/5 transition-colors"
-                  aria-label={ui.clearAria}
-                >
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
-                    <line x1="18" y1="6" x2="6" y2="18"></line>
-                    <line x1="6" y1="6" x2="18" y2="18"></line>
-                  </svg>
-                </button>
-              )}
-            </div>
+      <main id="main-content" className="px">
+        <PageHero
+          title={ui.h1}
+          sub={ui.subtitle}
+          art={(
+            <Link to={localizedHref(shown[0].slug)} className="bl-feature" style={{ '--c': shown[0].categoryColor }}>
+              <Cover slug={shown[0].slug} className="cv-live" />
+              <h2>{shown[0].title}</h2>
+              <p className="bl-meta" style={{ marginTop: 10 }}><b>{categoryName(shown[0].category, lang)}</b><span>{postTime(shown[0].readTime)}</span></p>
+            </Link>
+          )}
+        >
+          <div ref={searchRef} className="bl-search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M21 21l-4.35-4.35" /></svg>
+            <input
+              ref={inputRef}
+              type="search"
+              value={searchQuery}
+              onChange={(e) => { setSearchQuery(e.target.value); setActiveIdx(0); setShowDropdown(true); }}
+              onFocus={() => setShowDropdown(true)}
+              onKeyDown={handleKeyDown}
+              placeholder={ui.searchPlaceholder}
+              aria-label={ui.searchAria}
+              role="combobox"
+              aria-autocomplete="list"
+              aria-expanded={showDropdown && searchQuery !== '' && autocomplete.length > 0}
+            />
+            {searchQuery && (
+              <button type="button" onClick={() => { setSearchQuery(''); setActiveIdx(0); inputRef.current?.focus(); }} aria-label={ui.clearAria}>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round"><path d="M18 6L6 18M6 6l12 12" /></svg>
+              </button>
+            )}
 
             {/* Autocomplete dropdown */}
             {showDropdown && searchQuery && autocomplete.length > 0 && (
@@ -812,13 +788,13 @@ export default function BlogPage() {
                         border: `1px solid ${p.categoryColor}25`,
                       }}
                     >
-                      {p.category}
+                      {categoryName(p.category, lang)}
                     </span>
                     <div className="flex-1 min-w-0">
                       <p className="text-sm font-semibold text-kmf-text-primary leading-snug">
                         {highlight(p.title, searchQuery)}
                       </p>
-                      <p className="text-xs text-kmf-text-tertiary mt-0.5">{p.readTime} · {p.date}</p>
+                      <p className="text-xs text-kmf-text-tertiary mt-0.5">{postTime(p.readTime)}</p>
                     </div>
                   </Link>
                 ))}
@@ -845,156 +821,29 @@ export default function BlogPage() {
               </div>
             )}
           </div>
+        </PageHero>
+        <CategoryTabs posts={posts} lang={lang} />
 
-          {/* Category filters with counts */}
-          <div className="flex flex-wrap justify-center gap-2 mb-8 text-xs">
-            {CATEGORY_FILTERS.map((c) => {
-              const count = categoryCounts[c.label] || 0;
-              return (
-                <Link
-                  key={c.slug}
-                  to={`/blog/category/${c.slug}`}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full transition-all hover:-translate-y-0.5"
-                  style={{
-                    background: `${c.color}10`,
-                    color: c.color,
-                    border: `1px solid ${c.color}28`,
-                  }}
-                >
-                  <span className="font-semibold">{c.label}</span>
-                  <span
-                    className="text-[10px] font-bold px-1.5 rounded-full"
-                    style={{ background: `${c.color}1F`, color: c.color }}
-                  >
-                    {count}
-                  </span>
-                </Link>
-              );
-            })}
-          </div>
-
-          {/* Internal links for SEO */}
-          <div className="flex flex-wrap gap-3 mb-10 text-xs">
-            <Link to="/#features" className="px-3 py-1.5 rounded-full bg-kmf-accent/8 text-kmf-text-tertiary hover:text-kmf-accent border border-kmf-accent/15 transition-colors">{ui.linkFeatures}</Link>
-            <Link to="/#pricing" className="px-3 py-1.5 rounded-full bg-kmf-accent/8 text-kmf-text-tertiary hover:text-kmf-accent border border-kmf-accent/15 transition-colors">{ui.linkPricing}</Link>
-            <Link to="/#download" className="px-3 py-1.5 rounded-full bg-kmf-accent/8 text-kmf-text-tertiary hover:text-kmf-accent border border-kmf-accent/15 transition-colors">{ui.linkDownload}</Link>
-            <Link to="/#faq" className="px-3 py-1.5 rounded-full bg-kmf-accent/8 text-kmf-text-tertiary hover:text-kmf-accent border border-kmf-accent/15 transition-colors">{ui.linkFaq}</Link>
-          </div>
-
-          {/* Results count */}
-          {searchQuery && (
-            <p className="text-xs text-kmf-text-tertiary mb-4">
-              {filteredPosts.length === 0
-                ? <>{ui.noMatchShort}<strong style={{ color: '#F0F4FF' }}>"{searchQuery}"</strong>.</>
-                : <>{ui.showingA}<strong style={{ color: '#4FC3F7' }}>{filteredPosts.length}</strong>{ui.showingB(filteredPosts.length)}<strong style={{ color: '#F0F4FF' }}>"{searchQuery}"</strong>{ui.showingC}</>
-              }
+        <div className="px-wrap" style={{ padding: '56px 0 96px' }}>
+          {searchQuery && newest && (
+            <p className="tl-cap" style={{ marginBottom: 24 }}>
+              {ui.showingA}<strong style={{ color: '#4FC3F7' }}>{filteredPosts.length}</strong>{ui.showingB(filteredPosts.length)}<strong style={{ color: '#fff' }}>&quot;{searchQuery}&quot;</strong>{ui.showingC}
             </p>
           )}
-
-          {/* Empty state */}
-          {searchQuery && filteredPosts.length === 0 && (
-            <div
-              className="rounded-2xl p-8 text-center"
-              style={{ background: 'rgba(26,29,36,0.85)', border: '1px dashed rgba(255,255,255,0.1)' }}
-            >
-              <p className="text-kmf-text-primary font-semibold mb-2">{ui.emptyTitle}</p>
-              <p className="text-sm text-kmf-text-tertiary mb-4">
-                {ui.emptyBody}
-              </p>
-              <button
-                onClick={() => setSearchQuery('')}
-                className="text-xs font-semibold px-4 py-2 rounded-full transition-colors"
-                style={{ background: 'rgba(79,195,247,0.1)', color: '#4FC3F7', border: '1px solid rgba(79,195,247,0.25)' }}
-              >
-                {ui.clearSearch}
-              </button>
+          {searchQuery && !newest && (
+            <div style={{ padding: '24px 0 40px' }}>
+              <p style={{ fontSize: 22, fontWeight: 600 }}>{ui.emptyTitle}</p>
+              <p className="px-sub" style={{ margin: '8px 0 24px' }}>{ui.emptyBody}</p>
+              <button type="button" onClick={() => setSearchQuery('')} className="px-link">{ui.clearSearch}</button>
             </div>
           )}
-
-          {/* Posts — card grid (Layout A) */}
-          <div className="grid gap-5 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
-            {filteredPosts.map((post, idx) => {
-              const featured = idx === 0 && !searchQuery;
-              return (
-                <Link
-                  key={post.slug}
-                  to={localizedHref(post.slug)}
-                  className={`group rounded-2xl border overflow-hidden transition-all duration-200 hover:-translate-y-0.5 ${
-                    featured ? 'lg:col-span-2 lg:flex lg:flex-row' : 'flex flex-col'
-                  }`}
-                  style={{
-                    background: 'rgba(26,29,36,0.85)',
-                    borderColor: 'rgba(255,255,255,0.07)',
-                  }}
-                  onMouseEnter={(e) => {
-                    e.currentTarget.style.borderColor = 'rgba(79,195,247,0.28)';
-                    e.currentTarget.style.boxShadow = '0 12px 32px rgba(79,195,247,0.08)';
-                  }}
-                  onMouseLeave={(e) => {
-                    e.currentTarget.style.borderColor = 'rgba(255,255,255,0.07)';
-                    e.currentTarget.style.boxShadow = 'none';
-                  }}
-                >
-                  {/* Cover */}
-                  <div
-                    className={`overflow-hidden relative flex-shrink-0 ${
-                      featured ? 'lg:w-[55%]' : 'w-full'
-                    }`}
-                    style={{
-                      aspectRatio: featured ? 'auto' : '16 / 9',
-                      minHeight: featured ? 280 : undefined,
-                      background: 'rgba(15,17,21,0.6)',
-                    }}
-                  >
-                    <div className="w-full h-full transition-transform duration-500 group-hover:scale-[1.03]">
-                      <BlogCoverArt category={post.category} />
-                    </div>
-                  </div>
-
-                  {/* Body */}
-                  <div className={`p-6 flex flex-col flex-1 min-w-0 ${featured ? 'lg:p-8 lg:justify-center' : ''}`}>
-                    <div className="flex items-center gap-2 mb-3 flex-wrap">
-                      <span
-                        className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full"
-                        style={{
-                          background: `${post.categoryColor}14`,
-                          color: post.categoryColor,
-                          border: `1px solid ${post.categoryColor}25`,
-                        }}
-                      >
-                        {post.category}
-                      </span>
-                      <span className="text-[11px] text-kmf-text-tertiary">{post.date}</span>
-                      <span className="text-[11px] text-kmf-text-tertiary">· {post.readTime}</span>
-                    </div>
-                    <h2
-                      className={`font-bold text-kmf-text-primary mb-2 group-hover:text-kmf-accent transition-colors ${
-                        featured ? 'text-2xl' : 'text-base'
-                      }`}
-                      style={{ letterSpacing: '-0.01em', lineHeight: 1.25 }}
-                    >
-                      {searchQuery ? highlight(post.title, searchQuery) : post.title}
-                    </h2>
-                    <p
-                      className={`text-kmf-text-tertiary leading-relaxed ${
-                        featured ? 'text-sm' : 'text-[13px]'
-                      }`}
-                      style={{
-                        display: '-webkit-box',
-                        WebkitLineClamp: featured ? 4 : 3,
-                        WebkitBoxOrient: 'vertical',
-                        overflow: 'hidden',
-                      }}
-                    >
-                      {searchQuery ? highlight(post.excerpt, searchQuery) : post.excerpt}
-                    </p>
-                    <p className="text-xs text-kmf-accent mt-4 font-semibold">{ui.readArticle}</p>
-                  </div>
-                </Link>
-              );
-            })}
-          </div>
-
+          <PostList
+            posts={searchQuery ? filteredPosts : shown.slice(1)}
+            cards={searchQuery ? 0 : 6}
+            lang={lang}
+            href={localizedHref}
+            mark={searchQuery ? (text) => highlight(text, searchQuery) : undefined}
+          />
         </div>
       </main>
       <Footer />

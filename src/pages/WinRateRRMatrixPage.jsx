@@ -1,6 +1,7 @@
 import { useState, useMemo, useEffect, useRef, useCallback } from 'react';
 import { Link } from 'react-router-dom';
 import Navbar from '../components/landing/Navbar';
+import ToolHero from '../components/common/ToolHero';
 import Footer from '../components/Footer';
 import { useLanguage } from '../i18n/LanguageContext';
 
@@ -550,26 +551,10 @@ export default function WinRateRRMatrixPage() {
     <div className="min-h-screen bg-kmf-bg text-kmf-text-primary">
       <Navbar />
 
-      <main id="main-content" className="pt-24 pb-16">
-        <div className="container mx-auto px-4 sm:px-6 max-w-6xl">
+      <main id="main-content" className="px">
+        <ToolHero title="Win Rate vs R:R Matrix" sub={t.heroP} />
+        <div className="px-tool"><div className="container mx-auto px-4 sm:px-6 max-w-6xl">
 
-          {/* Header */}
-          <div className="text-center mb-10" style={{ animation: 'kmf-fadeIn 0.5s ease both' }}>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold mb-4"
-              style={{ background: 'rgba(79,195,247,0.1)', color: '#4FC3F7', border: '1px solid rgba(79,195,247,0.2)' }}>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M3 3h18v18H3V3zm2 2v14h14V5H5zm2 2h10v2H7V7zm0 4h10v2H7v-2zm0 4h7v2H7v-2z"/>
-              </svg>
-              {t.badge}
-            </div>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 leading-tight">
-              Win Rate vs{' '}
-              <span className="gradient-text">R:R Matrix</span>
-            </h1>
-            <p className="text-kmf-text-secondary text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
-              {t.heroP}
-            </p>
-          </div>
 
           {/* Explainer box */}
           <div className="rounded-2xl p-5 mb-8"
@@ -917,7 +902,7 @@ export default function WinRateRRMatrixPage() {
             </div>
           </div>
 
-        </div>
+        </div></div>
       </main>
 
       <Footer />

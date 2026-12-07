@@ -2,12 +2,21 @@ import { useEffect } from 'react';
 import { Link, useParams, Navigate } from 'react-router-dom';
 import Navbar from '../components/landing/Navbar';
 import Footer from '../components/Footer';
+import PageHero from '../components/common/PageHero';
+import { CategoryTabs, PostList } from '../components/blog/PostList';
+import { useBlogTitles, categoryName } from '../i18n/blogMeta';
+import blogTranslations from '../i18n/blogTranslations';
 import { posts } from './BlogPage';
 import { useLanguage } from '../i18n/LanguageContext';
 
-const UI = {
-  en: { home: 'Home', articles: 'articles', allArticles: 'All Articles', readArticle: 'Read article →' },
-  ro: { home: 'Acasă', articles: 'articole', allArticles: 'Toate articolele', readArticle: 'Citește articolul →' },
+// Romanian page copy; the English text in CATEGORIES stays the SEO description.
+const RO_DESC = {
+  'psychology': 'Partea grea a tradingului se petrece în capul tău: tilt, revenge trading, încredere, disciplină.',
+  'risk-management': 'Întâi îți protejezi capitalul, apoi îl crești. Mărimea poziției, stop loss și regulile care te țin în joc.',
+  'statistics': 'Profit factor, expectancy, R-multiple, win rate: cifrele care îți arată dacă strategia chiar funcționează.',
+  'improvement': 'Obiceiuri și metode de jurnal care te fac mai bun de la o săptămână la alta.',
+  'discipline': 'Checklist-uri și reguli care te ajută să te ții de plan.',
+  'app-reviews': 'Comparații oneste între aplicațiile de jurnal de trading.',
 };
 
 const CATEGORIES = {
@@ -26,12 +35,16 @@ function slugifyCategory(cat) {
 export default function BlogCategoryPage() {
   const { category } = useParams();
   const { lang } = useLanguage();
-  const ui = UI[lang] || UI.en;
+  const titles = useBlogTitles(lang);
   const cat = CATEGORIES[category];
 
   if (!cat) return <Navigate to="/blog" replace />;
 
-  const filtered = posts.filter(p => slugifyCategory(p.category) === category);
+  const filtered = posts.filter(p => slugifyCategory(p.category) === category).map((p) => {
+    const x = titles[p.slug];
+    return x ? { ...p, title: x.t, excerpt: x.d || p.excerpt } : p;
+  });
+  const href = (slug) => blogTranslations[slug]?.[lang] || `/blog/${slug}`;
 
   useEffect(() => {
     const pageTitle = `${cat.label} Articles | K.M.F. Trading Journal Blog`;
@@ -56,69 +69,11 @@ export default function BlogCategoryPage() {
   return (
     <>
       <Navbar />
-      <main id="main-content" className="bg-kmf-bg min-h-screen pt-24 pb-20 px-4 sm:px-6">
-        <div className="max-w-4xl mx-auto">
-          <nav className="mb-8 text-sm text-kmf-text-tertiary" aria-label="Breadcrumb">
-            <Link to="/" className="hover:text-kmf-accent transition-colors">{ui.home}</Link>
-            <span className="mx-2">/</span>
-            <Link to="/blog" className="hover:text-kmf-accent transition-colors">Blog</Link>
-            <span className="mx-2">/</span>
-            <span className="text-kmf-text-secondary">{cat.label}</span>
-          </nav>
-
-          <div className="mb-10">
-            <span className="inline-block text-xs font-semibold px-3 py-1 rounded-full mb-4"
-              style={{ background: `${cat.color}14`, color: cat.color, border: `1px solid ${cat.color}25` }}>
-              {filtered.length} {ui.articles}
-            </span>
-            <h1 className="text-4xl font-bold text-kmf-text-primary mb-3" style={{ letterSpacing: '-0.02em' }}>
-              {cat.label}
-            </h1>
-            <p className="text-kmf-text-tertiary max-w-2xl">{cat.desc}</p>
-          </div>
-
-          {/* Category nav */}
-          <div className="flex flex-wrap gap-2 mb-10 text-xs">
-            {Object.entries(CATEGORIES).map(([slug, c]) => (
-              <Link key={slug} to={`/blog/category/${slug}`}
-                className="px-3 py-1.5 rounded-full transition-colors"
-                style={slug === category
-                  ? { background: `${c.color}20`, color: c.color, border: `1px solid ${c.color}40` }
-                  : { background: 'rgba(255,255,255,0.04)', color: '#8899A6', border: '1px solid rgba(255,255,255,0.08)' }
-                }>
-                {c.label}
-              </Link>
-            ))}
-            <Link to="/blog" className="px-3 py-1.5 rounded-full transition-colors"
-              style={{ background: 'rgba(255,255,255,0.04)', color: '#8899A6', border: '1px solid rgba(255,255,255,0.08)' }}>
-              {ui.allArticles}
-            </Link>
-          </div>
-
-          <div className="space-y-5">
-            {filtered.map((post) => (
-              <Link key={post.slug} to={`/blog/${post.slug}`}
-                className="block rounded-2xl p-6 border transition-all duration-200 group"
-                style={{ background: 'rgba(26,29,36,0.85)', border: '1px solid rgba(255,255,255,0.07)' }}
-                onMouseEnter={(e) => { e.currentTarget.style.borderColor = 'rgba(79,195,247,0.22)'; }}
-                onMouseLeave={(e) => { e.currentTarget.style.borderColor = 'rgba(255,255,255,0.07)'; }}>
-                <div className="flex items-center gap-3 mb-3">
-                  <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full"
-                    style={{ background: `${post.categoryColor}14`, color: post.categoryColor, border: `1px solid ${post.categoryColor}25` }}>
-                    {post.category}
-                  </span>
-                  <span className="text-xs text-kmf-text-tertiary">{post.date}</span>
-                  <span className="text-xs text-kmf-text-tertiary">· {post.readTime}</span>
-                </div>
-                <h2 className="text-lg font-bold text-kmf-text-primary mb-2 group-hover:text-kmf-accent transition-colors"
-                  style={{ letterSpacing: '-0.01em' }}>
-                  {post.title}
-                </h2>
-                <p className="text-sm text-kmf-text-tertiary leading-relaxed">{post.excerpt}</p>
-                <p className="text-xs text-kmf-accent mt-4 font-semibold">{ui.readArticle}</p>
-              </Link>
-            ))}
-          </div>
+      <main id="main-content" className="px">
+        <PageHero title={categoryName(cat.label, lang)} sub={(lang === 'ro' && RO_DESC[category]) || cat.desc} color={cat.color} crumbs={[{ to: '/blog', label: 'Blog' }]} />
+        <CategoryTabs posts={posts} lang={lang} current={category} />
+        <div className="px-wrap" style={{ padding: '56px 0 96px' }}>
+          <PostList key={category} posts={filtered} lang={lang} href={href} cards={3} />
         </div>
       </main>
       <Footer />

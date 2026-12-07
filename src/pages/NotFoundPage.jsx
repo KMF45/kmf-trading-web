@@ -42,9 +42,10 @@ const NotFoundPage = () => {
   return (
     <main id="main-content" className="min-h-screen bg-kmf-bg flex items-center justify-center px-4">
       <div className="text-center max-w-lg">
-        <img src="/logo-320.webp" alt="K.M.F. Trading Journal" className="w-20 h-20 mx-auto mb-6 opacity-50" width="80" height="80" />
-
-        <h1 className="text-6xl font-bold text-kmf-accent mb-4">404</h1>
+        <svg viewBox="0 0 480 190" className="nf-line" aria-hidden="true">
+          <path pathLength="1" d="M0 120L40 96L72 108L120 62L150 78L196 34L226 52L262 20L282 44L318 172L480 172" fill="none" stroke="#FF5252" strokeWidth="3.5" strokeLinejoin="round" />
+        </svg>
+        <h1 style={{ fontSize: 'clamp(5rem, 16vw, 9rem)', lineHeight: 1, fontWeight: 760, letterSpacing: '-0.05em', marginBottom: 20 }}>404</h1>
         <h2 className="text-2xl font-semibold text-kmf-text-primary mb-2">{t.heading}</h2>
         <p className="text-kmf-text-tertiary mb-8">
           {t.body}

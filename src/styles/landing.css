@@ -1,10 +1,4 @@
-/* Landing page — same type families as the K.M.F. web app */
-@font-face { font-family: 'Bricolage'; src: url('/fonts/bricolage-grotesque-latin-wght-normal.woff2') format('woff2'); font-weight: 200 800; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212; }
-@font-face { font-family: 'Bricolage'; src: url('/fonts/bricolage-grotesque-latin-ext-wght-normal.woff2') format('woff2'); font-weight: 200 800; font-display: swap; unicode-range: U+0100-02FF, U+1E00-1EFF; }
-@font-face { font-family: 'Geist'; src: url('/fonts/geist-latin-wght-normal.woff2') format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212; }
-@font-face { font-family: 'Geist'; src: url('/fonts/geist-latin-ext-wght-normal.woff2') format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02FF, U+1E00-1EFF; }
-@font-face { font-family: 'Geist'; src: url('/fonts/geist-cyrillic-wght-normal.woff2') format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
-
+/* Landing page (fonts are loaded in site.css) */
 .lp {
   --ink: #0b0d11;
   --line: rgba(255, 255, 255, 0.09);

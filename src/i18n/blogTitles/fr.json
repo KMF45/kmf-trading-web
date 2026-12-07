@@ -1,0 +1,210 @@
+{
+ "ai-trade-review": {
+  "t": "Comment utiliser l'IA pour la revue de tes trades (sans perdre le contrôle de ton processus)",
+  "d": "ChatGPT et Claude peuvent analyser ton journal de trading d'une façon que tu ne pourrais jamais seul. Voici exactement comment utiliser l'IA pour la revue de tes trades — et où tracer la limite."
+ },
+ "analysis-paralysis-trading": {
+  "t": "Paralysie d'analyse : pourquoi tu n'arrives pas à appuyer sur la gâchette (et comment t'en libérer)",
+  "d": "Tu vois le setup. Il est parfait. Et tu te figes — puis tu le regardes partir sans toi. Pourquoi la paralysie d'analyse arrive, ce qu'elle te coûte vraiment et le système qui te remet à cliquer."
+ },
+ "best-free-trading-journal-app-android-2026": {
+  "t": "La meilleure application de journal de trading pour Android 2026",
+  "d": "Tu cherches la meilleure application de journal de trading pour Android 2026 ? Compare K.M.F., TraderSync, Tradervue et Edgewonk — fonctionnalités, prix et laquelle est la meilleure pour les traders forex, actions et crypto."
+ },
+ "breakeven-stop-too-early": {
+  "t": "L'écart de 0,01 $ : pourquoi tu déplaces ton stop loss au breakeven trop tôt",
+  "d": "Tu déplaces ton stop au breakeven pour « protéger tes profits ». Mais les maths disent que tu détruis ton espérance. La psychologie derrière les stops breakeven prématurés et comment la corriger."
+ },
+ "confidence-vs-overconfidence": {
+  "t": "Confiance vs surconfiance : la ligne invisible qui sépare les gagnants des comptes cramés",
+  "d": "Apprends la différence cruciale entre une confiance de trading saine bâtie sur les données et une surconfiance dangereuse alimentée par les séries gagnantes. Inclut un tableau d'auto-évaluation et des méthodes de suivi concrètes."
+ },
+ "copy-trading-pros-and-cons": {
+  "t": "Copy trading : ce que c'est, ce que tu gagnes et ce que tu cèdes sans t'en rendre compte",
+  "d": "Le copy trading te permet de reproduire automatiquement les positions d'un autre trader. Ça ressemble au raccourci dont rêve tout débutant. Comment ça marche vraiment, ce que dit la recherche sur la copie, les coûts cachés, et comment le faire sans abandonner ton propre jugement."
+ },
+ "correlation-risk-trading": {
+  "t": "Risque de corrélation : pourquoi trois trades à 1 % ne sont souvent qu'un seul trade à 3 %",
+  "d": "Tu as ouvert trois positions risquant 1 % chacune. Avec une corrélation de 0,85, elles se comportent comme une seule position de 2,85 % et sortent toutes les trois au stop ensemble dans 47 % des cas. Les maths, les clusters que la plupart des traders ratent, et comment dimensionner un panier corrélé."
+ },
+ "crypto-vs-forex-journaling": {
+  "t": "Crypto vs forex : pourquoi ton journal a besoin de règles différentes pour chaque marché",
+  "d": "Le forex et la crypto se ressemblent sur un graphique mais se comportent complètement différemment. Ton journal, ton dimensionnement et tes règles de risque doivent s'adapter — sinon tu crameras un compte en l'apprenant."
+ },
+ "drawdown-after-profitability": {
+  "t": "Le drawdown du trader rentable : pourquoi perdre fait plus mal après avoir gagné",
+  "d": "Un drawdown quand tu débutes, c'est un problème d'argent. Un drawdown après onze mois rentables, c'est un problème d'identité. Pourquoi les traders rentables détruisent des systèmes qui fonctionnent — et comment distinguer la variance normale d'un edge cassé."
+ },
+ "excel-vs-trading-journal-app": {
+  "t": "Pourquoi Excel est en train de tuer lentement ta performance de trading",
+  "d": "Excel donne une impression de productivité, mais il nuit silencieusement à ton trading. Erreurs de calcul, saisie incohérente et zéro automatisation. Découvre pourquoi une application de journal dédiée surpasse les tableurs."
+ },
+ "execution-gap-backtest-vs-live-trading": {
+  "t": "L'écart d'exécution : pourquoi ta stratégie marche en backtest mais échoue en réel",
+  "d": "Ta stratégie backtestée a 70 % de win rate. En réel, tu es à 40 %. Le problème n'est pas la stratégie — c'est l'écart entre savoir et faire. Voici comment le combler."
+ },
+ "ghost-trades-journaling-missed-opportunities": {
+  "t": "Ghost trades : pourquoi les trades que tu ne prends pas te coûtent plus que ceux que tu perds",
+  "d": "Les trades que tu sautes par peur ou hésitation surperforment souvent ceux que tu prends. Apprends à journaliser les occasions manquées et à transformer les ghost trades en ton plus grand edge."
+ },
+ "good-loss-vs-bad-win": {
+  "t": "Bonnes pertes, mauvais gains : pourquoi le trade dont tu es fier est peut-être le pire",
+  "d": "Un stop loss discipliné peut être ton meilleur trade de la semaine. Un take profit chanceux sans plan peut être le pire. Apprends à évaluer la qualité d'un trade au-delà du P/L."
+ },
+ "how-many-trades-to-know-strategy-works": {
+  "t": "Combien de trades avant de savoir si ta stratégie fonctionne ?",
+  "d": "La réponse n'est pas 30. Elle dépend de la taille de ton edge et du bruit autour — et une stratégie vraiment rentable est encore en perte après 30 trades dans environ 18 % des cas. Les maths, et ce que tu peux juger bien avant que ton P/L soit concluant."
+ },
+ "how-to-recover-from-losing-streak": {
+  "t": "Comment se remettre d'une série de pertes sans cramer ton compte",
+  "d": "Chaque trader affronte des séries de pertes. La différence entre les professionnels et les amateurs est leur façon de réagir. Un guide pratique, étape par étape, pour survivre et récupérer."
+ },
+ "how-to-set-stop-loss": {
+  "t": "Comment placer un stop loss correctement (pas au hasard)",
+  "d": "La plupart des traders placent leurs stops loss selon des montants en dollars ou des chiffres ronds. Apprends les trois méthodes professionnelles pour placer ton stop là où le marché invalide réellement ton trade."
+ },
+ "is-100-enough-to-start-forex": {
+  "t": "100 $ suffisent-ils pour trader le forex ? La vérité brutale",
+  "d": "Peux-tu vraiment trader le forex avec 100 $ ? Les vraies maths sur les tailles de lot, la croissance composée et le risque de ruine — sans les contes de fées des gourous. Ce que 100 $ peuvent et ne peuvent pas faire."
+ },
+ "lotto-ticket-syndrome": {
+  "t": "Le syndrome du « ticket de loto » : pourquoi tu augmentes ton risque après un gros gain",
+  "d": "Après un gros gain, ton cerveau est inondé de dopamine et tu te sens invincible. Puis tu doubles ton risque et perds le profit d'une semaine en un trade. La neuroscience de l'euphorie post-gain."
+ },
+ "market-order-vs-limit-order": {
+  "t": "Ordre au marché vs ordre limite : le coût caché qui vide discrètement ton compte",
+  "d": "Les ordres au marché semblent rapides, mais ils paient discrètement le spread et le slippage sur chaque trade. Le vrai coût des ordres au marché vs limite — et quand utiliser chacun."
+ },
+ "metatrader-pre-trade-checklist": {
+  "t": "Comment construire une checklist pré-trade pour MetaTrader et cTrader (avec 5 règles qui tiennent)",
+  "d": "Une checklist pré-trade concrète et propre à la plateforme pour MetaTrader 4, MetaTrader 5 et cTrader. Cinq vérifications obligatoires avant chaque entrée, avec des exemples précis."
+ },
+ "monday-effect-trading": {
+  "t": "L'effet lundi : pourquoi le lundi est le pire jour pour trader agressivement",
+  "d": "Le lundi est statistiquement le pire jour pour le trading agressif. Volume plus faible, spreads plus larges et bagage émotionnel du week-end créent une combinaison toxique. Voici quoi faire à la place."
+ },
+ "1-percent-risk-rule": {
+  "t": "La règle des 1 % : la règle de trading qui garde les professionnels en vie",
+  "d": "Découvre pourquoi les traders professionnels ne risquent jamais plus de 1 % par trade, comment le calculer et comment ça protège ton compte pendant les séries de pertes."
+ },
+ "overtrading-checklist": {
+  "t": "Checklist de l'overtrading : 8 signes que tu es en tilt sans t'en rendre compte",
+  "d": "L'overtrading est le tueur de compte silencieux. Apprends 8 signes d'alerte concrets que tu es en tilt, la psychologie derrière chacun, et comment te rattraper avant que le mal soit fait."
+ },
+ "position-size-psychological-ceiling": {
+  "t": "Le plafond de taille : pourquoi tu trades 1 % parfaitement à 10 000 $ et tu t'effondres à 100 000 $",
+  "d": "Ton pourcentage de risque est identique. Ta stratégie est identique. Alors pourquoi ton exécution s'effondre-t-elle quand tu trades plus gros ? La neuroscience du plafond de taille, et comment relever le tien sans faire sauter ton compte."
+ },
+ "position-sizing-guide": {
+  "t": "Guide du dimensionnement de position : combien dois-tu trader ?",
+  "d": "Le dimensionnement de position est la compétence la plus sous-estimée du trading. Apprends la formule exacte pour calculer combien trader selon la taille de ton compte, ta tolérance au risque et la distance de ton stop loss."
+ },
+ "pre-trade-checklist": {
+  "t": "La checklist pré-trade : 10 choses à vérifier avant chaque entrée",
+  "d": "Une checklist pré-trade est l'outil le plus efficace pour un trading régulier. Voici 10 questions à vérifier avant d'entrer dans tout trade — adapte-les à ta propre stratégie."
+ },
+ "profit-factor-vs-win-rate": {
+  "t": "Profit factor vs win rate : quelle métrique prédit vraiment le succès en trading ?",
+  "d": "La plupart des traders sont obsédés par le win rate. Mais le profit factor est un bien meilleur prédicteur du succès à long terme. Découvre ce que signifient les deux métriques, comment les calculer et laquelle optimiser."
+ },
+ "prop-firm-daily-drawdown-guide": {
+  "t": "Comment ne plus jamais dépasser le daily drawdown : un guide de survie prop firm",
+  "d": "La règle du daily drawdown tue plus de comptes prop firm que les mauvais trades. Apprends à utiliser un journal de trading avec checklists et gestion du risque pour protéger ton compte funded."
+ },
+ "prop-firm-trading-journal": {
+  "t": "Tueurs de prop firms : comment un journal de trading sauve ton compte funded",
+  "d": "La plupart des échecs en prop firm ne sont pas de mauvais trades — ce sont des règles enfreintes. Apprends comment un journal avec calculateur de risque et checklists évite les dépassements de daily drawdown et garde ton compte funded en vie."
+ },
+ "prop-firm-vs-own-money": {
+  "t": "Prop firm ou ton propre argent : quel chemin fait vraiment de toi un trader ?",
+  "d": "Un compte financé de 100 000 $ pour quelques centaines de dollars, ou un petit compte qui t'appartient vraiment ? Taux de réussite, données sur les payouts, coûts cachés et psychologie des deux chemins — et comment choisir celui qui correspond à qui tu es aujourd'hui."
+ },
+ "prospect-theory-trading": {
+  "t": "Pourquoi tu clôtures tes gagnants trop tôt et laisses courir tes perdants",
+  "d": "Ton cerveau valorise éviter une perte de 100 $ 2,25× plus que gagner 100 $. Cette asymétrie biologique explique pourquoi tu coupes tes gagnants et gardes tes perdants. La neuroscience et comment la contourner."
+ },
+ "r-multiple-explained": {
+  "t": "Le R-multiple expliqué : comment mesurer la qualité d'un trade (pas juste le profit)",
+  "d": "Le R-multiple est la façon la plus honnête d'évaluer tes trades. Apprends ce que signifie R, comment le calculer et pourquoi un trade à −50 $ peut être meilleur qu'un trade à +200 $."
+ },
+ "revenge-trading": {
+  "t": "Le revenge trading : ce que c'est, pourquoi ça arrive et comment briser le cycle",
+  "d": "Le revenge trading est l'un des moyens les plus rapides de cramer un compte. Comprends la psychologie derrière et apprends des techniques concrètes pour l'arrêter avant qu'il ne commence."
+ },
+ "revenge-trading-kill-switch": {
+  "t": "Le kill switch anti-revenge trading : un protocole dont ton futur toi te remerciera",
+  "d": "Un protocole concret et pré-programmé pour arrêter le revenge trading avant qu'il ne commence. Basé sur la recherche sur le cortisol, avec des règles automatiques que tu fixes au calme et suis en tilt."
+ },
+ "scaling-in-vs-scaling-out": {
+  "t": "Scaling in vs scaling out : quelle méthode détruit le moins de comptes ?",
+  "d": "Pourquoi le scaling out fait du bien mais est mathématiquement pire pour la plupart des traders. Les maths cachées de l'ajout aux positions, de la prise de profits partiels, et ce qui marche vraiment."
+ },
+ "scared-money-prop-firm": {
+  "t": "Trader avec du « scared money » : pourquoi ton compte prop de 100k te pèse comme un fardeau",
+  "d": "Si tu vérifies ton solde toutes les 30 secondes, tu as déjà perdu le trade. La neuroscience du trading basé sur la peur et comment te détacher de l'argent sur les comptes prop firm."
+ },
+ "static-vs-trailing-drawdown": {
+  "t": "Static vs trailing drawdown : la règle prop firm qui tue silencieusement les comptes funded",
+  "d": "La plupart des échecs en prop firm arrivent parce que les traders ne comprennent pas la différence entre static et trailing drawdown. Apprends comment chacun se calcule, pourquoi le trailing est un piège, et comment survivre aux deux."
+ },
+ "strategy-is-not-enough": {
+  "t": "Le mythe de la stratégie parfaite : pourquoi le même setup rend un trader riche et un autre fauché",
+  "d": "Deux traders, même stratégie, résultats opposés. La différence n'est pas le système — c'est la psychologie, les habitudes et l'exécution sous pression. Voici ce qui rend vraiment les traders rentables."
+ },
+ "swing-trading-vs-day-trading": {
+  "t": "Swing Trading vs Day Trading : pourquoi le style le plus lent gagne le plus souvent",
+  "d": "Le day trading ressemble à la voie rapide vers le profit, mais les données disent le contraire. Une comparaison honnête entre swing et day trading — coûts, psychologie, capital, et quel style correspond à ta vie."
+ },
+ "10-questions-after-every-trade": {
+  "t": "10 questions que chaque trader devrait se poser après chaque trade",
+  "d": "Les questions que tu te poses après un trade comptent plus que le résultat. Voici 10 questions de revue post-trade qui accéléreront ton développement de trader."
+ },
+ "tilt-recovery-protocol": {
+  "t": "Protocole de récupération du tilt : ce que font les top traders dans les 60 premières minutes après une grosse perte",
+  "d": "Un protocole étape par étape pour les 60 minutes critiques après une perte majeure. Apprends la séquence exacte que les top traders utilisent pour récupérer mentalement et protéger leur capital."
+ },
+ "trading-expectancy-explained": {
+  "t": "L'espérance en trading expliquée : la formule qui dit si ta stratégie fonctionne",
+  "d": "L'espérance est le seul nombre qui te dit si ta stratégie est rentable à long terme. Apprends la formule, comment la calculer et ce qu'elle signifie pour ton trading."
+ },
+ "trading-scams-fake-gurus": {
+  "t": "La Lambo de la miniature : comment repérer les arnaques au trading et les faux gourous avant qu'ils te repèrent",
+  "d": "Les Américains ont déclaré 5,7 milliards de dollars de pertes liées aux arnaques à l'investissement en 2024 — plus que pour tout autre type de fraude. Comment fonctionnent les faux gourous, les groupes de signaux et les « account managers », les signaux d'alerte qu'ils partagent tous, et un test de 60 secondes qui protège ton argent."
+ },
+ "tradingview-kmf-workflow": {
+  "t": "TradingView + K.M.F. Journal : le workflow parfait du trader moderne",
+  "d": "Apprends le workflow étape par étape utilisé par les traders disciplinés : analyser sur TradingView, exécuter chez ton broker et journaliser dans K.M.F. — le workflow de trading moderne complet."
+ },
+ "trading-vs-gambling": {
+  "t": "Quand le trading devient un pari (et comment l'éviter)",
+  "d": "Où finit le trading et où commence le pari ? La ligne mathématique est plus nette que tu ne le crois — et un journal de trading est ce qui te place du bon côté."
+ },
+ "weekend-gap-risk": {
+  "t": "Risque de gap du week-end : comment protéger ton compte de la surprise du lundi",
+  "d": "Les gaps du week-end peuvent traverser ton stop loss et détruire ton compte du jour au lendemain. Apprends pourquoi ils arrivent, quels instruments gappent le plus, et comment protéger tes positions avant le week-end."
+ },
+ "weekly-trading-review-template": {
+  "t": "Comment faire une revue de trading hebdomadaire (avec un modèle complet)",
+  "d": "Un guide étape par étape pour mener une vraie revue de trading hebdomadaire. Inclut un modèle complet avec des questions pour évaluer ta performance, ta discipline et ta stratégie."
+ },
+ "what-is-kmf-trading-journal": {
+  "t": "Qu'est-ce que K.M.F. Trading Journal ? L'app construite par des traders lassés des tableurs",
+  "d": "K.M.F. Trading Journal est une application Android pour les traders forex, actions et crypto — commence par 7 jours gratuits. Suivi psychologique, détection de tilt, calculateur de lot et statistiques avancées — construite par des traders qui tradent vraiment."
+ },
+ "when-to-withdraw-trading-profits": {
+  "t": "Quand retirer tes profits de trading (et pourquoi ne jamais retirer ruine discrètement ta discipline)",
+  "d": "L'argent que tu ne touches jamais cesse de ressembler à de l'argent. Il devient des points sur un écran — et tu prends avec des points des risques que tu ne prendrais jamais avec du cash. Pourquoi retirer fait de toi un meilleur trader, pas seulement un trader plus riche."
+ },
+ "why-traders-break-their-rules": {
+  "t": "Pourquoi tu enfreins tes propres règles de trading — et comment arrêter",
+  "d": "Tu connais les règles. Tu les as écrites toi-même. Alors pourquoi continues-tu à les enfreindre ? La psychologie de la transgression des règles en trading et des solutions concrètes."
+ },
+ "why-traders-fail-at-journaling": {
+  "t": "Pourquoi 90 % des traders échouent à tenir un journal (et comment être dans les 10 %)",
+  "d": "La plupart des traders savent que tenir un journal marche, mais abandonnent en quelques semaines. Découvre les 5 barrières psychologiques qui tuent l'habitude et des solutions concrètes pour chacune."
+ },
+ "worst-trading-excuses": {
+  "t": "Les 7 pires excuses que les traders se racontent (et comment ton journal les démasque)",
+  "d": "Chaque trader perdant a son excuse préférée. Voici les 7 plus courantes, pourquoi elles sont fausses, et comment journaliser tes trades expose la vérité que ton ego cache."
+ }
+}

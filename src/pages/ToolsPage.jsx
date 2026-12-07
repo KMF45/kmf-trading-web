@@ -2,22 +2,15 @@ import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import Navbar from '../components/landing/Navbar';
 import Footer from '../components/Footer';
+import PageHero from '../components/common/PageHero';
+import Reveal from '../components/common/Reveal';
+import ToolDemo from '../components/tools/ToolDemos';
+import { TOOLS } from '../data/tools';
 import { useLanguage } from '../i18n/LanguageContext';
 
 const PAGE_URL = 'https://kmfjournal.com/tools';
 const OG_IMAGE = 'https://kmfjournal.com/tools/og/trader-personality-test.png';
 
-// Tool identity (route, colour, icon, English name) stays constant across
-// languages — the names are proper nouns and match the navbar/footer. Only the
-// descriptions, tags and page copy are translated, keyed by tool id.
-const TOOLS = [
-  { id: 'lot', to: '/tools/lot-size-calculator', name: 'Lot Size Calculator', color: '#00C853', tag: 'risk', icon: 'M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z' },
-  { id: 'ror', to: '/tools/risk-of-ruin', name: 'Risk of Ruin Calculator', color: '#FF5252', tag: 'risk', icon: 'M12 2L1 21h22L12 2zm0 3.99L19.53 19H4.47L12 5.99zM11 10v4h2v-4h-2zm0 6v2h2v-2h-2z' },
-  { id: 'matrix', to: '/tools/win-rate-rr-matrix', name: 'Win Rate vs R:R Matrix', color: '#4FC3F7', tag: 'stats', icon: 'M3 3h18v18H3V3zm2 2v14h14V5H5zm2 2h10v2H7V7zm0 4h10v2H7v-2zm0 4h7v2H7v-2z' },
-  { id: 'compound', to: '/tools/compound-calculator', name: 'Compound Calculator', color: '#FFB300', tag: 'growth', icon: 'M3.5 18.49l6-6.01 4 4L22 6.92l-1.41-1.41-7.09 7.97-4-4L2 16.99z' },
-  { id: 'checklist', to: '/tools/pre-trade-checklist', name: 'Pre-Trade Checklist Builder', color: '#4FC3F7', tag: 'discipline', icon: 'M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z' },
-  { id: 'personality', to: '/tools/trader-personality-test', name: 'Trader Personality Test', color: '#CE93D8', tag: 'psychology', icon: 'M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z' },
-];
 
 const T = {
   en: {
@@ -43,7 +36,7 @@ const T = {
     pageTitle: 'Instrumente Gratuite de Trading — Calculatoare, Checklist-uri & Teste | K.M.F.',
     pageDesc: 'Șase instrumente gratuite de trading, fără cont: calculator de lot, simulator risk of ruin, matrice win rate vs R:R, calculator de creștere compusă, constructor de checklist și testul de personalitate.',
     badge: 'Gratuit · Fără cont',
-    title: 'Instrumente de Trading', titleAccent: 'Gratuite',
+    title: 'Instrumente de trading', titleAccent: 'gratuite',
     hero: 'Șase calculatoare și instrumente care răspund la întrebările pe care traderii chiar și le pun — mărimea poziției, șansele de supraviețuire, dacă un edge e viabil și ce fel de trader ești. Totul rulează în browserul tău.',
     tags: { risk: 'Risc', stats: 'Statistici', growth: 'Creștere', discipline: 'Disciplină', psychology: 'Psihologie' },
     desc: {
@@ -216,72 +209,31 @@ export default function ToolsPage() {
   }, [t]);
 
   return (
-    <div className="min-h-screen bg-kmf-bg text-kmf-text-primary">
+    <>
       <Navbar />
-
-      <main className="pt-24 pb-20 px-4">
-        <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-12">
-            <span className="inline-block text-xs font-semibold tracking-wider uppercase text-kmf-accent bg-kmf-accent/10 border border-kmf-accent/20 rounded-full px-3 py-1 mb-5">
-              {t.badge}
-            </span>
-            <h1 className="text-3xl sm:text-4xl font-bold mb-4 leading-tight">
-              {t.title} <span className="text-kmf-accent">{t.titleAccent}</span>
-            </h1>
-            <p className="text-kmf-text-secondary text-lg max-w-2xl mx-auto">
-              {t.hero}
-            </p>
-          </div>
-
-          <div className="grid sm:grid-cols-2 gap-4">
+      <main id="main-content" className="px">
+        <PageHero title={<>{t.title} <span style={{ color: '#4fc3f7' }}>{t.titleAccent}</span></>} sub={t.hero} />
+        <div className="px-wrap" style={{ padding: '48px 0 96px' }}>
+          <div className="tl-grid">
             {TOOLS.map((tool) => (
-              <Link
-                key={tool.to}
-                viewTransition
-                to={tool.to}
-                className="group bg-kmf-panel border border-white/5 rounded-xl p-5 transition-all hover:border-kmf-accent/40 hover:bg-white/[0.03] hover:-translate-y-0.5"
-              >
-                <div className="flex items-start gap-4">
-                  <span
-                    className="shrink-0 w-11 h-11 rounded-lg flex items-center justify-center"
-                    style={{ background: `${tool.color}18`, color: tool.color }}
-                  >
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d={tool.icon} />
-                    </svg>
-                  </span>
-                  <div>
-                    <div className="flex items-center gap-2 mb-1">
-                      <h2 className="font-semibold group-hover:text-kmf-accent transition-colors">{tool.name}</h2>
-                      <span className="text-[10px] font-semibold uppercase tracking-wide px-1.5 py-0.5 rounded" style={{ background: `${tool.color}18`, color: tool.color }}>
-                        {t.tags[tool.tag]}
-                      </span>
-                    </div>
-                    <p className="text-sm text-kmf-text-secondary leading-relaxed">{t.desc[tool.id]}</p>
-                  </div>
+              <section key={tool.id} className="tl-card" style={{ '--c': tool.color }}>
+                <div className="tl-text">
+                  <h2><Link viewTransition to={tool.to}>{tool.name}</Link></h2>
+                  <p>{t.desc[tool.id]}</p>
                 </div>
-              </Link>
+                <div className="tl-demo"><ToolDemo id={tool.id} lang={lang} /></div>
+              </section>
             ))}
           </div>
-
-          <div className="mt-12 rounded-2xl p-6 sm:p-8 text-center border border-kmf-accent/20 bg-gradient-to-b from-kmf-accent/10 to-transparent">
-            <h2 className="text-xl sm:text-2xl font-bold mb-2">
-              {t.ctaTitle}
-            </h2>
-            <p className="text-kmf-text-secondary text-sm mb-5 max-w-lg mx-auto">
-              {t.ctaP}
-            </p>
-            <a
-              href="/#download"
-              className="inline-flex items-center gap-2 bg-kmf-accent hover:bg-kmf-accent/90 text-kmf-bg font-semibold px-7 py-3.5 rounded-xl transition-all hover:scale-[1.03] active:scale-95"
-            >
-              {t.ctaBtn}
-            </a>
-          </div>
+          <Reveal className="ar-cta" style={{ marginTop: 72 }}>
+            <h2 style={{ fontSize: 'clamp(1.7rem, 3vw, 2.6rem)', lineHeight: 1.08, fontWeight: 690, letterSpacing: '-0.03em' }}>{t.ctaTitle}</h2>
+            <p className="px-sub" style={{ margin: '16px 0 28px' }}>{t.ctaP}</p>
+            <a href="/#download" className="px-btn">{t.ctaBtn}</a>
+            <img src={`/images/app/${lang}/m-statistics-560.webp`} width="560" height="1212" loading="lazy" alt="" />
+          </Reveal>
         </div>
       </main>
-
       <Footer />
-    </div>
+    </>
   );
 }

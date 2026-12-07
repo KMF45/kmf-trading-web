@@ -6,7 +6,8 @@ import { FaXTwitter, FaRedditAlien, FaWhatsapp, FaLinkedinIn, FaLink, FaCheck } 
 import { FaGooglePlay } from 'react-icons/fa';
 import LanguageSwitcher from './LanguageSwitcher';
 import blogTranslations from '../../i18n/blogTranslations';
-import BlogCoverArt from './BlogCoverArt';
+import Cover from './Cover';
+import { useBlogTitles, categoryName } from '../../i18n/blogMeta';
 
 const SITE = 'https://kmfjournal.com';
 const DEFAULTS = {
@@ -14,10 +15,17 @@ const DEFAULTS = {
   description: 'K.M.F. Trading Journal is a professional trading journal app for forex, stocks & crypto traders.',
   ogTitle: 'K.M.F. Trading Journal – Professional Trade Tracking & Analysis',
   ogDescription: 'Track your trades, analyze performance with advanced statistics, manage risk with a lot calculator, and improve your trading discipline. 7-day free trial on Android.',
-  ogImage: `${SITE}/logo.png`,
+  ogImage: `${SITE}/og-home.jpg`,
   ogUrl: `${SITE}/`,
   twitterTitle: 'K.M.F. Trading Journal – Keep Moving Forward',
   twitterDescription: 'Professional trading journal for forex, stocks & crypto. Track, analyze and improve your trading performance.',
+};
+
+const UI = {
+  en: { toc: 'On this page', share: 'Found this useful? Send it to a fellow trader.', team: 'The K.M.F. team builds tools and writes for traders, with a focus on psychology, risk and performance.', related: 'Read next', ctaTitle: 'Your journal can work these out for you', ctaText: 'K.M.F. Trading Journal calculates your statistics from your own trades. The first 7 days are free.', cta: 'Get it on Google Play', banner: 'Try K.M.F. Trading Journal free for 7 days', all: 'All articles' },
+  ro: { toc: 'În articol', share: 'Ți-a fost de folos? Trimite-l unui alt trader.', team: 'Echipa K.M.F. face instrumente și scrie pentru traderi, mai ales despre psihologie, risc și performanță.', related: 'Citește și', ctaTitle: 'Jurnalul poate calcula toate astea pentru tine', ctaText: 'K.M.F. Trading Journal îți calculează statisticile din propriile tale trade-uri. Primele 7 zile sunt gratuite.', cta: 'Descarcă din Google Play', banner: 'Încearcă K.M.F. Trading Journal gratuit 7 zile', all: 'Toate articolele' },
+  de: { toc: 'In diesem Artikel', share: 'War das hilfreich? Schick es einem anderen Trader.', team: 'Das K.M.F.-Team entwickelt Tools und schreibt für Trader, vor allem über Psychologie, Risiko und Performance.', related: 'Weiterlesen', ctaTitle: 'Das alles kann dein Journal für dich berechnen', ctaText: 'K.M.F. Trading Journal berechnet deine Statistiken aus deinen eigenen Trades. Die ersten 7 Tage sind kostenlos.', cta: 'Bei Google Play laden', banner: 'K.M.F. Trading Journal 7 Tage gratis testen', all: 'Alle Artikel' },
+  fr: { toc: 'Dans cet article', share: "Cet article t'a été utile ? Envoie-le à un autre trader.", team: "L'équipe K.M.F. crée des outils et écrit pour les traders, surtout sur la psychologie, le risque et la performance.", related: 'À lire ensuite', ctaTitle: 'Ton journal peut calculer tout ça pour toi', ctaText: 'K.M.F. Trading Journal calcule tes statistiques à partir de tes propres trades. Les 7 premiers jours sont gratuits.', cta: 'Télécharger sur Google Play', banner: 'Essaie K.M.F. Trading Journal gratuitement pendant 7 jours', all: 'Tous les articles' },
 };
 
 function setMeta(name, content, attr = 'name') {
@@ -33,6 +41,8 @@ export default function BlogArticleLayout({ title, metaTitle, metaDescription, s
     (lang !== 'en' && blogTranslations[slug] && blogTranslations[slug][lang])
       ? blogTranslations[slug][lang]
       : `/blog/${slug}`;
+  const ui = UI[lang] || UI.en;
+  const titles = useBlogTitles(lang);
   const pageUrl = `${SITE}/blog/${langPath}${slug}`;
   const ogImage = `${SITE}/blog/og/${lang !== 'en' ? `${lang}-` : ''}${slug}.png`;
 
@@ -171,14 +181,14 @@ export default function BlogArticleLayout({ title, metaTitle, metaDescription, s
       setMeta('og:title', DEFAULTS.ogTitle, 'property');
       setMeta('og:description', DEFAULTS.ogDescription, 'property');
       setMeta('og:image', DEFAULTS.ogImage, 'property');
-      setMeta('og:image:width', '512', 'property');
-      setMeta('og:image:height', '512', 'property');
-      setMeta('og:image:alt', 'K.M.F. Trading Journal logo', 'property');
+      setMeta('og:image:width', '1200', 'property');
+      setMeta('og:image:height', '630', 'property');
+      setMeta('og:image:alt', 'K.M.F. Trading Journal dashboard on desktop and phone (sample data)', 'property');
       setMeta('twitter:url', DEFAULTS.ogUrl, 'name');
       setMeta('twitter:title', DEFAULTS.twitterTitle, 'name');
       setMeta('twitter:description', DEFAULTS.twitterDescription, 'name');
       setMeta('twitter:image', DEFAULTS.ogImage, 'name');
-      setMeta('twitter:image:alt', 'K.M.F. Trading Journal logo', 'name');
+      setMeta('twitter:image:alt', 'K.M.F. Trading Journal dashboard on desktop and phone (sample data)', 'name');
       // Remove JSON-LD
       document.getElementById('ld-article')?.remove();
       document.getElementById('ld-breadcrumb')?.remove();
@@ -195,157 +205,67 @@ export default function BlogArticleLayout({ title, metaTitle, metaDescription, s
     <>
       <ReadingProgressBar />
       <Navbar />
-      <StickyPlayBanner />
+      <StickyPlayBanner label={ui.banner} />
 
-      {/* Full-width Hero with cover art (matches design article.html) */}
-      <div
-        className="relative w-full overflow-hidden"
-        style={{ height: 'clamp(280px, 45vw, 460px)', marginTop: 64 }}
-      >
-        <div className="absolute inset-0">
-          <BlogCoverArt category={category} />
-        </div>
-        <div
-          className="absolute inset-0 pointer-events-none"
-          style={{
-            background:
-              'linear-gradient(to bottom, rgba(15,17,21,0.15) 0%, rgba(15,17,21,0.55) 60%, #0F1115 100%)',
-          }}
-        />
-        <div
-          className="absolute bottom-0 left-0 right-0"
-          style={{ paddingBottom: 36 }}
-        >
-          <div className="mx-auto px-4 sm:px-6" style={{ maxWidth: 1200 }}>
-            <div className="flex items-center gap-2 flex-wrap">
-              <span
-                className="text-[11px] font-bold px-3 py-1 rounded-full"
-                style={{
-                  background: `${categoryColor}24`,
-                  color: categoryColor,
-                  border: `1px solid ${categoryColor}40`,
-                  backdropFilter: 'blur(8px)',
-                }}
-              >
-                {category}
-              </span>
-              <span className="text-xs text-kmf-text-tertiary">{date}</span>
-              <span className="text-xs text-kmf-text-tertiary">·</span>
-              <span className="text-xs text-kmf-text-tertiary">{readTime}</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <main className="bg-kmf-bg min-h-screen pb-20 px-4 sm:px-6" style={{ paddingTop: 32 }}>
-        <div className="mx-auto xl:flex xl:justify-center xl:gap-8" style={{ maxWidth: 1200 }}>
-        <div className="w-full max-w-4xl mx-auto xl:mx-0 xl:min-w-0">
+      <main id="main-content" className="px">
         <article itemScope itemType="https://schema.org/Article">
-          <nav className="mb-8 text-sm text-kmf-text-tertiary" aria-label="Breadcrumb">
-            <Link to="/" className="hover:text-kmf-accent transition-colors">Home</Link>
-            <span className="mx-2">/</span>
-            <Link to="/blog" className="hover:text-kmf-accent transition-colors">Blog</Link>
-            <span className="mx-2">/</span>
-            <span className="text-kmf-text-secondary">{title}</span>
-          </nav>
-          <div className="flex items-center gap-3 mb-5 flex-wrap">
-            <span className="text-xs font-semibold px-3 py-1 rounded-full" style={{ background: `${categoryColor}18`, color: categoryColor, border: `1px solid ${categoryColor}28` }}>{category}</span>
-            <LanguageSwitcher slug={slug} currentLang={lang} />
-          </div>
-          <h1 className="text-3xl sm:text-4xl font-bold text-kmf-text-primary mb-6 leading-tight" style={{ letterSpacing: '-0.02em' }} itemProp="headline">{title}</h1>
-          <div className="flex items-start sm:items-center justify-between flex-wrap gap-4 mb-8 pb-6" style={{ borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
-            <div className="flex items-center gap-3" itemProp="author" itemScope itemType="https://schema.org/Organization">
-              <div className="w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0" style={{ background: 'linear-gradient(135deg, rgba(79,195,247,0.28), rgba(0,200,83,0.2))', border: '1px solid rgba(79,195,247,0.35)' }} aria-hidden="true">
-                <span className="text-[10px] font-extrabold tracking-tight" style={{ color: '#E6F8FF' }}>KMF</span>
+          <header className="px-hero has-art ar-hero" style={{ '--glow': categoryColor }}>
+            <div className="px-wrap px-hero-grid">
+              <div className="px-hero-text">
+                <nav className="px-crumbs" aria-label="Breadcrumb"><Link to="/blog">{ui.all}</Link></nav>
+                <h1 className="px-h1" itemProp="headline">{title}</h1>
+                <div className="bl-meta" style={{ '--c': categoryColor, marginTop: 24 }} itemProp="author" itemScope itemType="https://schema.org/Organization">
+                  <b>{category}</b>
+                  <Link to="/about" className="hover:text-white transition-colors"><span itemProp="name">K.M.F. Trading Research</span></Link>
+                  <time dateTime={dateISO}>{date}</time>
+                  <span>{readTime}</span>
+                </div>
+                <div className="flex flex-wrap items-center gap-3" style={{ marginTop: 26, position: 'relative', zIndex: 5 }}>
+                  <LanguageSwitcher slug={slug} currentLang={lang} />
+                  <ShareButtons title={title} url={pageUrl} compact />
+                </div>
               </div>
-              <div className="min-w-0">
-                <p className="text-sm font-semibold text-kmf-text-primary leading-tight">
-                  <Link to="/about" className="hover:text-kmf-accent transition-colors" itemProp="name">K.M.F. Trading Research</Link>
-                </p>
-                <p className="text-xs text-kmf-text-tertiary mt-0.5">
-                  <time dateTime={dateISO}>{date}</time> · {readTime}
-                </p>
-              </div>
+              <div className="px-hero-art"><Cover slug={slug} className="ar-cover cv-live" /></div>
             </div>
-            <div className="flex items-center gap-2">
-              <span className="text-xs font-semibold text-kmf-text-tertiary uppercase tracking-wider">Share:</span>
-              <ShareButtons title={title} url={pageUrl} compact />
-            </div>
-          </div>
+          </header>
           <meta itemProp="image" content={ogImage} />
-          {children}
-          <div className="rounded-xl p-5 mt-10 mb-4" style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.06)' }}>
-            <div className="flex flex-col sm:flex-row items-center justify-between gap-3">
-              <p className="text-sm text-kmf-text-secondary">Found this useful? Share it with a fellow trader.</p>
-              <ShareButtons title={title} url={pageUrl} />
-            </div>
-          </div>
 
-          {/* Author box (matches design .author-box) */}
-          <div
-            className="rounded-2xl p-6 mt-10 mb-4 flex gap-4 items-start"
-            style={{ background: 'rgba(26,29,36,0.85)', border: '1px solid rgba(255,255,255,0.07)' }}
-          >
-            <div
-              className="rounded-full flex items-center justify-center flex-shrink-0"
-              style={{
-                width: 60,
-                height: 60,
-                background: 'linear-gradient(135deg, #4FC3F7, #26C6DA)',
-                color: '#0F1115',
-                fontSize: 22,
-                fontWeight: 800,
-                filter: 'drop-shadow(0 0 10px rgba(79,195,247,0.3))',
-              }}
-              aria-hidden="true"
-            >
-              K
-            </div>
+          <div className="px-wrap ar-grid">
             <div className="min-w-0">
-              <p className="text-sm font-bold text-kmf-text-primary leading-tight">
-                <Link to="/about" className="hover:text-kmf-accent transition-colors">K.M.F. Trading Research</Link>
-              </p>
-              <p
-                className="mt-1 mb-2"
-                style={{ color: '#4FC3F7', fontSize: 10, fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase' }}
-              >
-                Trading Education
-              </p>
-              <p className="text-[13px] text-kmf-text-secondary leading-relaxed">
-                The K.M.F. team builds tools and writes content for serious traders — focused on evidence-based psychology, risk management, and performance analysis.
-              </p>
+              <div className="ar-body">{children}</div>
+
+              <div className="ar-body">
+                <footer style={{ marginTop: 56, paddingTop: 28, borderTop: '1px solid rgba(255,255,255,0.1)' }}>
+                  <div className="flex flex-wrap items-center justify-between gap-4">
+                    <p style={{ fontSize: 17, fontWeight: 550 }}>{ui.share}</p>
+                    <ShareButtons title={title} url={pageUrl} compact />
+                  </div>
+                  <p style={{ marginTop: 18, fontSize: 15, lineHeight: 1.6, color: '#8fa3ae' }}>
+                    <Link to="/about" className="text-white hover:text-kmf-accent transition-colors">K.M.F. Trading Research.</Link> {ui.team}
+                  </p>
+                </footer>
+
+                <ArticleCTA ui={ui} lang={lang} />
+
+                {relatedArticles.length > 0 && (
+                  <section style={{ marginTop: 64 }}>
+                    <p style={{ fontFamily: 'Bricolage, Geist, sans-serif', fontSize: 28, fontWeight: 680, letterSpacing: '-0.02em', marginBottom: 14 }}>{ui.related}</p>
+                    {relatedArticles.map((a) => (
+                      <Link key={a.slug} to={relatedHref(a.slug)} className="bl-row ar-next">
+                        <span>
+                          <span className="ar-next-title">{titles[a.slug]?.t || a.title}</span>
+                          {a.category && <span className="bl-meta" style={{ marginTop: 6 }}>{categoryName(a.category, lang)}</span>}
+                        </span>
+                        <Cover slug={a.slug} />
+                      </Link>
+                    ))}
+                  </section>
+                )}
+              </div>
             </div>
+            <aside aria-label={ui.toc}><TableOfContents label={ui.toc} /></aside>
           </div>
-          {relatedArticles.length > 0 && (
-            <div className="rounded-xl p-6 mt-10 mb-4" style={{ background: 'rgba(79,195,247,0.04)', border: '1px solid rgba(79,195,247,0.12)' }}>
-              <p className="text-xs font-bold text-kmf-accent uppercase tracking-widest mb-4">Related Articles</p>
-              <ul className="space-y-3">
-                {relatedArticles.map((a) => (
-                  <li key={a.slug}>
-                    <Link to={relatedHref(a.slug)} className="group flex items-start gap-3">
-                      <span className="text-kmf-accent mt-0.5 flex-shrink-0">→</span>
-                      <span>
-                        <span className="text-sm font-medium text-kmf-text-primary group-hover:text-kmf-accent transition-colors">{a.title}</span>
-                        {a.category && <span className="text-xs text-kmf-text-tertiary ml-2">({a.category})</span>}
-                      </span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-          <ArticleCTA />
         </article>
-        <div className="mt-12">
-          <Link to="/blog" className="text-sm text-kmf-accent hover:text-kmf-accent-bright transition-colors">← Back to Blog</Link>
-        </div>
-        </div>
-        <aside className="hidden xl:block xl:w-[240px] xl:flex-shrink-0" aria-label="Article navigation">
-          <div className="sticky" style={{ top: 112 }}>
-            <TableOfContents />
-          </div>
-        </aside>
-        </div>
       </main>
       <Footer />
     </>
@@ -420,29 +340,13 @@ function ShareButtons({ title, url, compact }) {
 const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.kmf.tradingjournal';
 
 // CTA at end of every article
-function ArticleCTA() {
+function ArticleCTA({ ui, lang }) {
   return (
-    <div className="rounded-2xl p-7 mt-10 text-center" style={{ background: 'rgba(26,22,14,0.95)', border: '1px solid rgba(255,179,0,0.22)' }}>
-      <p className="text-lg font-bold text-kmf-text-primary mb-2">Track These Metrics Automatically</p>
-      <p className="text-sm text-kmf-text-secondary mb-5">
-        K.M.F. Trading Journal calculates profit factor, R-multiple, expectancy and more — so you can focus on trading, not spreadsheets.
-        <br />
-        <strong style={{ color: '#FFB300' }}>Start with a 7-day free trial.</strong>
-      </p>
-      <a href={PLAY_STORE_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="inline-flex items-center gap-2 px-7 py-3 rounded-xl font-bold text-base transition-all hover:scale-105"
-        style={{ background: 'linear-gradient(135deg, #FFB300, #FF8F00)', color: '#1A1200', boxShadow: '0 4px 20px rgba(255,179,0,0.25)' }}>
-        <FaGooglePlay /> Download on Google Play
-      </a>
-      <div className="flex items-center justify-center gap-4 mt-4 text-xs">
-        <Link to="/#features" className="text-kmf-text-tertiary hover:text-kmf-accent transition-colors">See All Features</Link>
-        <span className="text-kmf-text-tertiary/40">|</span>
-        <Link to="/#pricing" className="text-kmf-text-tertiary hover:text-kmf-accent transition-colors">View Pricing</Link>
-        <span className="text-kmf-text-tertiary/40">|</span>
-        <Link to="/blog" className="text-kmf-text-tertiary hover:text-kmf-accent transition-colors">More Articles</Link>
-      </div>
+    <div className="ar-cta">
+      <p style={{ fontFamily: 'Bricolage, Geist, sans-serif', fontSize: 'clamp(1.6rem, 2.6vw, 2.1rem)', lineHeight: 1.1, fontWeight: 690, letterSpacing: '-0.028em', textWrap: 'balance' }}>{ui.ctaTitle}</p>
+      <p style={{ margin: '14px 0 26px', fontSize: 17, lineHeight: 1.55, color: '#b8cad4' }}>{ui.ctaText}</p>
+      <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer" className="px-btn"><FaGooglePlay aria-hidden="true" /> {ui.cta}</a>
+      <img src={`/images/app/${lang}/m-statistics-560.webp`} width="560" height="1212" loading="lazy" alt="" />
     </div>
   );
 }
@@ -484,7 +388,7 @@ function ReadingProgressBar() {
 
 // Auto-generated Table of Contents. Scans article H2s on mount, assigns slug IDs,
 // runs an IntersectionObserver-based scroll spy. Hidden when there are fewer than 2 headings.
-function TableOfContents() {
+function TableOfContents({ label }) {
   const [items, setItems] = useState([]);
   const [activeId, setActiveId] = useState('');
 
@@ -495,7 +399,7 @@ function TableOfContents() {
     // Defer one tick so article children are mounted + slugs from first pass don't collide
     const raf = requestAnimationFrame(() => {
       const used = new Set();
-      const headings = Array.from(document.querySelectorAll('main article h2'));
+      const headings = Array.from(document.querySelectorAll('.ar-body h2'));
       if (headings.length < 2) return;
 
       const toc = headings.map((h) => {
@@ -550,68 +454,24 @@ function TableOfContents() {
   const activeIdx = items.findIndex((it) => it.id === activeId);
 
   return (
-    <nav
-      aria-label="Table of contents"
-      className="rounded-2xl p-5"
-      style={{
-        background: 'rgba(26,29,36,0.85)',
-        border: '1px solid rgba(255,255,255,0.07)',
-        maxHeight: 'calc(100vh - 140px)',
-        overflowY: 'auto',
-      }}
-    >
-      <p className="text-[10px] font-bold uppercase tracking-widest mb-3" style={{ color: '#6B7D87', letterSpacing: '0.1em' }}>
-        On this page
-      </p>
-      <ul className="flex flex-col gap-px">
-        {items.map((item, idx) => {
-          const active = activeId === item.id;
-          const done = activeIdx >= 0 && idx < activeIdx;
-          const accent = active || done ? '#4FC3F7' : 'rgba(184,202,212,0.55)';
-          return (
-            <li key={item.id}>
-              <a
-                href={`#${item.id}`}
-                onClick={(e) => handleClick(e, item.id)}
-                className="flex items-center gap-2 transition-all rounded-lg"
-                style={{
-                  fontSize: 12,
-                  lineHeight: 1.4,
-                  color: active ? '#4FC3F7' : done ? 'rgba(143,179,197,0.65)' : 'rgba(143,179,197,0.85)',
-                  fontWeight: active ? 600 : 400,
-                  borderLeft: `2px solid ${active ? '#4FC3F7' : 'transparent'}`,
-                  background: active ? 'rgba(79,195,247,0.06)' : 'transparent',
-                  padding: '7px 10px',
-                }}
-                onMouseEnter={(e) => { if (!active) { e.currentTarget.style.color = '#4FC3F7'; e.currentTarget.style.background = 'rgba(79,195,247,0.06)'; } }}
-                onMouseLeave={(e) => { if (!active) { e.currentTarget.style.color = done ? 'rgba(143,179,197,0.65)' : 'rgba(143,179,197,0.85)'; e.currentTarget.style.background = 'transparent'; } }}
-              >
-                <span className="flex-1">{item.text}</span>
-                <svg width="12" height="12" viewBox="0 0 12 12" style={{ flexShrink: 0, marginLeft: 'auto' }}>
-                  <circle cx="6" cy="6" r="5" fill="none" stroke="rgba(79,195,247,0.2)" strokeWidth="2" />
-                  <circle
-                    cx="6" cy="6" r="5"
-                    fill="none"
-                    stroke={accent}
-                    strokeWidth="2"
-                    strokeDasharray={Math.PI * 10}
-                    strokeDashoffset={done ? 0 : Math.PI * 10}
-                    strokeLinecap="round"
-                    transform="rotate(-90 6 6)"
-                    style={{ transition: 'stroke-dashoffset 0.4s ease' }}
-                  />
-                </svg>
-              </a>
-            </li>
-          );
-        })}
-      </ul>
+    <nav aria-label={label} className="ar-toc">
+      <p style={{ fontSize: 14.5, fontWeight: 600, marginBottom: 12 }}>{label}</p>
+      {items.map((item, idx) => (
+        <a
+          key={item.id}
+          href={`#${item.id}`}
+          onClick={(e) => handleClick(e, item.id)}
+          data-state={activeId === item.id ? 'on' : activeIdx >= 0 && idx < activeIdx ? 'done' : undefined}
+        >
+          {item.text}
+        </a>
+      ))}
     </nav>
   );
 }
 
 // Sticky CTA bar — appears after scrolling past 40% of article
-function StickyPlayBanner() {
+function StickyPlayBanner({ label }) {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -633,15 +493,11 @@ function StickyPlayBanner() {
           href={PLAY_STORE_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center justify-center gap-3 w-full py-3 rounded-xl font-semibold text-sm transition-all hover:scale-[1.02]"
-          style={{
-            background: 'linear-gradient(135deg, #FFB300, #FF8F00)',
-            color: '#1A1200',
-            boxShadow: '0 4px 24px rgba(255,179,0,0.35), 0 -2px 12px rgba(0,0,0,0.3)',
-          }}
+          className="px-btn w-full"
+          style={{ boxShadow: '0 12px 40px rgba(0,0,0,0.6)' }}
+          tabIndex={visible ? undefined : -1}
         >
-          <FaGooglePlay />
-          Download K.M.F. Trading Journal — 7 Days Free
+          <FaGooglePlay aria-hidden="true" /> {label}
         </a>
       </div>
     </div>
@@ -650,7 +506,7 @@ function StickyPlayBanner() {
 
 // Reusable content components — export these so articles can use them
 export const Intro = ({ children }) => (
-  <p className="text-lg text-kmf-text-secondary leading-relaxed mb-10" style={{ borderLeft: '3px solid rgba(79,195,247,0.35)', paddingLeft: '1.25rem' }}>{children}</p>
+  <p className="ar-intro">{children}</p>
 );
 export const H2 = ({ children }) => (
   <h2
@@ -849,13 +705,8 @@ export const Table = ({ headers, rows }) => (
 export const StatsStrip = ({ items }) => {
   const ref = useRef(null);
   const inView = useInView(ref);
-  const cols = items.length;
   return (
-    <div
-      ref={ref}
-      className="grid gap-3 my-8"
-      style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))` }}
-    >
+    <div ref={ref} className="ar-stat" style={{ gridTemplateColumns: `repeat(${items.length}, minmax(0, 1fr))` }}>
       {items.map((item, i) => (
         <StatBox key={i} item={item} active={inView} delay={i * 120} />
       ))}
@@ -886,32 +737,9 @@ function StatBox({ item, active, delay }) {
   }, [active, value, delay]);
 
   return (
-    <div
-      className="rounded-2xl p-5 text-center transition-colors"
-      style={{
-        background: 'rgba(26,29,36,0.85)',
-        border: '1px solid rgba(255,255,255,0.07)',
-      }}
-      onMouseEnter={(e) => (e.currentTarget.style.borderColor = 'rgba(79,195,247,0.25)')}
-      onMouseLeave={(e) => (e.currentTarget.style.borderColor = 'rgba(255,255,255,0.07)')}
-    >
-      <div
-        style={{
-          fontSize: 32,
-          fontWeight: 800,
-          letterSpacing: '-0.03em',
-          lineHeight: 1.05,
-          background: 'linear-gradient(90deg, #4FC3F7, #03A9F4)',
-          WebkitBackgroundClip: 'text',
-          WebkitTextFillColor: 'transparent',
-          backgroundClip: 'text',
-        }}
-      >
-        {prefix}{display.toFixed(decimals)}{suffix}
-      </div>
-      <div style={{ fontSize: 11, color: '#8FB3C5', marginTop: 6, lineHeight: 1.45 }}>
-        {label}
-      </div>
+    <div>
+      <b>{prefix}{display.toFixed(decimals)}{suffix}</b>
+      <span>{label}</span>
     </div>
   );
 }

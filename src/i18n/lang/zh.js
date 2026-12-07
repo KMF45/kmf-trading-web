@@ -386,51 +386,51 @@ const zh = {
   },
   "faq": {
     "heading": "常见问题",
-    "subtitle": "关于 K.M.F. Trading Journal 你需要了解的一切",
+    "subtitle": "关于 K.M.F. Trading Journal，你想知道的都在这里",
     "items": [
       {
-        "question": "什么是 K.M.F. Trading Journal？",
-        "answer": "K.M.F. Trading Journal 是一款为外汇、股票和加密货币交易者打造的专业交易日志应用。它帮助你记录交易、通过高级统计分析表现、用 lot size 计算器管理风险、追踪情绪和交易心理、获得成就，以及通过每周复盘和交易前检查清单提升纪律。"
+        "question": "K.M.F. Trading Journal 是什么？",
+        "answer": "K.M.F. Trading Journal 是一款面向外汇、股票和加密货币交易者的交易日志应用。你可以记录交易、分析成绩、用手数计算器控制风险，还能记下当时的情绪。每周复盘、检查清单和成就系统会帮你守住纪律。"
       },
       {
         "question": "K.M.F. Trading Journal 免费吗？",
-        "answer": "下载免费，每位新用户可享受7天完整功能免费试用。之后，添加新交易需要订阅方案：每月 $5.99、每年 $49.99，或一次性 $99.99 获得终身访问（以你当地货币计的准确价格显示在应用中）。你现有的交易始终属于你——即使没有方案，也可随时查看和导出。"
+        "answer": "下载免费，新用户可免费试用全部功能 7 天。之后如需继续添加交易，请选择方案：每月 5.99 美元、每年 49.99 美元，或一次性 99.99 美元买断（应用内会显示当地货币的准确价格）。已有的交易记录始终归你所有，没有方案也能随时查看和导出。"
       },
       {
-        "question": "什么是 7 天免费试用？",
-        "answer": "免费试用为你提供月度方案7天的完整访问。在结束前通过 Google Play 取消即不收取任何费用，你的日志仍可查看和导出。如未取消，将自动转为月度订阅。"
+        "question": "7 天免费试用怎么算？",
+        "answer": "你可以免费使用月付方案的全部功能 7 天。到期前在 Google Play 取消就不会扣费，日志仍可查看和导出；如果没有取消，则自动转为月付订阅。"
       },
       {
-        "question": "K.M.F. Trading Journal 支持哪些平台？",
-        "answer": "K.M.F. Trading Journal 适用于 Android 设备（Android 7.0 及以上）。请从 Google Play 下载。"
+        "question": "可以在哪些设备上使用？",
+        "answer": "支持 Android 7.0 及以上的设备，可在 Google Play 下载。"
       },
       {
-        "question": "情绪追踪和 tilt 检测是如何工作的？",
-        "answer": "在每笔交易前后，你记录自己的情绪状态（Calm、Confident、Anxious、Frustrated、Fearful 或 Excited）。应用会生成情绪热力图日历，通过 4 级预警系统检测 tilt 模式，并使用 Honesty Mirror 将你的自评与实际 P/L 进行关联分析——帮助你发现心理盲区。"
+        "question": "情绪记录和失控提醒是怎么工作的？",
+        "answer": "每笔交易前后，选一下当时的情绪：冷静、自信、焦虑、沮丧、恐惧或兴奋。应用会把情绪显示在日历上，分 4 级提醒你情绪失控，并通过 Honesty Mirror 对比你的自我评分和实际盈亏，帮你发现自己没注意到的问题。"
       },
       {
-        "question": "什么是交易者性格画像？",
-        "answer": "根据你的交易行为，应用会识别你的交易者类型：Sniper（自律、低频率）、Stoic（冷静、基于规则）、Momentum Rider（趋势跟随）、Gambler（高风险入场）或 Revenge Trader（情绪化过度交易）。这有助于你了解自己的交易模式并加以改进。"
+        "question": "什么是交易者类型？",
+        "answer": "应用会根据你的交易习惯判断你的类型：Sniper（自律，出手少）、Stoic（冷静，守规则）、Momentum Rider（顺势交易）、Gambler（冒险进场）或 Revenge Trader（情绪化交易），让你更了解自己。网站上还有免费测试，16 道题，九种类型：kmfjournal.com/tools/trader-personality-test"
       },
       {
-        "question": "成就和游戏化系统是如何运作的？",
-        "answer": "通过记录交易、完成检查清单、进行每周复盘和保持纪律来赚取 XP。解锁铜、银、金徽章，累积 streak，晋升四个交易者等级：Novice、Disciplined Trader、Risk Manager 和 Master Strategist。保持你的动力和一致性。"
+        "question": "成就和等级怎么玩？",
+        "answer": "记录交易、完成检查清单、做每周复盘、遵守规则，都能获得 XP。你可以解锁铜、银、金徽章，并逐级晋升：Novice、Disciplined Trader、Risk Manager、Master Strategist。"
       },
       {
-        "question": "K.M.F. Trading Journal 追踪哪些统计数据？",
-        "answer": "应用追踪 win rate、profit factor、expectancy、平均 R-multiple、max drawdown、月度 P/L、纪律评分、最佳和最差交易、表现最好的品种、余额变化和交易时段表现（Asian/London/NY）。"
+        "question": "能看到哪些统计数据？",
+        "answer": "胜率、盈利因子、期望值、平均 R 倍数、最大回撤、月度盈亏、纪律评分、最佳和最差交易、表现最好的品种、余额走势，以及各时段（亚洲/伦敦/纽约）的表现。"
       },
       {
-        "question": "我可以导出交易数据吗？",
-        "answer": "可以，随时免费导出：CSV 和全部数据的完整备份（JSON）。PDF 报告包含在每个方案中。你的日志也会自动备份到云端。"
+        "question": "可以导出我的数据吗？",
+        "answer": "可以，随时免费导出 CSV 或完整备份（JSON）。所有方案都包含 PDF 报告，日志也会自动备份到云端。"
       },
       {
-        "question": "K.M.F. Trading Journal 有 lot size 计算器吗？",
-        "answer": "有。内置的 lot size 计算器让你输入账户余额、风险百分比、entry price、stop loss、leverage 和品种，计算任何交易的最佳仓位大小。"
+        "question": "有手数计算器吗？",
+        "answer": "有。输入账户余额、风险百分比、入场价、止损价、杠杆和品种，应用就会算出合适的仓位。"
       },
       {
         "question": "支持哪些语言？",
-        "answer": "应用支持 7 种语言：英语、罗马尼亚语、俄语、日语、法语、德语和中文。"
+        "answer": "共 7 种：英语、罗马尼亚语、俄语、日语、法语、德语和中文。"
       }
     ]
   },
@@ -455,7 +455,7 @@ const zh = {
   },
   "consent": {
     "title": "我们重视你的隐私",
-    "body": "我们使用分析 Cookie 来了解访客如何使用网站。你可以接受或拒绝 — 选择会被记住。",
+    "body": "我们使用分析 Cookie 来了解网站的使用情况。你可以接受或拒绝，我们会记住你的选择。",
     "accept": "接受",
     "reject": "拒绝",
     "learnMore": "了解更多"

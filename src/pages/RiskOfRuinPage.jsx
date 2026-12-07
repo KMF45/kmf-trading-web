@@ -2,6 +2,7 @@ import { useState, useMemo, useCallback, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, ReferenceLine } from 'recharts';
 import Navbar from '../components/landing/Navbar';
+import ToolHero from '../components/common/ToolHero';
 import Footer from '../components/Footer';
 import { useLanguage } from '../i18n/LanguageContext';
 
@@ -1082,22 +1083,10 @@ export default function RiskOfRuinPage() {
     <div className="min-h-screen bg-kmf-bg text-kmf-text-primary">
       <Navbar />
 
-      <main id="main-content" className="pt-24 pb-16">
-        <div className="container mx-auto px-4 sm:px-6 max-w-5xl">
+      <main id="main-content" className="px">
+        <ToolHero title="Risk of Ruin Calculator" sub={t.heroP} />
+        <div className="px-tool"><div className="container mx-auto px-4 sm:px-6 max-w-5xl">
 
-          {/* Header */}
-          <div className="text-center mb-8">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold mb-4" style={{ background: 'rgba(79,195,247,0.1)', color: '#4FC3F7', border: '1px solid rgba(79,195,247,0.2)' }}>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
-              {t.badge}
-            </div>
-            <h1 className="text-3xl sm:text-4xl font-bold mb-3">
-              <span className="bg-gradient-to-r from-kmf-accent to-cyan-300 bg-clip-text text-transparent">Risk of Ruin</span> Calculator
-            </h1>
-            <p className="text-kmf-text-secondary max-w-2xl mx-auto text-base">
-              {t.heroP}
-            </p>
-          </div>
 
           {/* Explainer */}
           <ExplainerBox t={t} />
@@ -1369,7 +1358,7 @@ export default function RiskOfRuinPage() {
             </div>
           </div>
 
-        </div>
+        </div></div>
       </main>
 
       <Footer />

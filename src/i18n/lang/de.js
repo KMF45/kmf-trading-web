@@ -390,47 +390,47 @@ const de = {
     "items": [
       {
         "question": "Was ist K.M.F. Trading Journal?",
-        "answer": "K.M.F. Trading Journal ist eine professionelle Trading-Tagebuch-App für Forex-, Aktien- und Krypto-Trader. Sie hilft dir, Trades zu erfassen, Performance mit erweiterten Statistiken zu analysieren, Risiken mit dem Lot-Size-Rechner zu managen, Emotionen und Trading-Psychologie zu tracken, Erfolge zu verdienen und Disziplin durch wöchentliche Reviews und Pre-Trade-Checklisten zu verbessern."
+        "answer": "K.M.F. Trading Journal ist ein Trading-Journal für alle, die Forex, Aktien oder Krypto handeln. Du trägst deine Trades ein, wertest deine Ergebnisse aus, berechnest dein Risiko mit dem Lotgrößen-Rechner und hältst deine Emotionen fest. Wochenrückblick, Checklisten und Erfolge helfen dir, diszipliniert zu bleiben."
       },
       {
         "question": "Ist K.M.F. Trading Journal kostenlos?",
-        "answer": "Der Download ist kostenlos und jeder neue Nutzer erhält 7 Tage gratis mit vollem Zugriff. Danach brauchst du für neue Trades einen Plan: 5,99 $/Monat, 49,99 $/Jahr oder einmalig 99,99 $ für lebenslangen Zugang (den genauen Preis in deiner Währung zeigt die App). Deine bisherigen Trades bleiben immer deine — jederzeit einsehbar und exportierbar, auch ohne Plan."
+        "answer": "Der Download ist kostenlos, und als neuer Nutzer testest du 7 Tage lang alle Funktionen gratis. Um danach neue Trades einzutragen, brauchst du einen Plan: 5,99 $ im Monat, 49,99 $ im Jahr oder einmalig 99,99 $ für lebenslangen Zugang (den genauen Preis in deiner Währung siehst du in der App). Deine bisherigen Trades bleiben deine: Du kannst sie jederzeit ansehen und exportieren, auch ohne Plan."
       },
       {
-        "question": "Was ist die 7-tägige kostenlose Testphase?",
-        "answer": "Die Testphase bietet dir 7 Tage vollen Zugriff im Monatsplan. Kündigst du vor Ablauf in Google Play, zahlst du nichts; dein Journal bleibt einsehbar und exportierbar. Ohne Kündigung läuft sie als Monatsabo weiter."
+        "question": "Wie funktioniert die 7-tägige Testphase?",
+        "answer": "Du nutzt den Monatsplan 7 Tage lang mit allen Funktionen. Kündigst du vorher in Google Play, zahlst du nichts und kannst dein Journal weiterhin ansehen und exportieren. Kündigst du nicht, wird daraus ein Monatsabo."
       },
       {
-        "question": "Welche Plattformen unterstützt K.M.F. Trading Journal?",
-        "answer": "K.M.F. Trading Journal ist für Android-Geräte verfügbar (Android 7.0+). Lade es bei Google Play herunter."
+        "question": "Auf welchen Geräten läuft K.M.F. Trading Journal?",
+        "answer": "Auf Android-Geräten ab Android 7.0. Du findest die App bei Google Play."
       },
       {
-        "question": "Wie funktionieren Emotionstracking und Tilt-Erkennung?",
-        "answer": "Vor und nach jedem Trade erfasst du deinen emotionalen Zustand (Calm, Confident, Anxious, Frustrated, Fearful oder Excited). Die App erstellt einen Emotions-Heatmap-Kalender, erkennt Tilt-Muster mit einem 4-Stufen-Warnsystem und nutzt den Honesty Mirror, um deine Selbsteinschätzungen mit dem tatsächlichen P/L zu korrelieren — so findest du psychologische blinde Flecken."
+        "question": "Wie funktionieren das Erfassen von Emotionen und die Tilt-Erkennung?",
+        "answer": "Vor und nach jedem Trade notierst du, wie du dich fühlst: ruhig, selbstsicher, nervös, frustriert, ängstlich oder euphorisch. Die App zeigt deine Emotionen im Kalender, warnt dich in 4 Stufen vor Tilt und vergleicht mit dem Honesty Mirror deine Selbsteinschätzung mit dem tatsächlichen Ergebnis. So erkennst du, was dir sonst entgeht."
       },
       {
-        "question": "Was ist das Trader-Persönlichkeitsprofil?",
-        "answer": "Basierend auf deinem Trading-Verhalten identifiziert die App deinen Trader-Archetyp: Sniper (diszipliniert, niedrige Frequenz), Stoic (ruhig, regelbasiert), Momentum Rider (Trendfolger), Gambler (riskante Einstiege) oder Revenge Trader (emotionales Overtrading). Das hilft dir, deine Muster zu verstehen und dich zu verbessern. Du kannst auch den kostenlosen Trader-Persönlichkeitstest im Web machen — 16 Fragen, neun Archetypen — auf kmfjournal.com/tools/trader-personality-test."
+        "question": "Was ist das Trader-Profil?",
+        "answer": "Die App erkennt an deinem Verhalten, welcher Trader-Typ du bist: Sniper (diszipliniert, wenige Trades), Stoic (ruhig, hält sich an Regeln), Momentum Rider (folgt dem Trend), Gambler (riskante Einstiege) oder Revenge Trader (handelt aus Frust). So verstehst du deine Muster besser. Auf der Website gibt es außerdem einen kostenlosen Test mit 16 Fragen und neun Typen: kmfjournal.com/tools/trader-personality-test."
       },
       {
-        "question": "Wie funktioniert das Erfolgs- und Gamification-System?",
-        "answer": "Du verdienst XP für das Erfassen von Trades, das Abschließen von Checklisten, wöchentliche Reviews und das Aufrechterhalten von Disziplin. Schalte Bronze-, Silber- und Gold-Badges frei, baue Streaks auf und steige durch vier Trader-Ränge: Novice, Disciplined Trader, Risk Manager und Master Strategist. Es hält dich motiviert und konsistent."
+        "question": "Wie funktionieren Erfolge und Ränge?",
+        "answer": "Du sammelst XP, wenn du Trades einträgst, Checklisten abhakst, deinen Wochenrückblick machst und deine Regeln einhältst. Damit schaltest du Badges in Bronze, Silber und Gold frei und steigst in vier Rängen auf: Novice, Disciplined Trader, Risk Manager und Master Strategist."
       },
       {
-        "question": "Welche Statistiken erfasst K.M.F. Trading Journal?",
-        "answer": "Die App erfasst win rate, profit factor, expectancy, durchschnittlichen R-multiple, max drawdown, monatlichen P/L, Disziplin-Scores, beste und schlechteste Trades, Top-Instrumente, Balance-Entwicklung und Session-Performance (Asian/London/NY)."
+        "question": "Welche Statistiken zeigt K.M.F. Trading Journal?",
+        "answer": "Win Rate, Profit Factor, Expectancy, durchschnittliches R-Multiple, maximaler Drawdown, Monatsergebnis, Disziplin-Score, beste und schlechteste Trades, deine stärksten Instrumente, Kontoentwicklung und Ergebnisse je Session (Asien/London/New York)."
       },
       {
         "question": "Kann ich meine Trading-Daten exportieren?",
-        "answer": "Ja, jederzeit und kostenlos: CSV und ein vollständiges Backup (JSON) all deiner Daten. PDF-Berichte sind in jedem Plan enthalten. Dein Journal wird außerdem automatisch in der Cloud gesichert."
+        "answer": "Ja, jederzeit und kostenlos: als CSV oder als vollständiges Backup (JSON). PDF-Berichte sind in jedem Plan enthalten. Außerdem wird dein Journal automatisch in der Cloud gesichert."
       },
       {
-        "question": "Hat K.M.F. Trading Journal einen Lot-Size-Rechner?",
-        "answer": "Ja. Der integrierte Lot-Size-Rechner ermöglicht die Eingabe von Kontostand, Risikoprozentsatz, entry price, stop loss, leverage und Instrument, um die optimale Positionsgröße für jeden Trade zu berechnen."
+        "question": "Hat K.M.F. Trading Journal einen Lotgrößen-Rechner?",
+        "answer": "Ja. Du gibst Kontostand, Risiko in Prozent, Einstiegskurs, Stop-Loss, Hebel und Instrument ein, und die App berechnet die passende Positionsgröße."
       },
       {
-        "question": "Welche Sprachen werden unterstützt?",
-        "answer": "Die App unterstützt 7 Sprachen: Englisch, Rumänisch, Russisch, Japanisch, Französisch, Deutsch und Chinesisch."
+        "question": "In welchen Sprachen gibt es die App?",
+        "answer": "In 7 Sprachen: Englisch, Rumänisch, Russisch, Japanisch, Französisch, Deutsch und Chinesisch."
       }
     ]
   },
@@ -454,8 +454,8 @@ const de = {
     ]
   },
   "consent": {
-    "title": "Wir schätzen deine Privatsphäre",
-    "body": "Wir verwenden Analyse-Cookies, um zu verstehen, wie Besucher die Website nutzen. Du kannst akzeptieren oder ablehnen — deine Wahl wird gespeichert.",
+    "title": "Deine Privatsphäre ist uns wichtig",
+    "body": "Mit Analyse-Cookies sehen wir, wie die Website genutzt wird. Du kannst sie annehmen oder ablehnen, wir merken uns deine Wahl.",
     "accept": "Akzeptieren",
     "reject": "Ablehnen",
     "learnMore": "Mehr erfahren"

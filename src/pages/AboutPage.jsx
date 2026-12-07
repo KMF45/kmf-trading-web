@@ -2,6 +2,8 @@ import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import Navbar from '../components/landing/Navbar';
 import Footer from '../components/Footer';
+import PageHero from '../components/common/PageHero';
+import Reveal from '../components/common/Reveal';
 import { useLanguage } from '../i18n/LanguageContext';
 
 const SITE = 'https://kmfjournal.com';
@@ -127,70 +129,32 @@ export default function AboutPage() {
   return (
     <>
       <Navbar />
-      <main id="main-content" className="bg-kmf-bg min-h-screen pt-24 pb-20 px-4 sm:px-6">
-        <div className="max-w-3xl mx-auto">
-          <nav className="mb-8 text-sm text-kmf-text-tertiary" aria-label="Breadcrumb">
-            <Link to="/" className="hover:text-kmf-accent transition-colors">{t.home}</Link>
-            <span className="mx-2">/</span>
-            <span className="text-kmf-text-secondary">{t.about}</span>
-          </nav>
-
-          <h1 className="text-4xl font-bold text-kmf-text-primary mb-6" style={{ letterSpacing: '-0.02em' }}>
-            {t.h1}
-          </h1>
-
-          <div className="space-y-6 text-kmf-text-secondary leading-relaxed">
-            <p>{t.p1}</p>
-
-            <p>{t.p2}</p>
-
-            <div className="rounded-xl p-6 my-8" style={{ background: 'rgba(79,195,247,0.06)', border: '1px solid rgba(79,195,247,0.15)' }}>
-              <h2 className="text-xl font-bold text-kmf-text-primary mb-4">{t.standsTitle}</h2>
-              <p className="text-lg font-semibold text-kmf-accent mb-2">Keep Moving Forward</p>
-              <p>{t.standsBody}</p>
+      <main id="main-content" className="px">
+        <PageHero title={t.h1} sub={<><p>{t.p1}</p><p style={{ marginTop: 14 }}>{t.p2}</p></>}
+          art={<div className="lp-like-screen"><img src={`/images/app/${lang}/dashboard-1600.webp`} srcSet={`/images/app/${lang}/dashboard-800.webp 800w, /images/app/${lang}/dashboard-1600.webp 1600w`} sizes="(min-width: 1024px) 46vw, 94vw" width="1600" height="1102" alt="K.M.F. Trading Journal" /></div>}
+        />
+        <div className="px-wrap" style={{ padding: '72px 0 96px' }}>
+          <Reveal className="ab-motto">
+            <p>Keep Moving <span>Forward</span></p>
+            <h2 className="sr-only">{t.standsTitle}</h2>
+            <div className="px-sub">{t.standsBody}</div>
+          </Reveal>
+          <Reveal className="ab-row">
+            <h2>{t.believeTitle}</h2>
+            <ul className="grid gap-5">{t.believe.map((item, i) => <li key={i}>{item}</li>)}</ul>
+          </Reveal>
+          <Reveal className="ab-row"><h2>{t.blogTitle}</h2><p>{t.blogBody}</p></Reveal>
+          <Reveal className="ab-row">
+            <h2>{t.contactTitle}</h2>
+            <div>
+              <p>{t.contactIntro}</p>
+              <p style={{ margin: '8px 0' }}><a href="mailto:contact@kmfjournal.com" className="text-kmf-accent hover:underline">contact@kmfjournal.com</a></p>
+              <p style={{ fontSize: 15, color: '#8fa3ae' }}>{t.contactNote}</p>
             </div>
-
-            <h2 className="text-2xl font-bold text-kmf-text-primary mt-10 mb-4">{t.believeTitle}</h2>
-
-            <ul className="space-y-4">
-              {t.believe.map((item, i) => (
-                <li key={i} className="flex gap-3">
-                  <span className="text-kmf-accent mt-1 flex-shrink-0">{i + 1}.</span>
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-
-            <h2 className="text-2xl font-bold text-kmf-text-primary mt-10 mb-4">{t.blogTitle}</h2>
-            <p>{t.blogBody}</p>
-
-            <h2 className="text-2xl font-bold text-kmf-text-primary mt-10 mb-4">{t.contactTitle}</h2>
-            <p>{t.contactIntro}</p>
-            <p>
-              <a href="mailto:contact@kmfjournal.com" className="text-kmf-accent hover:underline">contact@kmfjournal.com</a>
-            </p>
-            <p className="text-sm text-kmf-text-tertiary mt-2">
-              {t.contactNote}
-            </p>
-          </div>
-
-          <div className="mt-12 flex flex-wrap gap-4">
-            <a
-              href="https://play.google.com/store/apps/details?id=com.kmf.tradingjournal"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Download K.M.F. on Google Play (opens in new tab)"
-              className="px-6 py-3 rounded-xl font-semibold text-sm transition-all hover:scale-105"
-              style={{ background: 'linear-gradient(135deg, #FFB300, #FF8F00)', color: '#1A1200' }}
-            >
-              {t.ctaDownload}
-            </a>
-            <Link
-              to="/blog"
-              className="px-6 py-3 rounded-xl font-semibold text-sm border border-kmf-accent/30 text-kmf-accent hover:bg-kmf-accent/10 transition-all"
-            >
-              {t.ctaBlog}
-            </Link>
+          </Reveal>
+          <div className="flex flex-wrap gap-3" style={{ marginTop: 32 }}>
+            <a href="https://play.google.com/store/apps/details?id=com.kmf.tradingjournal" target="_blank" rel="noopener noreferrer" className="px-btn">{t.ctaDownload}</a>
+            <Link to="/blog" className="px-link">{t.ctaBlog}</Link>
           </div>
         </div>
       </main>

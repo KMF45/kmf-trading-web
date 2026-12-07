@@ -1,0 +1,210 @@
+{
+ "ai-trade-review": {
+  "t": "Cum Folosești AI pentru Review-ul Trade-urilor (Fără Să Pierzi Controlul Procesului)",
+  "d": "ChatGPT și Claude îți pot analiza jurnalul de trading în moduri pe care n-ai putea singur. Iată exact cum să folosești AI pentru review-ul trade-urilor — și unde să tragi linia."
+ },
+ "analysis-paralysis-trading": {
+  "t": "Analysis Paralysis: De Ce Nu Poți Apăsa pe Trăgaci (Și Cum Te Eliberezi)",
+  "d": "Vezi setup-ul. E ca la carte. Mâna ta e pe mouse — și îngheți, apoi privești cum pleacă fără tine. De ce nu poți apăsa pe trăgaci, cât te costă cu adevărat și sistemul care te face să dai click din nou."
+ },
+ "best-free-trading-journal-app-android-2026": {
+  "t": "Cea Mai Bună Aplicație de Trading Journal pentru Android în 2026",
+  "d": "Cauți cea mai bună aplicație de trading journal pentru Android în 2026? Compară K.M.F., TraderSync, Tradervue și Edgewonk — funcții, prețuri și care e cea mai bună pentru traderii de forex, acțiuni și crypto."
+ },
+ "breakeven-stop-too-early": {
+  "t": "Gap-ul de $0.01: De Ce Îți Muți Stop Loss-ul la Breakeven Prea Devreme",
+  "d": "Îți muți stop-ul la breakeven ca să-ți „protejezi profiturile\". Dar matematica spune că îți distrugi expectancy-ul. Psihologia din spatele stop-urilor premature la breakeven și cum o repari."
+ },
+ "confidence-vs-overconfidence": {
+  "t": "Încredere vs Supraîncredere: Linia Invizibilă Care Separă Câștigătorii de Conturile Distruse",
+  "d": "Învață diferența critică dintre încrederea sănătoasă construită pe date și supraîncrederea periculoasă alimentată de serii de câștiguri. Include un tabel de auto-evaluare și metode practice de urmărire."
+ },
+ "copy-trading-pros-and-cons": {
+  "t": "Copy trading: ce este, ce câștigi și ce cedezi fără să-ți dai seama",
+  "d": "Copy trading-ul îți permite să copiezi automat pozițiile altui trader. Sună ca scurtătura la care visează orice începător. Cum funcționează de fapt, ce spun cercetările despre copiere, costurile ascunse și cum o faci fără să-ți cedezi judecata."
+ },
+ "correlation-risk-trading": {
+  "t": "Riscul de corelație: de ce trei trade-uri de 1% sunt adesea un singur trade de 3%",
+  "d": "Ai deschis trei poziții cu risc de 1% fiecare. Dacă au corelație 0.85, se comportă ca o singură poziție de 2.85% și ies toate trei pe stop în 47% din cazuri. Matematica, clusterele pe care le ratează majoritatea traderilor și cum dimensionezi un coș corelat."
+ },
+ "crypto-vs-forex-journaling": {
+  "t": "Crypto vs Forex: De Ce Jurnalul Tău Are Nevoie de Reguli Diferite pentru Fiecare Piață",
+  "d": "Forex și crypto arată similar pe chart dar se comportă complet diferit. Jurnalul, position sizing-ul și regulile de risc trebuie să se adapteze — sau vei distruge un cont învățând de ce."
+ },
+ "drawdown-after-profitability": {
+  "t": "Drawdown-ul traderului profitabil: de ce doare mai tare să pierzi după ce ai câștigat",
+  "d": "Un drawdown când ești începător e o problemă de bani. Un drawdown după unsprezece luni profitabile e o problemă de identitate. De ce traderii profitabili distrug sisteme care funcționează — și cum deosebești varianța normală de un edge stricat."
+ },
+ "excel-vs-trading-journal-app": {
+  "t": "De Ce Excel Îți Omoară Încet Performanța de Trading",
+  "d": "Excel pare productiv dar îți afectează în tăcere trading-ul. Erori de calcul, logare inconsistentă și zero automatizare. Vezi de ce o aplicație dedicată de trading journal bate spreadsheet-urile."
+ },
+ "execution-gap-backtest-vs-live-trading": {
+  "t": "Execution Gap: De Ce Strategia Ta Funcționează în Backtesting Dar Eșuează Live",
+  "d": "Strategia ta backtestată are un win rate de 70%. Live, ești la 40%. Problema nu e strategia — e distanța dintre a ști și a face. Iată cum o închizi."
+ },
+ "ghost-trades-journaling-missed-opportunities": {
+  "t": "Ghost Trades: De Ce Trade-urile Pe Care Nu Le Iei Te Costă Mai Mult Decât Cele Pe Care Le Pierzi",
+  "d": "Trade-urile pe care le sari din frică sau ezitare adesea performează mai bine decât cele pe care le iei. Învață cum să jurnalizezi oportunitățile ratate și să transformi ghost trades în cel mai mare edge al tău."
+ },
+ "good-loss-vs-bad-win": {
+  "t": "Pierderi Bune, Câștiguri Proaste: De Ce Trade-ul de Care Ești Mândru Poate Fi Cel Mai Prost",
+  "d": "Un stop loss disciplinat poate fi cel mai bun trade al săptămânii. Un take profit norocos fără plan poate fi cel mai prost. Învață cum să evaluezi calitatea unui trade dincolo de P/L."
+ },
+ "how-many-trades-to-know-strategy-works": {
+  "t": "De câte trade-uri ai nevoie ca să știi că strategia ta funcționează?",
+  "d": "Răspunsul nu e 30. Depinde de mărimea edge-ului tău și de zgomotul din jurul lui — iar o strategie cu adevărat profitabilă e încă pe minus după 30 de trade-uri în aproximativ 18% din cazuri. Matematica și ce poți evalua cu mult înainte ca P/L-ul să fie concludent."
+ },
+ "how-to-recover-from-losing-streak": {
+  "t": "Cum Îți Revii Dintr-o Serie de Pierderi Fără Să-ți Distrugi Contul",
+  "d": "Orice trader întâlnește serii de pierderi. Diferența dintre profesioniști și amatori e cum reacționează. Un ghid practic, pas cu pas, ca să supraviețuiești și să-ți revii."
+ },
+ "how-to-set-stop-loss": {
+  "t": "Cum Să Setezi Corect un Stop Loss (Nu Doar la Întâmplare)",
+  "d": "Majoritatea traderilor setează stop loss-ul pe baza unor sume în dolari sau cifre rotunde. Învață cele trei metode profesioniste de a plasa stop loss-ul acolo unde piața chiar îți invalidează trade-ul."
+ },
+ "is-100-enough-to-start-forex": {
+  "t": "Sunt $100 de Ajuns ca Să Tranzacționezi Forex? Adevărul Brutal",
+  "d": "Poți chiar să tranzacționezi forex cu $100? Matematica reală pe lot size, creștere compusă și risk of ruin — fără poveștile de guru. Ce poate și ce nu poate $100."
+ },
+ "lotto-ticket-syndrome": {
+  "t": "Sindromul „Biletului de Loto\": De Ce Îți Mărești Riscul După un Câștig Mare",
+  "d": "După un câștig mare, creierul tău se inundă cu dopamină și te simți invincibil. Apoi îți dublezi riscul și pierzi profitul pe o săptămână într-un singur trade. Neuroștiința euforiei de după câștig."
+ },
+ "market-order-vs-limit-order": {
+  "t": "Market Order vs Limit Order: Costul Ascuns Care Îți Golește Contul în Tăcere",
+  "d": "Market order-urile par rapide, dar plătesc în tăcere spread-ul și slippage-ul la fiecare trade. Costul real al market vs limit order — și când să folosești fiecare."
+ },
+ "metatrader-pre-trade-checklist": {
+  "t": "Cum Construiești un Pre-Trade Checklist pentru MetaTrader și cTrader (Cu 5 Reguli Care Chiar Rămân)",
+  "d": "Un pre-trade checklist practic, specific platformei, pentru MetaTrader 4, MetaTrader 5, și cTrader. Cinci verificări obligatorii înainte de fiecare intrare în trade, cu exemple concrete."
+ },
+ "monday-effect-trading": {
+  "t": "Efectul de Luni: De Ce Luni E Cea Mai Proastă Zi Să Tranzacționezi Agresiv",
+  "d": "Luni e statistic cea mai proastă zi pentru trading agresiv. Volum mai mic, spread-uri mai largi, și bagajul emoțional de weekend creează o combinație toxică. Iată ce să faci în schimb."
+ },
+ "1-percent-risk-rule": {
+  "t": "Regula de 1% Risc: Regula Care Ține Traderii Profesioniști în Viață",
+  "d": "Învață de ce traderii profesioniști nu riscă niciodată mai mult de 1% per trade, cum o calculezi și cum îți protejează contul în timpul seriilor de pierderi."
+ },
+ "overtrading-checklist": {
+  "t": "Checklist de Overtrading: 8 Semne Că Ești pe Tilt Fără Să-ți Dai Seama",
+  "d": "Overtrading-ul e ucigașul tăcut de conturi. Învață 8 semne de avertizare concrete că ești pe tilt, psihologia din spatele fiecăruia, și cum să te prinzi înainte să fie făcută dauna."
+ },
+ "position-size-psychological-ceiling": {
+  "t": "Plafonul psihologic al mărimii poziției: de ce 1% se simte diferit la $10k și la $100k",
+  "d": "Procentul tău de risc e identic. Strategia e identică. Atunci de ce ți se prăbușește execuția când tranzacționezi mai mare? Neuroștiința plafonului de mărime și cum îl ridici fără să-ți distrugi contul."
+ },
+ "position-sizing-guide": {
+  "t": "Position Sizing: Cât de Mult Ar Trebui Să Tranzacționezi?",
+  "d": "Position sizing-ul e cea mai subevaluată abilitate din trading. Învață formula exactă pentru a calcula cât să tranzacționezi în funcție de mărimea contului, toleranța la risc și distanța stop loss-ului."
+ },
+ "pre-trade-checklist": {
+  "t": "Pre-Trade Checklist: 10 Lucruri de Verificat Înainte de Fiecare Intrare",
+  "d": "Un pre-trade checklist e cel mai eficient instrument pentru un trading consistent. Iată 10 întrebări de verificat înainte să intri în orice trade — adaptează-le la strategia ta."
+ },
+ "profit-factor-vs-win-rate": {
+  "t": "Profit Factor vs Win Rate: Care Metrică Prezice de Fapt Succesul în Trading?",
+  "d": "Majoritatea traderilor sunt obsedați de win rate. Dar profit factor e un predictor mult mai bun al succesului pe termen lung. Învață ce înseamnă ambele metrici, cum le calculezi și pe care să o optimizezi."
+ },
+ "prop-firm-daily-drawdown-guide": {
+  "t": "Cum să Nu Mai Încalci Niciodată Regula de Daily Drawdown: Ghid de Supraviețuire la Prop Firm",
+  "d": "Regula de daily drawdown omoară mai multe conturi de prop firm decât trade-urile proaste. Află cum folosești un trading journal cu checklist-uri și management al riscului ca să-ți protejezi contul finanțat."
+ },
+ "prop-firm-trading-journal": {
+  "t": "Ucigașii de Conturi Prop Firm: Cum un Trading Journal Îți Salvează Contul Finanțat",
+  "d": "Cele mai multe eșecuri la prop firm nu sunt trade-uri proaste — sunt reguli încălcate. Află cum un trading journal cu calculator de risc și checklist-uri previne încălcarea daily drawdown-ului și îți ține contul finanțat în viață."
+ },
+ "prop-firm-vs-own-money": {
+  "t": "Prop firm sau banii tăi: care drum te face cu adevărat trader?",
+  "d": "Un cont finanțat de 100.000 $ pentru câteva sute de dolari sau un cont mic care e cu adevărat al tău? Rate de promovare, date despre payout-uri, costuri ascunse și psihologia ambelor drumuri — și cum îl alegi pe cel potrivit pentru cine ești acum."
+ },
+ "prospect-theory-trading": {
+  "t": "De Ce Îți Închizi Câștigătorii Prea Devreme și Îți Lași Pierzătorii Să Curgă",
+  "d": "Creierul tău valorează evitarea unei pierderi de $100 de 2.25x mai mult decât câștigul a $100. Această asimetrie biologică e motivul pentru care tai câștigătorii și ții pierzătorii. Neuroștiința și cum o depășești."
+ },
+ "r-multiple-explained": {
+  "t": "R-Multiple Explicat: Cum Măsori Calitatea unui Trade (Nu Doar Profitul)",
+  "d": "R-multiple e cel mai onest mod de a-ți evalua trade-urile. Învață ce înseamnă R, cum îl calculezi și de ce un trade de -$50 poate fi mai bun decât unul de +$200."
+ },
+ "revenge-trading-kill-switch": {
+  "t": "Kill Switch-ul pentru Revenge Trading: Un Protocol pentru Care Eul Tău Viitor Îți Va Mulțumi",
+  "d": "Un protocol concret, pre-programat pentru a opri revenge trading-ul înainte să înceapă. Bazat pe cercetarea despre cortizol, cu reguli automate pe care le setezi când ești calm și le urmezi când ești pe tilt."
+ },
+ "revenge-trading": {
+  "t": "Revenge Trading: Ce Este, De Ce Apare și Cum Rupi Ciclul",
+  "d": "Revenge trading-ul e una dintre cele mai rapide căi de a-ți distruge contul. Înțelege psihologia din spate și învață tehnici practice ca să-l oprești înainte să înceapă."
+ },
+ "scaling-in-vs-scaling-out": {
+  "t": "Scaling In vs Scaling Out: Care Metodă Distruge Mai Puține Conturi?",
+  "d": "De ce scaling out se simte mai bine dar e matematic mai rău pentru majoritatea traderilor. Matematica ascunsă a adăugării la poziții, luării de profituri parțiale, și ce funcționează de fapt."
+ },
+ "scared-money-prop-firm": {
+  "t": "Trading cu „Scared Money\": De Ce Contul Tău Prop de 100k Se Simte ca o Povară",
+  "d": "Dacă îți verifici balanța la fiecare 30 de secunde, ai pierdut deja trade-ul. Neuroștiința trading-ului condus de frică și cum te detașezi de bani pe conturile de prop firm."
+ },
+ "static-vs-trailing-drawdown": {
+  "t": "Static vs Trailing Drawdown: Regula Prop Firm Care Omoară în Tăcere Conturile Finanțate",
+  "d": "Cele mai multe eșecuri la prop firm vin din faptul că traderii nu înțeleg diferența dintre static și trailing drawdown. Află cum se calculează fiecare, de ce trailing drawdown e o capcană și cum supraviețuiești amândurora."
+ },
+ "strategy-is-not-enough": {
+  "t": "Mitul Strategiei Perfecte: De Ce Același Setup Face Un Trader Bogat și Pe Altul Falit",
+  "d": "Doi traderi, aceeași strategie, rezultate opuse. Diferența nu e sistemul — e psihologia, obiceiurile, și execuția sub presiune. Iată ce face de fapt traderii profitabili."
+ },
+ "swing-trading-vs-day-trading": {
+  "t": "Swing Trading vs Day Trading: De Ce Stilul Mai Lent Câștigă de Obicei",
+  "d": "Day trading-ul pare calea rapidă spre profit, dar datele spun altceva. O comparație onestă între swing și day trading — costuri, psihologie, capital și ce stil ți se potrivește vieții."
+ },
+ "10-questions-after-every-trade": {
+  "t": "10 Întrebări Pe Care Orice Trader Ar Trebui Să Și Le Pună După Fiecare Trade",
+  "d": "Întrebările pe care ți le pui după un trade contează mai mult decât rezultatul. Iată 10 întrebări de review post-trade care îți vor accelera dezvoltarea ca trader."
+ },
+ "tilt-recovery-protocol": {
+  "t": "Protocol de Recuperare din Tilt: Ce Fac Traderii de Top în Primele 60 de Minute După o Pierdere Mare",
+  "d": "Un protocol pas cu pas pentru cele 60 de minute critice după o pierdere majoră de trading. Învață secvența exactă pe care o folosesc traderii de top ca să-și revină mental și să-și protejeze capitalul."
+ },
+ "trading-expectancy-explained": {
+  "t": "Trading Expectancy Explicat: Formula Care Îți Spune Dacă Strategia Ta Funcționează",
+  "d": "Expectancy e singurul număr care-ți spune dacă strategia ta de trading e profitabilă pe termen lung. Învață formula, cum o calculezi și ce înseamnă pentru trading-ul tău."
+ },
+ "trading-scams-fake-gurus": {
+  "t": "Lamborghini-ul din thumbnail: cum recunoști țepele din trading și falșii guru înainte să te recunoască ei pe tine",
+  "d": "Americanii au raportat pierderi de 5,7 miliarde de dolari din țepe cu investiții în 2024 — mai mult decât din orice alt tip de fraudă. Cum funcționează falșii guru, grupurile de semnale și „account managerii”, semnalele de alarmă comune și un test de 60 de secunde care îți protejează banii."
+ },
+ "tradingview-kmf-workflow": {
+  "t": "TradingView + K.M.F. Journal: Workflow-ul Perfect pentru un Trader Modern",
+  "d": "Învață workflow-ul pas cu pas folosit de traderii disciplinați: analizezi pe TradingView, execuți pe broker, și jurnalizezi în K.M.F. — workflow-ul complet de trading modern."
+ },
+ "trading-vs-gambling": {
+  "t": "Când Trading-ul Devine Gambling (Și Cum Să Eviți Asta)",
+  "d": "Unde se termină trading-ul și începe gambling-ul? Linia matematică e mai clară decât crezi — iar un trading journal e cel care te ține pe partea corectă a ei."
+ },
+ "weekend-gap-risk": {
+  "t": "Riscul de Gap în Weekend: Cum Îți Protejezi Contul de Surpriza Deschiderii de Luni",
+  "d": "Gap-urile de weekend pot trece prin stop loss-ul tău și să-ți distrugă contul peste noapte. Învață de ce apar, ce instrumente fac cel mai mult gap, și cum să-ți protejezi pozițiile înainte de weekend."
+ },
+ "weekly-trading-review-template": {
+  "t": "Cum Faci un Review Săptămânal de Trading (Cu un Template Complet)",
+  "d": "Un ghid pas cu pas pentru a face un review săptămânal de trading corect. Include un template complet cu întrebări pentru a-ți evalua performanța, disciplina și strategia."
+ },
+ "what-is-kmf-trading-journal": {
+  "t": "Ce este K.M.F. Trading Journal? Aplicatia construita de traderi care s-au saturat de spreadsheet-uri",
+  "d": "K.M.F. Trading Journal este o aplicatie de trading journal pentru Android — incepi cu 7 zile gratuite. Tracking psihologic, tilt detection, lot calculator si statistici avansate — construita de traderi care chiar tranzactioneaza."
+ },
+ "when-to-withdraw-trading-profits": {
+  "t": "Când să-ți retragi profitul din trading (și de ce faptul că nu retragi niciodată îți distruge disciplina)",
+  "d": "Banii pe care nu-i atingi niciodată încetează să pară bani. Devin puncte pe un ecran — și riști cu punctele lucruri cu care n-ai risca niciodată cu cash. De ce retragerea te face un trader mai bun, nu doar mai bogat."
+ },
+ "why-traders-break-their-rules": {
+  "t": "De Ce Îți Încalci Propriile Reguli de Trading — Și Cum Te Oprești",
+  "d": "Știi regulile. Le-ai scris chiar tu. Atunci de ce le tot încalci? Psihologia încălcării regulilor în trading și soluții practice."
+ },
+ "why-traders-fail-at-journaling": {
+  "t": "De Ce 90% Dintre Traderi Eșuează la Jurnalizare (Și Cum Să Fii în Cei 10%)",
+  "d": "Majoritatea traderilor știu că jurnalizarea funcționează dar renunță în câteva săptămâni. Descoperă cele 5 bariere psihologice care omoară obiceiul de jurnalizare și soluții practice pentru fiecare."
+ },
+ "worst-trading-excuses": {
+  "t": "Cele 7 Cele Mai Proaste Scuze Pe Care Și Le Spun Traderii (Și Cum Le Demască Jurnalul Tău)",
+  "d": "Fiecare trader pe pierdere are o scuză preferată. Iată cele mai comune 7, de ce sunt greșite, și cum jurnalizarea trade-urilor demască adevărul pe care ți-l ascunde ego-ul."
+ }
+}

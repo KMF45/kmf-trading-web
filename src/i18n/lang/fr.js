@@ -386,51 +386,51 @@ const fr = {
   },
   "faq": {
     "heading": "Questions fréquentes",
-    "subtitle": "Tout ce que vous devez savoir sur K.M.F. Trading Journal",
+    "subtitle": "Tout ce qu'il faut savoir sur K.M.F. Trading Journal",
     "items": [
       {
         "question": "Qu'est-ce que K.M.F. Trading Journal ?",
-        "answer": "K.M.F. Trading Journal est une application de journal de trading professionnel pour les traders forex, actions et crypto. Elle vous aide à enregistrer vos trades, analyser vos performances avec des statistiques avancées, gérer le risque avec un lot size calculator, suivre vos émotions et votre psychologie de trading, débloquer des récompenses et améliorer votre discipline grâce aux bilans hebdomadaires et aux checklists pré-trade."
+        "answer": "K.M.F. Trading Journal est un journal de trading pour ceux qui tradent le forex, les actions ou les cryptos. Vous notez vos trades, analysez vos résultats, calculez votre risque avec le calculateur de lot et suivez vos émotions. Le bilan hebdomadaire, les checklists et les récompenses vous aident à rester discipliné."
       },
       {
         "question": "K.M.F. Trading Journal est-il gratuit ?",
-        "answer": "Le téléchargement est gratuit et chaque nouvel utilisateur bénéficie de 7 jours gratuits avec un accès complet. Ensuite, ajouter de nouveaux trades nécessite une offre : 5,99 $/mois, 49,99 $/an ou 99,99 $ en un seul paiement pour un accès à vie (le prix exact dans votre devise s'affiche dans l'application). Vos trades restent toujours à vous : consultables et exportables à tout moment, même sans offre."
+        "answer": "Le téléchargement est gratuit, et chaque nouvel utilisateur profite de toutes les fonctionnalités pendant 7 jours. Ensuite, il faut une offre pour ajouter de nouveaux trades : 5,99 $ par mois, 49,99 $ par an ou 99,99 $ en une fois pour un accès à vie (le prix exact dans votre devise s'affiche dans l'appli). Vos trades restent à vous : vous pouvez les consulter et les exporter à tout moment, même sans offre."
       },
       {
-        "question": "Qu'est-ce que l'essai gratuit de 7 jours ?",
-        "answer": "L'essai vous donne 7 jours d'accès complet sur l'offre mensuelle. Résiliez dans Google Play avant la fin et vous ne payez rien ; votre journal reste consultable et exportable. Sans résiliation, l'essai se poursuit en abonnement mensuel."
+        "question": "Comment fonctionne l'essai gratuit de 7 jours ?",
+        "answer": "Vous profitez de l'offre mensuelle complète pendant 7 jours. Si vous résiliez dans Google Play avant la fin, vous ne payez rien et pouvez toujours consulter et exporter votre journal. Sinon, l'essai devient un abonnement mensuel."
       },
       {
-        "question": "Sur quelles plateformes K.M.F. Trading Journal est-il disponible ?",
-        "answer": "K.M.F. Trading Journal est disponible sur les appareils Android (Android 7.0+). Téléchargez-le sur Google Play."
+        "question": "Sur quels appareils fonctionne K.M.F. Trading Journal ?",
+        "answer": "Sur les appareils Android, à partir d'Android 7.0. L'appli se télécharge sur Google Play."
       },
       {
-        "question": "Comment fonctionnent l'emotion tracking et la tilt detection ?",
-        "answer": "Avant et après chaque trade, vous enregistrez votre état émotionnel (Calm, Confident, Anxious, Frustrated, Fearful ou Excited). L'application construit un calendrier heatmap des émotions, détecte les schémas de tilt avec un système d'avertissement à 4 niveaux et utilise le Honesty Mirror pour corréler vos auto-évaluations avec le P/L réel — vous aidant à identifier vos angles morts psychologiques."
+        "question": "Comment fonctionnent le suivi des émotions et la détection du tilt ?",
+        "answer": "Avant et après chaque trade, vous notez ce que vous ressentez : calme, confiance, anxiété, frustration, peur ou excitation. L'appli affiche vos émotions sur un calendrier, vous alerte sur 4 niveaux en cas de tilt et, avec le Honesty Mirror, compare vos auto-évaluations à vos résultats réels. Vous voyez ainsi ce qui vous échappe."
       },
       {
-        "question": "Qu'est-ce que le profil de personnalité du trader ?",
-        "answer": "En se basant sur votre comportement de trading, l'application identifie votre archétype de trader : Sniper (discipliné, faible fréquence), Stoic (calme, basé sur des règles), Momentum Rider (suiveur de tendance), Gambler (entrées risquées) ou Revenge Trader (overtrading émotionnel). Cela vous aide à comprendre vos schémas et à progresser. Vous pouvez aussi faire le test de personnalité de trader gratuit sur le web — 16 questions, neuf archétypes — sur kmfjournal.com/tools/trader-personality-test."
+        "question": "Qu'est-ce que le profil de trader ?",
+        "answer": "D'après votre façon de trader, l'appli détermine votre type : Sniper (discipliné, peu de trades), Stoic (calme, respecte ses règles), Momentum Rider (suit la tendance), Gambler (entrées risquées) ou Revenge Trader (trade sous le coup de l'émotion). De quoi mieux comprendre vos habitudes. Un test gratuit est aussi disponible sur le site, avec 16 questions et neuf profils : kmfjournal.com/tools/trader-personality-test."
       },
       {
-        "question": "Comment fonctionne le système de récompenses et de gamification ?",
-        "answer": "Vous gagnez des XP en enregistrant des trades, complétant des checklists, réalisant des bilans hebdomadaires et maintenant la discipline. Débloquez des badges de bronze, argent et or, construisez des streaks et grimpez quatre niveaux de trader : Novice, Disciplined Trader, Risk Manager et Master Strategist. Cela vous garde motivé et régulier."
+        "question": "Comment fonctionnent les récompenses et les niveaux ?",
+        "answer": "Vous gagnez des XP en notant vos trades, en remplissant vos checklists, en faisant votre bilan hebdomadaire et en respectant vos règles. Vous débloquez des badges de bronze, d'argent et d'or et passez quatre niveaux : Novice, Disciplined Trader, Risk Manager et Master Strategist."
       },
       {
-        "question": "Quelles statistiques K.M.F. Trading Journal suit-il ?",
-        "answer": "L'application suit le win rate, le profit factor, l'expectancy, le R-multiple moyen, le max drawdown, le P/L mensuel, les scores de discipline, les meilleurs et pires trades, les instruments les plus performants, l'évolution du solde et la performance par session (Asian/London/NY)."
+        "question": "Quelles statistiques propose K.M.F. Trading Journal ?",
+        "answer": "Win rate, profit factor, expectancy, R-multiple moyen, drawdown maximal, résultat mensuel, score de discipline, meilleurs et pires trades, instruments les plus rentables, évolution du solde et résultats par session (Asie/Londres/New York)."
       },
       {
         "question": "Puis-je exporter mes données de trading ?",
-        "answer": "Oui, à tout moment et gratuitement : CSV et sauvegarde complète (JSON) de toutes vos données. Les rapports PDF sont inclus dans chaque offre. Votre journal est aussi sauvegardé automatiquement dans le cloud."
+        "answer": "Oui, à tout moment et gratuitement : en CSV ou sous forme de sauvegarde complète (JSON). Les rapports PDF sont inclus dans chaque offre. Votre journal est aussi sauvegardé automatiquement dans le cloud."
       },
       {
-        "question": "K.M.F. Trading Journal dispose-t-il d'un lot size calculator ?",
-        "answer": "Oui. Le lot size calculator intégré vous permet de saisir le solde de votre compte, le pourcentage de risque, l'entry price, le stop loss, le leverage et l'instrument pour calculer la taille de position optimale pour chaque trade."
+        "question": "Y a-t-il un calculateur de lot dans K.M.F. Trading Journal ?",
+        "answer": "Oui. Vous indiquez le solde du compte, le pourcentage de risque, le prix d'entrée, le stop loss, le levier et l'instrument, et l'appli calcule la bonne taille de position."
       },
       {
-        "question": "Quelles langues sont prises en charge ?",
-        "answer": "L'application prend en charge 7 langues : anglais, roumain, russe, japonais, français, allemand et chinois."
+        "question": "Dans quelles langues l'appli est-elle disponible ?",
+        "answer": "En 7 langues : anglais, roumain, russe, japonais, français, allemand et chinois."
       }
     ]
   },
@@ -455,7 +455,7 @@ const fr = {
   },
   "consent": {
     "title": "Nous respectons votre vie privée",
-    "body": "Nous utilisons des cookies analytiques pour comprendre comment les visiteurs utilisent le site. Vous pouvez accepter ou refuser — votre choix est mémorisé.",
+    "body": "Nous utilisons des cookies d'analyse pour comprendre comment le site est utilisé. Vous pouvez accepter ou refuser, nous retiendrons votre choix.",
     "accept": "Accepter",
     "reject": "Refuser",
     "learnMore": "En savoir plus"

@@ -1,6 +1,7 @@
 import { useState, useEffect, useMemo, useCallback, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import Navbar from '../components/landing/Navbar';
+import ToolHero from '../components/common/ToolHero';
 import Footer from '../components/Footer';
 import { getLibraryItems, getLibraryCategories } from '../data/checklistLibrary';
 import { getStarterTemplates } from '../data/checklistTemplates';
@@ -766,22 +767,10 @@ export default function PreTradeChecklistPage() {
     <div className="min-h-screen bg-kmf-bg text-kmf-text-primary">
       <Navbar />
 
-      <main id="main-content" className="pt-24 pb-16">
-        <div className="container mx-auto px-4 sm:px-6 max-w-6xl">
+      <main id="main-content" className="px">
+        <ToolHero title="Pre-Trade Checklist Builder" sub={t.heroP} />
+        <div className="px-tool"><div className="container mx-auto px-4 sm:px-6 max-w-6xl">
 
-          {/* Header — screen only */}
-          <div className="text-center mb-8 print:hidden">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold mb-4" style={{ background: 'rgba(79,195,247,0.1)', color: '#4FC3F7', border: '1px solid rgba(79,195,247,0.2)' }}>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-              {t.badge}
-            </div>
-            <h1 className="text-3xl sm:text-4xl font-bold mb-3">
-              <span className="bg-gradient-to-r from-kmf-accent to-cyan-300 bg-clip-text text-transparent">Pre-Trade Checklist Builder</span>
-            </h1>
-            <p className="text-kmf-text-secondary max-w-2xl mx-auto text-base">
-              {t.heroP}
-            </p>
-          </div>
 
           {/* First-time onboarding — only when user has NOT picked anything yet */}
           {!started && loaded && (
@@ -1051,7 +1040,7 @@ export default function PreTradeChecklistPage() {
               <Link to="/tools/compound-calculator" className="px-3 py-1.5 rounded-lg text-xs text-kmf-text-secondary hover:text-kmf-accent transition-colors" style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.06)' }}>Compound Calculator</Link>
             </div>
           </div>
-        </div>
+        </div></div>
       </main>
 
       {/* Templates modal */}

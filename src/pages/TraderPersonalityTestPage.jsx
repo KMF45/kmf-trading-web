@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { Link, useParams, useNavigate } from 'react-router-dom';
 import Navbar from '../components/landing/Navbar';
+import ToolHero from '../components/common/ToolHero';
 import Footer from '../components/Footer';
 import { TOTAL_QUESTIONS, scoreTest } from '../data/traderPersonalityTest';
 import { localizedQuestions, localizedProfiles, profileBySlugLocalized, getUI } from '../i18n/personalityTest';
@@ -417,8 +418,23 @@ export default function TraderPersonalityTestPage() {
     <div className="min-h-screen bg-kmf-bg text-kmf-text-primary">
       <Navbar />
 
-      <main className="pt-24 pb-20 px-4">
-        <div className="max-w-2xl mx-auto">
+      <main className="px">
+        {(!sharedProfile || leftShared) && phase === 'intro' && (
+          <ToolHero title={<>{t.h1a} <span style={{ color: '#CE93D8' }}>{t.h1accent}</span></>} sub={t.heroP}>
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-4" style={{ marginTop: 30 }}>
+              <button type="button" onClick={() => start('intro')} className="px-btn">{t.startBtn}</button>
+              {answeredCount > 0 && (
+                <button type="button" onClick={() => setPhase('quiz')} className="px-link">{t.resume(answeredCount, TOTAL_QUESTIONS)}</button>
+              )}
+            </div>
+            <div className="flex flex-wrap gap-x-6 gap-y-2" style={{ marginTop: 22, color: '#a9bac4', fontSize: 15 }}>
+              <span>{t.chipTime}</span>
+              <span>{t.chipServer}</span>
+              <span>{t.chipSignup}</span>
+            </div>
+          </ToolHero>
+        )}
+        <div className={`max-w-2xl mx-auto px-4 pb-20 ${phase === 'intro' && (!sharedProfile || leftShared) ? 'pt-2' : 'pt-28'}`}>
 
           {/* ── SHARED RESULT (someone sent you their archetype) ── */}
           {sharedProfile && !leftShared && phase === 'intro' && (
@@ -480,37 +496,6 @@ export default function TraderPersonalityTestPage() {
           {/* ── INTRO ── */}
           {(!sharedProfile || leftShared) && phase === 'intro' && (
             <div className="kmf-anim-qin text-center">
-              <span className="inline-block text-xs font-semibold tracking-wider uppercase text-kmf-accent bg-kmf-accent/10 border border-kmf-accent/20 rounded-full px-3 py-1 mb-5">
-                {t.badge}
-              </span>
-              <h1 className="text-3xl sm:text-4xl font-bold mb-4 leading-tight">
-                {t.h1a} <span className="text-kmf-accent">{t.h1accent}</span>
-              </h1>
-              <p className="text-kmf-text-secondary text-lg mb-6 max-w-xl mx-auto">
-                {t.heroP}
-              </p>
-
-              <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-kmf-text-secondary mb-8">
-                <span>{t.chipTime}</span>
-                <span>{t.chipServer}</span>
-                <span>{t.chipSignup}</span>
-              </div>
-
-              <button
-                onClick={() => start('intro')}
-                className="inline-flex items-center gap-2 bg-kmf-accent hover:bg-kmf-accent/90 text-kmf-bg font-semibold text-lg px-8 py-4 rounded-xl transition-all hover:scale-[1.03] active:scale-95 shadow-lg shadow-kmf-accent/20"
-              >
-                {t.startBtn}
-              </button>
-
-              {answeredCount > 0 && (
-                <div className="mt-4">
-                  <button onClick={() => setPhase('quiz')} className="text-sm text-kmf-accent underline underline-offset-2">
-                    {t.resume(answeredCount, TOTAL_QUESTIONS)}
-                  </button>
-                </div>
-              )}
-
               <div className="mt-10 grid sm:grid-cols-3 gap-3 text-left">
                 {t.cards.map(([e, title, d]) => (
                   <div key={title} className="bg-kmf-panel border border-white/5 rounded-xl p-4">

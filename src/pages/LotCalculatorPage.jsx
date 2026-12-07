@@ -1,6 +1,7 @@
 import { useState, useMemo, useEffect, useCallback, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import Navbar from '../components/landing/Navbar';
+import ToolHero from '../components/common/ToolHero';
 import Footer from '../components/Footer';
 import { calculateLotSize } from '../utils/calculations';
 import { CATEGORIES, ALL_INSTRUMENTS, CUSTOM_INSTRUMENT } from '../data/instruments';
@@ -637,28 +638,11 @@ export default function LotCalculatorPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: t.faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://kmfjournal.com/' }, { '@type': 'ListItem', position: 2, name: 'Tools', item: 'https://kmfjournal.com/tools' }, { '@type': 'ListItem', position: 3, name: 'Lot Size Calculator', item: PAGE_URL }] }) }} />
 
-      <main id="main-content" className="bg-kmf-bg min-h-screen pt-24 pb-20 px-4 sm:px-6">
-        <div className="max-w-7xl mx-auto">
+      <main id="main-content" className="px">
+        <ToolHero title="Lot Size Calculator" sub={t.heroP} />
+        <div className="px-tool px-4 sm:px-6"><div className="max-w-7xl mx-auto">
 
-          {/* Breadcrumb */}
-          <nav className="mb-6 text-sm text-kmf-text-tertiary" aria-label="Breadcrumb">
-            <Link to="/" className="hover:text-kmf-accent transition-colors">{t.home}</Link>
-            <span className="mx-2">/</span>
-            <span className="text-kmf-text-secondary">{t.tools}</span>
-            <span className="mx-2">/</span>
-            <span className="text-kmf-text-secondary">{t.breadcrumbTool}</span>
-          </nav>
 
-          {/* Header */}
-          <div className="text-center mb-10 animate-fadeIn">
-            <h1 className="text-4xl sm:text-5xl font-bold mb-4" style={{ letterSpacing: '-0.02em' }}>
-              <span className="gradient-text">Lot Size</span>{' '}
-              <span className="text-kmf-text-primary">Calculator</span>
-            </h1>
-            <p className="text-kmf-text-secondary max-w-2xl mx-auto text-lg">
-              {t.heroP}
-            </p>
-          </div>
 
           {/* ═══ CALCULATOR ═══ */}
           <div className="rounded-2xl overflow-hidden mb-4" style={{ background: 'rgba(26,29,36,0.5)', border: '1px solid rgba(255,255,255,0.06)' }}>
@@ -923,7 +907,7 @@ export default function LotCalculatorPage() {
             </div>
           </div>
 
-        </div>
+        </div></div>
       </main>
 
       <Footer />
