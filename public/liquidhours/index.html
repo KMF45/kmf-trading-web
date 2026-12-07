@@ -71,7 +71,9 @@ header nav a:hover{color:var(--ink)}
 .dial canvas{position:absolute;inset:0;width:100%;height:100%}
 .hub{position:absolute;inset:0;display:grid;place-content:center;text-align:center;pointer-events:none}
 .hub b{font-size:5cqw;font-weight:600;font-stretch:108%;line-height:1;font-variant-numeric:tabular-nums}
-.hub span{font-size:max(13px,2.3cqw);color:var(--soft);line-height:1.2;margin-top:1cqw}
+
+.hub.shut b{font-size:3.7cqw;line-height:1.15;max-width:5.6em;margin:auto}
+.hub span{max-width:25cqw;font-size:max(13px,2.3cqw);color:var(--soft);line-height:1.2;margin-top:1cqw}
 @media(hover:hover){.dial canvas{cursor:grab}.dial canvas:active{cursor:grabbing}}
 
 .strip{margin-top:48px;position:relative}
@@ -80,6 +82,7 @@ header nav a:hover{color:var(--ink)}
 .lane{position:relative;height:58px;border-radius:12px;background:#0a1120;overflow:hidden}
 .seg{position:absolute;inset-block:0;background:var(--c);opacity:.36;transition:opacity .6s}
 .on .seg{opacity:1}
+.strip.shut .seg{filter:grayscale(.85)}
 .row small{position:relative;z-index:1;background:var(--bg);width:max-content;max-width:100%;padding-right:8px;grid-column:2;font-size:15px;color:var(--soft);font-variant-numeric:tabular-nums;padding-top:3px}
 .strip h3{font-size:22px;font-weight:600;margin:34px 0 16px;background:var(--bg);position:relative;z-index:1;width:max-content;padding-right:14px}
 [hidden]{display:none!important}
@@ -154,7 +157,7 @@ footer nav a{padding:10px 0}
 .stick{top:52svh;height:48svh;padding:20px 12px 12px;justify-content:center;background:radial-gradient(circle at 50% 55%,color-mix(in srgb,var(--tint) 26%,transparent),transparent 68%),linear-gradient(transparent,#060b14 44px)}
 .dialcol{padding-top:52svh}
 .dial{width:min(100%,calc(48svh - 32px))}
-.hub b{font-size:5.2cqw}.hub span{font-size:13px;max-width:26cqw}
+.hub b{font-size:5.2cqw}.hub.shut b{font-size:4.6cqw}.hub span{font-size:13px;max-width:26cqw}
 .row{grid-template-columns:1fr}.row small{grid-column:1;order:2}.row>b{padding-bottom:4px}.lane{height:40px}
 .nowbox{left:0}.axis{margin-left:0}
 .alerts .wrap,.pairs,.end .wrap{grid-template-columns:minmax(0,1fr)}
@@ -181,8 +184,8 @@ footer nav a{padding:10px 0}
 <section class="track" id="track">
 <div class="days">
 <article><h1 data-ro="Ce piață forex e deschisă acum?">Which forex market is open now?</h1><p class="live" id="live"></p><a class="cta play"><svg aria-hidden="true"><use href="#pl"/></svg><span data-ro="Ia-o de pe Google Play">Get it on Google Play</span></a></article>
-<article data-s="0"><h2 data-ro="Sydney începe ziua în liniște">Sydney starts the day quietly</h2><p class="hrs" style="--c:var(--syd)"></p><p data-ro="Mișcări mici, spread-uri mai largi. Perechile cu AUD și NZD sunt cele mai active.">Small ranges and wider spreads. AUD and NZD pairs see most of the action.</p></article>
-<article data-s="0,1"><h2 data-ro="Sydney și Tokyo se suprapun">Sydney and Tokyo overlap</h2><p class="hrs" style="--c:var(--gold)"></p><p data-ro="Suprapunerea asiatică. Lichiditatea e moderată, iar prețul rămâne des într-un interval. Aici contează perechile cu JPY, AUD și NZD.">The Asian overlap. Liquidity is moderate and prices often stay in a range. JPY, AUD and NZD pairs are the ones to watch.</p></article>
+<article data-s="0"><h2 data-ro="Sydney începe ziua în liniște">Sydney starts the day quietly</h2><p class="hrs" style="--c:var(--syd)"></p><p data-ro="De obicei, mișcări mici și spread-uri mai largi. Știrile din Australia și Noua Zeelandă mișcă perechile cu AUD și NZD.">Usually small ranges and wider spreads. News from Australia and New Zealand moves AUD and NZD pairs.</p></article>
+<article data-s="0,1"><h2 data-ro="Sydney și Tokyo se suprapun">Sydney and Tokyo overlap</h2><p class="hrs" style="--c:var(--gold)"></p><p data-ro="Suprapunerea asiatică. Lichiditatea e moderată, iar prețul rămâne des într-un interval. Cele mai multe știri din Japonia și Australia apar în acest interval.">The Asian overlap. Liquidity is moderate and prices often stay in a range. Most Japanese and Australian news lands in these hours.</p></article>
 <article data-s="1"><h2 data-ro="Tokyo pune yenul în mișcare">Tokyo gets the yen moving</h2><p class="hrs" style="--c:var(--tok)"></p><p data-ro="Perechile cu JPY prind viteză. Începutul luminos al fiecărui arc este kill zone, primele două ore ale sesiunii.">JPY pairs pick up. The brighter start of every arc is the kill zone, the session’s first two hours.</p></article>
 <article data-s="1,2"><h2 data-ro="Tokyo predă ștafeta Londrei">Tokyo hands over to London</h2><p class="hrs" style="--c:var(--gold)"></p><p data-ro="O suprapunere scurtă, la deschiderea Londrei. Volatilitatea crește adesea când intră traderii europeni, cu EUR/JPY și GBP/JPY în prim-plan.">A short overlap around the London open. Volatility often picks up as European traders arrive, with EUR/JPY and GBP/JPY in focus.</p></article>
 <article data-s="2"><h2 data-ro="Londra trezește piața">London wakes the market up</h2><p class="hrs" style="--c:var(--lon)"></p><p data-ro="Lichiditatea crește și spread-urile se strâng. Ora de vară se ajustează singură, deci deschiderea e corectă și în săptămânile în care Londra și New York o schimbă la date diferite.">Liquidity builds and spreads tighten. Daylight saving is handled for you, even in the weeks when London and New York change on different dates.</p></article>
@@ -230,6 +233,11 @@ const parts=(z,t)=>{fm[z]??=new Intl.DateTimeFormat('en-US',{timeZone:z,hourCycl
 const off=(z,t)=>{const p=parts(z,t);return Math.round((Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute)-Math.floor(t/MIN)*MIN)/MIN)};
 const market=t=>{const p=parts('America/New_York',t);if((p.month==='1'&&p.day==='1')||(p.month==='12'&&p.day==='25'))return false;if(p.weekday==='Sat')return false;if(p.weekday==='Sun')return +p.hour>=17;if(p.weekday==='Fri')return +p.hour<17;return true};
 let st={};
+const wk=d=>d==='Sat'||d==='Sun';
+const openAt=(i,t)=>{if(!market(t))return false;const p=parts(S[i].z,t);return !wk(p.weekday)&&+p.hour>=S[i].o&&+p.hour<S[i].o+9};
+// first moment after now when test() holds inside a daily window that starts at u minutes UTC
+const nextAt=(test,u,len)=>{const n=Date.now(),d=new Date(),b=Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate());for(let k=-1;k<9;k++)for(let q=0;q<len;q+=30){const x=b+(k*DAY+u+q)*MIN;if(x>n&&test(x))return x}return n};
+const wait=x=>Math.max(0,Math.ceil((x-Date.now())/MIN));
 const lm=()=>{const d=new Date();return d.getHours()*60+d.getMinutes()+d.getSeconds()/60};
 const inS=(i,m)=>mod(m-st.a[i],DAY)<540;
 function compute(){
@@ -237,26 +245,27 @@ function compute(){
  st.utc=S.map(s=>mod(s.o*60-off(s.z,t),DAY));
  st.a=st.utc.map(u=>mod(u+lo,DAY));
  st.mk=market(t);st.m=Math.floor(lm());
- st.open=S.map((s,i)=>st.mk&&inS(i,st.m));
+ st.open=S.map((s,i)=>openAt(i,t));st.nx=S.map((s,i)=>st.open[i]?0:nextAt(x=>openAt(i,x),st.utc[i],540));
  st.ov=[];for(let i=0;i<4;i++)for(let j=i+1;j<4;j++){const d=mod(st.a[j]-st.a[i],DAY),e=mod(st.a[i]-st.a[j],DAY);if(d<540)st.ov.push({k:i+','+j,i,j,a:st.a[j],len:540-d});else if(e<540)st.ov.push({k:i+','+j,i,j,a:st.a[i],len:540-e})}
  st.ov.sort((x,y)=>mod(x.a-st.a[1],DAY)-mod(y.a-st.a[1],DAY));
- for(const o of st.ov)o.on=st.open[o.i]&&st.open[o.j];
+ for(const o of st.ov){o.on=st.open[o.i]&&st.open[o.j];o.nx=o.on?0:nextAt(x=>openAt(o.i,x)&&openAt(o.j,x),mod(o.a-lo,DAY),o.len)}
  st.re=0;
- if(!st.mk){let x=Math.ceil(t/(15*MIN))*15*MIN;for(let i=0;i<500&&!market(x);i++)x+=15*MIN;st.re=Math.ceil((x-t)/MIN)}
+ if(!st.mk){let x=Math.ceil(t/(15*MIN))*15*MIN;for(let i=0;i<500&&!market(x);i++)x+=15*MIN;st.re=Math.ceil((x-t)/MIN);st.reT=x}
 }
-const left=i=>st.open[i]?540-mod(st.m-st.a[i],DAY):mod(st.a[i]-st.m,DAY);
-function nextOpen(u){const t=Date.now(),d=new Date();const b=Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate());for(let k=0;k<9;k++){const x=b+k*DAY*MIN+u*MIN;if(x>t&&market(x))return new Date(x)}return new Date(t)}
+const left=i=>st.open[i]?540-mod(st.m-st.a[i],DAY):wait(st.nx[i]);
+const nextOpen=i=>new Date(i===4?nextAt(x=>openAt(2,x)&&openAt(3,x),st.utc[3],240):nextAt(x=>openAt(i,x)&&+parts(S[i].z,x).hour===S[i].o,st.utc[i],30));
 
 // text that changes every minute
 let sel=2,mins=15,pair='EUR/USD';
 const ovn=o=>o.k==='0,3'?'New York + Sydney':nm(S[o.i])+' + '+nm(S[o.j]);
 const row=i=>bar(nm(S[i]),S[i].c,st.a[i],540,st.open[i],left(i));
-const orow=o=>bar(ovn(o),GOLD,o.a,o.len,o.on,o.on?o.len-mod(st.m-o.a,DAY):mod(o.a-st.m,DAY));
+const orow=o=>bar(ovn(o),GOLD,o.a,o.len,o.on,o.on?o.len-mod(st.m-o.a,DAY):wait(o.nx));
 const bar=(name,c,a,len,on,rest)=>{const e=a+len,seg=(x,y)=>`<i class="seg" style="left:${x/14.4}%;width:${(y-x)/14.4}%"></i>`;
- return `<div class="row ${on?'on':''}" style="--c:${c}"><b>${name}</b><div class="lane">${e>DAY?seg(a,DAY)+seg(0,e-DAY):seg(a,e)}</div><small>${hm(a)} – ${hm(e)}${st.mk?', '+(on?T('ends in ','se termină în '):T('starts in ','începe în '))+dur(rest):''}</small></div>`};
+ return `<div class="row ${on?'on':''}" style="--c:${c}"><b>${name}</b><div class="lane">${e>DAY?seg(a,DAY)+seg(0,e-DAY):seg(a,e)}</div><small>${hm(a)} – ${hm(e)}${', '+(on?T('ends in ','se termină în '):T('starts in ','începe în '))+dur(rest)}</small></div>`};
+const reW=()=>{const d=new Date(st.reT),w=new Intl.DateTimeFormat(ro?'ro':'en',{weekday:'long'}).format(d),h=hm(d.getHours()*60+d.getMinutes());return T(`${w} at ${h}`,`${w} la ${h}`)};
 function tell(){
  const o=S.map((s,i)=>i).filter(i=>st.open[i]);
- if(!st.mk)return T(`None. Forex is closed, and it reopens in ${dur(st.re)}.`,`Niciuna. Forex e închis și se redeschide în ${dur(st.re)}.`);
+ if(!st.mk)return T(`The market is closed. It opens ${reW()}, in ${dur(st.re)}.`,`Piața este închisă. Se deschide ${reW()}, în ${dur(st.re)}.`);
  if(!o.length){const i=[0,1,2,3].sort((x,y)=>left(x)-left(y))[0];return T(`None for the moment. ${S[i].n} opens in ${dur(left(i))}.`,`Niciuna pe moment. ${S[i].r} se deschide în ${dur(left(i))}.`)}
  const first=o.reduce((x,y)=>left(y)<left(x)?y:x),list=o.map(i=>nm(S[i])),txt=list.length>1?list.slice(0,-1).join(', ')+T(' and ',' și ')+list.at(-1):list[0];
  return o.length>1?T(`${txt}. ${S[first].n} closes first, in ${dur(left(first))}.`,`${txt}. ${S[first].r} se închide prima, în ${dur(left(first))}.`):T(`${txt}, for another ${dur(left(first))}.`,`${txt}, încă ${dur(left(first))}.`);
@@ -265,21 +274,21 @@ function render(){
  compute();
  $('live').textContent=tell();
  all('.days [data-s]').forEach(e=>{const k=e.dataset.s,o=st.ov.find(x=>x.k===k),two=k.length>1;e.hidden=two&&!o;if(e.hidden)return;const a=two?o.a:st.a[k],b=a+(two?o.len:540);e.querySelector('.hrs').textContent=T(`${hm(a)} to ${hm(b)}, your time`,`${hm(a)} – ${hm(b)}, ora ta`)});
- $('strip').innerHTML=S.map((s,i)=>row(i)).join('')+`<h3>${T('Overlaps','Suprapuneri')}</h3>`+st.ov.map(orow).join('')+`<div class="nowbox"><i class="now" style="left:${st.m/14.4}%"></i></div>`;
+ $('strip').classList.toggle('shut',!st.mk);$('strip').innerHTML=S.map((s,i)=>row(i)).join('')+`<h3>${T('Overlaps','Suprapuneri')}</h3>`+st.ov.map(orow).join('')+`<div class="nowbox"><i class="now" style="left:${st.m/14.4}%"></i></div>`;
  $('st').textContent=hm(st.m);
  const day=new Intl.DateTimeFormat(ro?'ro':'en',{weekday:'long'}).format(new Date());
- const act=st.ov.find(o=>o.k==='2,3'&&o.on)||st.ov.find(o=>o.on),both=!!act,nx=[...st.ov].sort((x,y)=>mod(x.a-st.m,DAY)-mod(y.a-st.m,DAY))[0],toOv=nx?mod(nx.a-st.m,DAY):0;
+ const act=st.ov.find(o=>o.k==='2,3'&&o.on)||st.ov.find(o=>o.on),both=!!act,nx=st.ov.filter(o=>!o.on).sort((x,y)=>x.nx-y.nx)[0],toOv=nx?wait(nx.nx):0;
  $('wid').innerHTML=`<div class="top"><div><b>${hm(st.m)}</b><span class="soft">${day}</span></div><span class="pill" style="color:${st.mk?'#36d399':'#ff7b7b'};background:${st.mk?'#36d39926':'#ff5c5c26'}">${st.mk?'OPEN':'CLOSED'}</span></div>`+S.map((s,i)=>`<div class="wr ${st.open[i]?'on':''}" style="--c:${s.c}"><i></i><span>${s.n}</span><em>${st.mk?(st.open[i]?'Open':'Closed'):'—'}</em><span>${st.mk?dur(left(i)):''}</span></div>`).join('')+`<div class="ft"${both?' style="color:#ffd93d;font-weight:600"':''}>${!st.mk?T('Market opens in ','Piața se deschide în ')+dur(st.re):both?ovn(act):T('Next overlap in ','Următorul overlap în ')+dur(toOv)}</div>`;
  notif(false);
 }
 function notif(anim){
- const ov=sel===4,x=nextOpen(ov?st.utc[3]:st.utc[sel]),at=new Date(+x-mins*MIN),mi=mins+T(' minutes',mins>19?' de minute':' minute');
+ const ov=sel===4,x=nextOpen(sel),at=new Date(+x-mins*MIN),mi=mins+T(' minutes',mins>19?' de minute':' minute');
  $('nt').textContent=ov?T('London + New York Overlap','Overlap Londra + New York'):nm(S[sel]);
  $('nm').textContent=ov?T('Maximum liquidity in ','Lichiditate maximă în ')+mi:T('Opens in ','Se deschide în ')+mi;
- $('nd').textContent=new Intl.DateTimeFormat(ro?'ro':'en',{weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(at);
+ $('nd').textContent=new Intl.DateTimeFormat(ro?'ro':'en',{weekday:'short',hour:'2-digit',minute:'2-digit',hour12:h12}).format(at);
  if(anim&&!calm)$('note').animate([{transform:'translateY(-130px) scale(.92)',opacity:0},{transform:'translateY(9px) scale(1.01)',opacity:1,offset:.6},{transform:'none'}],{duration:620,easing:'cubic-bezier(.2,.8,.3,1)'});
 }
-const P='EUR/USD:1143 GBP/USD:1143 USD/JPY:2323 USD/CHF:1133 USD/CAD:1123 AUD/USD:3222 NZD/USD:3212 EUR/GBP:1141 EUR/JPY:1332 GBP/JPY:1343 EUR/CHF:1132 EUR/AUD:3232 EUR/CAD:1133 GBP/AUD:3242 GBP/CAD:1133 AUD/CAD:3222 AUD/JPY:3321 CAD/JPY:1223 CHF/JPY:1232 NZD/JPY:3311 XAU/USD:1234 XAG/USD:1234 XPT/USD:1133 XPD/USD:1133 XAU/EUR:1243 US30:1134 SPX500:1134 NAS100:1134 DE40:1142 UK100:1142 JP225:2411 AUS200:4211 FR40:1142 ES35:1142 HK50:2411 USOIL:1234 UKOIL:1243 NATGAS:1124'.split(' ').map(x=>x.split(':'));
+const P='EUR/USD:1143 GBP/USD:1143 USD/JPY:2333 USD/CHF:1133 USD/CAD:1123 AUD/USD:2232 NZD/USD:2232 EUR/GBP:1141 EUR/JPY:1332 GBP/JPY:1343 EUR/CHF:1132 EUR/AUD:3232 EUR/CAD:1133 GBP/AUD:3242 GBP/CAD:1133 AUD/CAD:2232 AUD/JPY:2332 CAD/JPY:1223 CHF/JPY:1232 NZD/JPY:2332 XAU/USD:1234 XAG/USD:1234 XPT/USD:1133 XPD/USD:1133 XAU/EUR:1243 US30:1134 SPX500:1134 NAS100:1134 DE40:1142 UK100:1142 JP225:3432 AUS200:4211 FR40:1142 ES35:1142 HK50:2411 USOIL:1234 UKOIL:1243 NATGAS:1124'.split(' ').map(x=>x.split(':'));
 function chips(){
  $('cs').innerHTML=[...S,{n:'London + New York',r:'Londra + New York',c:GOLD}].map((s,i)=>`<button data-i="${i}" style="--c:${s.c}" aria-pressed="${i===sel}">${nm(s)}</button>`).join('');
  $('cm').innerHTML=[5,10,15,30].map(m=>`<button data-m="${m}" aria-pressed="${m===mins}">${m} min</button>`).join('');
@@ -306,7 +315,7 @@ setInterval(()=>{if(Math.floor(lm())!==st.m)render()},1000);
 
 // the dial
 const cv=$('cv'),g=cv.getContext('2d'),track=$('track'),arts=all('.days article');
-let W=0,lit=[.4,.4,.4,.4],goldA=0,cur=null,drag=null,dragEnd=0,t0=performance.now(),last=t0,seen=true,run=false;
+let W=0,lit=[.4,.4,.4,.4],goldA=0,grey=st.mk?0:1,cur=null,drag=null,dragEnd=0,t0=performance.now(),last=t0,seen=true,run=false;
 const dots=[];for(let i=0;i<4;i++)for(let j=0;j<46;j++)dots.push({i,u:Math.random(),y:Math.random()*2-1,v:.02+Math.random()*.05,s:.6+Math.random()*1.3});
 const ang=m=>m/DAY*Math.PI*2-Math.PI/2;
 function target(){
@@ -334,19 +343,20 @@ function draw(now){
  const fg=g.createRadialGradient(0,-R*.3,0,0,0,R);fg.addColorStop(0,'#101d30');fg.addColorStop(.7,'#0a1220');fg.addColorStop(1,'#060b13');
  g.fillStyle=fg;g.beginPath();g.arc(0,0,R,0,7);g.fill();
  const rim=g.createLinearGradient(0,-R,0,R);rim.addColorStop(0,'#5b7da8');rim.addColorStop(.5,'#1a2840');rim.addColorStop(1,'#304868');arc(R,0,7,1.6*k,rim,1);
- const op=S.map((s,i)=>hl?hl.includes(i):drag!==null?inS(i,m):st.open[i]),acts=st.ov.filter(o=>op[o.i]&&op[o.j]&&(hl||mod((drag!==null?m:real)-o.a,DAY)<o.len)),both=acts.length>0;
+ grey+=((mk?0:1)-grey)*(calm?1:Math.min(1,dt*4));const op=S.map((s,i)=>hl?hl.includes(i):drag!==null?inS(i,m):st.open[i]),acts=st.ov.filter(o=>op[o.i]&&op[o.j]&&(hl||mod((drag!==null?m:real)-o.a,DAY)<o.len)),both=acts.length>0;
  goldA+=((both?1:0)-goldA)*Math.min(1,dt*4);
  const pulse=calm?.5:.5+.5*Math.sin(now/(both?420:900));
+ cv.style.filter=grey>.01?`grayscale(${grey.toFixed(2)}) brightness(${(1-grey*.12).toFixed(2)})`:'';
  S.forEach((s,i)=>{
-  const to=intro<1?.85:op[i]?1:mk?.26:.62;lit[i]+=(to-lit[i])*(calm?1:Math.min(1,dt*4));
+  const to=mk?(intro<1?.85:op[i]?1:.26):.3;lit[i]+=(to-lit[i])*(calm?1:Math.min(1,dt*4));
   const r=rc(i),a=ang(st.a[i]),q=calm?1:1-(1-Math.max(0,Math.min(1,(now-t0-i*160)/1300)))**4,b=a+Math.PI*.75*q,hot=Math.max(0,(lit[i]-.45)/.55);
   arc(r,0,7,rw,s.c,.06);
   if(hot>0)for(let z=3;z;z--)arc(r,a,b,rw+z*(4+pulse*3)*k,s.c,.07*hot);
   arc(r,a,b,rw-k,s.c,lit[i]);
-  if(q>.9)arc(r,a,a+Math.PI/6,rw-k,'#fff',op[i]?.24+pulse*.08:.08);
+  if(q>.9&&mk)arc(r,a,a+Math.PI/6,rw-k,'#fff',op[i]?.24+pulse*.08:.08);
   arc(r+rw/2-1.2*k,a,b,1.2*k,'#fff',.08+.22*hot);arc(r-rw/2+1.5*k,a,b,2*k,'#000',.2);
  });
- if(intro>.5)for(const o of st.ov){const a=ang(o.a),z1=a+o.len/DAY*Math.PI*2,on=acts.includes(o);
+ if(intro>.5&&mk)for(const o of st.ov){const a=ang(o.a),z1=a+o.len/DAY*Math.PI*2,on=acts.includes(o);
   arc(inner,a,z1,2.6*k,GOLD,on?1:.38,'round');if(!on)continue;
   for(let z=4;z;z--)arc(inner,a,z1,(3+z*4)*k,GOLD,.06*goldA*(1+pulse),'round');
   for(const x of[a,z1]){g.globalAlpha=goldA*.8;g.strokeStyle=GOLD;g.lineWidth=1.2*k;g.beginPath();g.moveTo(inner*Math.cos(x),inner*Math.sin(x));g.lineTo(138*k*Math.cos(x),138*k*Math.sin(x));g.stroke();g.globalAlpha=1}}
@@ -364,11 +374,12 @@ function draw(now){
  for(let z=0;z<26;z++)arc(95*k,a-(z+1)*.011,a-z*.011,88*k,'#fff',.075*(1-z/26));
  const hand=(x,col,w)=>{g.strokeStyle=col;g.lineWidth=w;g.lineCap='round';g.beginPath();g.moveTo(inner*c+x,inner*n+x);g.lineTo(140*k*c+x,140*k*n+x);g.stroke()};
  hand(2*k,'#0008',3*k);hand(0,'#fff',2.2*k);
- const hc=both?GOLD:S[op.lastIndexOf(true)]?.c||'#4a9fff';
+ const hc=both?GOLD:S[op.lastIndexOf(true)]?.c||(mk?'#4a9fff':'#7b8fa6');
  // coloured marker: the part of the day being explored. White hand: always the device's time.
  const x=live?a:ang(m),mx=140*k*Math.cos(x),my=140*k*Math.sin(x);
  g.fillStyle=hc;g.globalAlpha=.3;g.beginPath();g.arc(mx,my,(7+pulse*3)*k,0,7);g.fill();g.globalAlpha=1;g.beginPath();g.arc(mx,my,4.5*k,0,7);g.fill();
- const D=new Date(),H=D.getHours(),ex=drag!==null,tx=ex?hm(m).replace(/ .M/,''):(h12?H%12||12:p2(H))+':'+p2(D.getMinutes())+':'+p2(D.getSeconds()),lb=ex?T('preview','previzualizare'):T('your time','ora ta')+(h12?(H<12?', AM':', PM'):'');
+ const D=new Date(),H=D.getHours(),ex=drag!==null,shut=!st.mk,clk=(h12?H%12||12:p2(H))+':'+p2(D.getMinutes())+':'+p2(D.getSeconds()),tx=ex?hm(m).replace(/ .M/,''):shut?T('Market closed','Piață închisă'):clk,lb=ex?T('preview','previzualizare'):shut?T('Opens in ','Se deschide în ')+dur(st.re):T('your time','ora ta')+(h12?(H<12?', AM':', PM'):'');
+ $('hub').parentNode.classList.toggle('shut',shut&&!ex);
  if($('hub').textContent!==tx)$('hub').textContent=tx;
  if($('hubn').textContent!==lb)$('hubn').textContent=lb;
  if(track.dataset.c!==hc){track.dataset.c=hc;track.style.setProperty('--tint',hc)}
