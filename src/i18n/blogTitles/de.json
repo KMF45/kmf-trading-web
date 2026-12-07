@@ -67,6 +67,10 @@
   "t": "Reichen 100 $, um Forex zu traden? Die brutale Wahrheit",
   "d": "Kann man mit 100 $ wirklich Forex traden? Echte Mathematik zu Lot-Sizes, Zinseszins und Risk of Ruin — ohne Guru-Märchen. Was 100 $ kann und was nicht."
  },
+ "leverage-vs-margin": {
+  "t": "Hebel oder Margin: Was ist der Unterschied, und was leert Konten wirklich?",
+  "d": "Hebel und Margin sind zwei Seiten derselben Sache, und keine davon bestimmt, wie viel du pro Pip verlierst. Einfach erklärt, mit Rechenbeispielen, Margin Call und den Limits in EU und USA."
+ },
  "lotto-ticket-syndrome": {
   "t": "Das „Lotto-Ticket\"-Syndrom: Warum du nach einem großen Gewinn das Risiko erhöhst",
   "d": "Nach einem großen Gewinn wird dein Gehirn von Dopamin geflutet und du fühlst dich unbesiegbar. Dann verdoppelst du dein Risiko und verlierst den Wochengewinn in einem Trade. Die Neurowissenschaft der Post-Win-Euphorie."
@@ -191,6 +195,10 @@
   "t": "Was ist K.M.F. Trading Journal? Die App, gebaut von Tradern, die genug von Tabellen hatten",
   "d": "K.M.F. Trading Journal ist eine Android-App für Forex-, Aktien- & Krypto-Trader — starte mit 7 Tagen gratis. Psychologie-Tracking, Tilt-Erkennung, Lot-Rechner und fortgeschrittene Statistiken — gebaut von Tradern, die wirklich traden."
  },
+ "what-to-track-in-a-trading-journal": {
+  "t": "Was gehört ins Trading-Journal? 9 Dinge, die zählen, und 5, die du weglassen kannst",
+  "d": "Viele Trading-Journale scheitern, weil sie zu viel verlangen. Diese 9 Dinge lohnen sich bei jedem Trade, 5 kannst du dir sparen. Mit einem vollständigen Beispiel."
+ },
  "when-to-withdraw-trading-profits": {
   "t": "Wann du Trading-Gewinne abheben solltest (und warum Nie-Abheben still deine Disziplin ruiniert)",
   "d": "Geld, das du nie anfasst, fühlt sich irgendwann nicht mehr wie Geld an. Es wird zu Punkten auf einem Bildschirm — und mit Punkten gehst du Risiken ein, die du mit Bargeld nie eingehen würdest. Warum Abheben dich zu einem besseren Trader macht, nicht nur zu einem reicheren."
@@ -206,5 +214,9 @@
  "worst-trading-excuses": {
   "t": "Die 7 schlimmsten Ausreden, die Trader sich erzählen (und wie dein Journal sie entlarvt)",
   "d": "Jeder verlierende Trader hat eine Lieblingsausrede. Hier sind die 7 häufigsten, warum sie falsch sind und wie das Journaling deiner Trades die Wahrheit aufdeckt, die dein Ego versteckt."
+ },
+ "year-end-trading-review": {
+  "t": "Trading-Jahresrückblick: Was 2026 dir verrät, bevor du 2027 wieder Geld riskierst",
+  "d": "Dein Kontostand ist dieses Jahr gestiegen. Aber hast du wirklich Geld verdient? Sieben Fragen mit Rechenbeispielen zeigen, wie dein Trading-Jahr tatsächlich war."
  }
 }

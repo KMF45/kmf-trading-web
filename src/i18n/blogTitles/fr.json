@@ -67,6 +67,10 @@
   "t": "100 $ suffisent-ils pour trader le forex ? La vérité brutale",
   "d": "Peux-tu vraiment trader le forex avec 100 $ ? Les vraies maths sur les tailles de lot, la croissance composée et le risque de ruine — sans les contes de fées des gourous. Ce que 100 $ peuvent et ne peuvent pas faire."
  },
+ "leverage-vs-margin": {
+  "t": "Effet de levier ou marge : quelle différence, et qu'est-ce qui vide vraiment les comptes ?",
+  "d": "Le levier et la marge sont les deux faces d'une même chose, et aucun ne décide de ta perte par pip. Une explication simple, avec des calculs, l'appel de marge et les limites en Europe et aux États-Unis."
+ },
  "lotto-ticket-syndrome": {
   "t": "Le syndrome du « ticket de loto » : pourquoi tu augmentes ton risque après un gros gain",
   "d": "Après un gros gain, ton cerveau est inondé de dopamine et tu te sens invincible. Puis tu doubles ton risque et perds le profit d'une semaine en un trade. La neuroscience de l'euphorie post-gain."
@@ -191,6 +195,10 @@
   "t": "Qu'est-ce que K.M.F. Trading Journal ? L'app construite par des traders lassés des tableurs",
   "d": "K.M.F. Trading Journal est une application Android pour les traders forex, actions et crypto — commence par 7 jours gratuits. Suivi psychologique, détection de tilt, calculateur de lot et statistiques avancées — construite par des traders qui tradent vraiment."
  },
+ "what-to-track-in-a-trading-journal": {
+  "t": "Que noter dans un journal de trading : 9 choses qui comptent et 5 dont tu peux te passer",
+  "d": "Beaucoup de journaux de trading sont abandonnés parce qu'ils en demandent trop. Voici 9 choses à noter à chaque trade, 5 à laisser de côté et un exemple complet."
+ },
  "when-to-withdraw-trading-profits": {
   "t": "Quand retirer tes profits de trading (et pourquoi ne jamais retirer ruine discrètement ta discipline)",
   "d": "L'argent que tu ne touches jamais cesse de ressembler à de l'argent. Il devient des points sur un écran — et tu prends avec des points des risques que tu ne prendrais jamais avec du cash. Pourquoi retirer fait de toi un meilleur trader, pas seulement un trader plus riche."
@@ -206,5 +214,9 @@
  "worst-trading-excuses": {
   "t": "Les 7 pires excuses que les traders se racontent (et comment ton journal les démasque)",
   "d": "Chaque trader perdant a son excuse préférée. Voici les 7 plus courantes, pourquoi elles sont fausses, et comment journaliser tes trades expose la vérité que ton ego cache."
+ },
+ "year-end-trading-review": {
+  "t": "Le bilan de ton année de trading : ce que 2026 t'apprend avant de risquer ton argent en 2027",
+  "d": "Ton solde a augmenté cette année. Mais as-tu vraiment gagné de l'argent ? Sept questions, avec des exemples chiffrés, pour voir ton année de trading telle qu'elle a été."
  }
 }

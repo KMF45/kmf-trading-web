@@ -224,6 +224,18 @@ const articles = [
   { slug: 'fr-trading-scams-fake-gurus', title: 'La Lambo de la miniature :\nreperer les arnaques\net les faux gourous', category: 'Psychologie', color: '#CE93D8' },
   { slug: 'fr-prop-firm-vs-own-money', title: 'Prop firm ou ton argent :\nquel chemin fait de toi\nun vrai trader ?', category: 'Gestion du risque', color: '#00C853' },
   { slug: 'fr-copy-trading-pros-and-cons', title: 'Copy trading : ce que tu\ngagnes et ce que tu\ncedes sans le voir', category: 'Amelioration', color: '#FFB300' },
+  { slug: 'year-end-trading-review', title: 'The Year-End\nTrading Review:\n7 Questions Before 2027', category: 'Improvement', color: '#FFB300' },
+  { slug: 'what-to-track-in-a-trading-journal', title: 'What to Write in a\nTrading Journal: 9 Things\nThat Matter, 5 to Skip', category: 'Improvement', color: '#FFB300' },
+  { slug: 'leverage-vs-margin', title: 'Leverage vs Margin:\nWhich One Really\nEmpties Accounts?', category: 'Risk Management', color: '#00C853' },
+  { slug: 'ro-year-end-trading-review', title: 'Bilantul Anului\nde Trading: 7 Intrebari\nInainte de 2027', category: 'Progres', color: '#FFB300' },
+  { slug: 'ro-what-to-track-in-a-trading-journal', title: 'Ce Notezi Intr-un Jurnal\nde Trading: 9 Lucruri\nCare Conteaza', category: 'Progres', color: '#FFB300' },
+  { slug: 'ro-leverage-vs-margin', title: 'Levier vs Marja:\nCe Iti Goleste\nde Fapt Contul?', category: 'Managementul Riscului', color: '#00C853' },
+  { slug: 'de-year-end-trading-review', title: 'Trading-Jahresrueckblick:\n7 Fragen\nvor 2027', category: 'Verbesserung', color: '#FFB300' },
+  { slug: 'de-what-to-track-in-a-trading-journal', title: 'Was gehoert ins\nTrading-Journal? 9 Dinge,\ndie wirklich helfen', category: 'Verbesserung', color: '#FFB300' },
+  { slug: 'de-leverage-vs-margin', title: 'Hebel oder Margin:\nWas leert Konten\nwirklich?', category: 'Risikomanagement', color: '#00C853' },
+  { slug: 'fr-year-end-trading-review', title: 'Le bilan de ton annee\nde trading : 7 questions\navant 2027', category: 'Amelioration', color: '#FFB300' },
+  { slug: 'fr-what-to-track-in-a-trading-journal', title: 'Que noter dans un journal\nde trading : 9 choses\nqui comptent', category: 'Amelioration', color: '#FFB300' },
+  { slug: 'fr-leverage-vs-margin', title: 'Levier ou marge :\nce qui vide vraiment\nles comptes', category: 'Gestion du risque', color: '#00C853' },
 ];
 
 // Tools OG images (output to /public/tools/og/)

@@ -63,6 +63,9 @@ const HowManyTradesToKnow = lazy(() => import('./pages/blog/HowManyTradesToKnow'
 const CorrelationRisk = lazy(() => import('./pages/blog/CorrelationRisk'));
 const TradingScamsFakeGurus = lazy(() => import('./pages/blog/TradingScamsFakeGurus'));
 const PropFirmVsOwnMoney = lazy(() => import('./pages/blog/PropFirmVsOwnMoney'));
+const WhatToTrackInTradingJournal = lazy(() => import('./pages/blog/WhatToTrackInTradingJournal'));
+const YearEndTradingReview = lazy(() => import('./pages/blog/YearEndTradingReview'));
+const LeverageVsMargin = lazy(() => import('./pages/blog/LeverageVsMargin'));
 const CopyTradingProsAndCons = lazy(() => import('./pages/blog/CopyTradingProsAndCons'));
 const WhatIsKmfTradingJournalRo = lazy(() => import('./pages/blog/ro/WhatIsKmfTradingJournalRo'));
 const TradingVsGamblingRo = lazy(() => import('./pages/blog/ro/TradingVsGamblingRo'));
@@ -129,8 +132,17 @@ const TradingScamsFakeGurusFr = lazy(() => import('./pages/blog/fr/TradingScamsF
 const PropFirmVsOwnMoneyRo = lazy(() => import('./pages/blog/ro/PropFirmVsOwnMoneyRo'));
 const PropFirmVsOwnMoneyDe = lazy(() => import('./pages/blog/de/PropFirmVsOwnMoneyDe'));
 const PropFirmVsOwnMoneyFr = lazy(() => import('./pages/blog/fr/PropFirmVsOwnMoneyFr'));
+const WhatToTrackInTradingJournalRo = lazy(() => import('./pages/blog/ro/WhatToTrackInTradingJournalRo'));
+const YearEndTradingReviewRo = lazy(() => import('./pages/blog/ro/YearEndTradingReviewRo'));
+const LeverageVsMarginRo = lazy(() => import('./pages/blog/ro/LeverageVsMarginRo'));
 const CopyTradingProsAndConsRo = lazy(() => import('./pages/blog/ro/CopyTradingProsAndConsRo'));
+const WhatToTrackInTradingJournalDe = lazy(() => import('./pages/blog/de/WhatToTrackInTradingJournalDe'));
+const YearEndTradingReviewDe = lazy(() => import('./pages/blog/de/YearEndTradingReviewDe'));
+const LeverageVsMarginDe = lazy(() => import('./pages/blog/de/LeverageVsMarginDe'));
 const CopyTradingProsAndConsDe = lazy(() => import('./pages/blog/de/CopyTradingProsAndConsDe'));
+const WhatToTrackInTradingJournalFr = lazy(() => import('./pages/blog/fr/WhatToTrackInTradingJournalFr'));
+const YearEndTradingReviewFr = lazy(() => import('./pages/blog/fr/YearEndTradingReviewFr'));
+const LeverageVsMarginFr = lazy(() => import('./pages/blog/fr/LeverageVsMarginFr'));
 const CopyTradingProsAndConsFr = lazy(() => import('./pages/blog/fr/CopyTradingProsAndConsFr'));
 const BestTradingJournalAndroid2026De = lazy(() => import('./pages/blog/de/BestTradingJournalAndroid2026De'));
 // German blog articles
@@ -321,6 +333,9 @@ function App() {
           <Route path="/blog/correlation-risk-trading" element={<CorrelationRisk />} />
           <Route path="/blog/trading-scams-fake-gurus" element={<TradingScamsFakeGurus />} />
           <Route path="/blog/prop-firm-vs-own-money" element={<PropFirmVsOwnMoney />} />
+          <Route path="/blog/what-to-track-in-a-trading-journal" element={<WhatToTrackInTradingJournal />} />
+          <Route path="/blog/year-end-trading-review" element={<YearEndTradingReview />} />
+          <Route path="/blog/leverage-vs-margin" element={<LeverageVsMargin />} />
           <Route path="/blog/copy-trading-pros-and-cons" element={<CopyTradingProsAndCons />} />
 
           {/* Tools */}
@@ -399,8 +414,17 @@ function App() {
           <Route path="/blog/ro/prop-firm-vs-own-money" element={<PropFirmVsOwnMoneyRo />} />
           <Route path="/blog/de/prop-firm-vs-own-money" element={<PropFirmVsOwnMoneyDe />} />
           <Route path="/blog/fr/prop-firm-vs-own-money" element={<PropFirmVsOwnMoneyFr />} />
+          <Route path="/blog/ro/what-to-track-in-a-trading-journal" element={<WhatToTrackInTradingJournalRo />} />
+          <Route path="/blog/ro/year-end-trading-review" element={<YearEndTradingReviewRo />} />
+          <Route path="/blog/ro/leverage-vs-margin" element={<LeverageVsMarginRo />} />
           <Route path="/blog/ro/copy-trading-pros-and-cons" element={<CopyTradingProsAndConsRo />} />
+          <Route path="/blog/de/what-to-track-in-a-trading-journal" element={<WhatToTrackInTradingJournalDe />} />
+          <Route path="/blog/de/year-end-trading-review" element={<YearEndTradingReviewDe />} />
+          <Route path="/blog/de/leverage-vs-margin" element={<LeverageVsMarginDe />} />
           <Route path="/blog/de/copy-trading-pros-and-cons" element={<CopyTradingProsAndConsDe />} />
+          <Route path="/blog/fr/what-to-track-in-a-trading-journal" element={<WhatToTrackInTradingJournalFr />} />
+          <Route path="/blog/fr/year-end-trading-review" element={<YearEndTradingReviewFr />} />
+          <Route path="/blog/fr/leverage-vs-margin" element={<LeverageVsMarginFr />} />
           <Route path="/blog/fr/copy-trading-pros-and-cons" element={<CopyTradingProsAndConsFr />} />
           <Route path="/blog/de/best-free-trading-journal-app-android-2026" element={<BestTradingJournalAndroid2026De />} />
           {/* German blog articles */}

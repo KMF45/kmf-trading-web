@@ -1,6 +1,24 @@
 // Maps article slug → available language versions
 // Used by BlogArticleLayout to show LanguageSwitcher and inject hreflang tags
 const blogTranslations = {
+  'what-to-track-in-a-trading-journal': {
+    en: '/blog/what-to-track-in-a-trading-journal',
+    ro: '/blog/ro/what-to-track-in-a-trading-journal',
+    de: '/blog/de/what-to-track-in-a-trading-journal',
+    fr: '/blog/fr/what-to-track-in-a-trading-journal',
+  },
+  'year-end-trading-review': {
+    en: '/blog/year-end-trading-review',
+    ro: '/blog/ro/year-end-trading-review',
+    de: '/blog/de/year-end-trading-review',
+    fr: '/blog/fr/year-end-trading-review',
+  },
+  'leverage-vs-margin': {
+    en: '/blog/leverage-vs-margin',
+    ro: '/blog/ro/leverage-vs-margin',
+    de: '/blog/de/leverage-vs-margin',
+    fr: '/blog/fr/leverage-vs-margin',
+  },
   'trading-scams-fake-gurus': {
     en: '/blog/trading-scams-fake-gurus',
     ro: '/blog/ro/trading-scams-fake-gurus',

@@ -67,6 +67,10 @@
   "t": "Sunt $100 de Ajuns ca Să Tranzacționezi Forex? Adevărul Brutal",
   "d": "Poți chiar să tranzacționezi forex cu $100? Matematica reală pe lot size, creștere compusă și risk of ruin — fără poveștile de guru. Ce poate și ce nu poate $100."
  },
+ "leverage-vs-margin": {
+  "t": "Levier vs marjă: care e diferența și ce îți golește de fapt contul?",
+  "d": "Levierul și marja sunt două fețe ale aceluiași lucru și niciuna nu decide cât pierzi pe pip. Explicație simplă, cu exemple calculate, margin call și limitele din UE și SUA."
+ },
  "lotto-ticket-syndrome": {
   "t": "Sindromul „Biletului de Loto\": De Ce Îți Mărești Riscul După un Câștig Mare",
   "d": "După un câștig mare, creierul tău se inundă cu dopamină și te simți invincibil. Apoi îți dublezi riscul și pierzi profitul pe o săptămână într-un singur trade. Neuroștiința euforiei de după câștig."
@@ -191,6 +195,10 @@
   "t": "Ce este K.M.F. Trading Journal? Aplicatia construita de traderi care s-au saturat de spreadsheet-uri",
   "d": "K.M.F. Trading Journal este o aplicatie de trading journal pentru Android — incepi cu 7 zile gratuite. Tracking psihologic, tilt detection, lot calculator si statistici avansate — construita de traderi care chiar tranzactioneaza."
  },
+ "what-to-track-in-a-trading-journal": {
+  "t": "Ce notezi într-un jurnal de trading: 9 lucruri care contează și 5 la care poți renunța",
+  "d": "Multe jurnale de trading sunt abandonate pentru că cer prea mult. Iată cele 9 lucruri pe care merită să le notezi la fiecare trade, 5 la care poți renunța și un exemplu complet."
+ },
  "when-to-withdraw-trading-profits": {
   "t": "Când să-ți retragi profitul din trading (și de ce faptul că nu retragi niciodată îți distruge disciplina)",
   "d": "Banii pe care nu-i atingi niciodată încetează să pară bani. Devin puncte pe un ecran — și riști cu punctele lucruri cu care n-ai risca niciodată cu cash. De ce retragerea te face un trader mai bun, nu doar mai bogat."
@@ -206,5 +214,9 @@
  "worst-trading-excuses": {
   "t": "Cele 7 Cele Mai Proaste Scuze Pe Care Și Le Spun Traderii (Și Cum Le Demască Jurnalul Tău)",
   "d": "Fiecare trader pe pierdere are o scuză preferată. Iată cele mai comune 7, de ce sunt greșite, și cum jurnalizarea trade-urilor demască adevărul pe care ți-l ascunde ego-ul."
+ },
+ "year-end-trading-review": {
+  "t": "Bilanțul anului de trading: ce îți spune 2026 înainte să riști bani în 2027",
+  "d": "Soldul tău a crescut anul ăsta. Dar chiar ai făcut bani? Șapte întrebări, cu exemple calculate, care îți arată cum a fost de fapt anul tău de trading."
  }
 }

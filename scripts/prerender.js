@@ -121,8 +121,17 @@ const routes = [
   '/blog/ro/prop-firm-vs-own-money',
   '/blog/de/prop-firm-vs-own-money',
   '/blog/fr/prop-firm-vs-own-money',
+  '/blog/ro/year-end-trading-review',
+  '/blog/ro/what-to-track-in-a-trading-journal',
+  '/blog/ro/leverage-vs-margin',
   '/blog/ro/copy-trading-pros-and-cons',
+  '/blog/de/year-end-trading-review',
+  '/blog/de/what-to-track-in-a-trading-journal',
+  '/blog/de/leverage-vs-margin',
   '/blog/de/copy-trading-pros-and-cons',
+  '/blog/fr/year-end-trading-review',
+  '/blog/fr/what-to-track-in-a-trading-journal',
+  '/blog/fr/leverage-vs-margin',
   '/blog/fr/copy-trading-pros-and-cons',
   // German blog articles
   '/blog/de/profit-factor-vs-win-rate',
@@ -266,6 +275,9 @@ const routes = [
   '/blog/correlation-risk-trading',
   '/blog/trading-scams-fake-gurus',
   '/blog/prop-firm-vs-own-money',
+  '/blog/year-end-trading-review',
+  '/blog/what-to-track-in-a-trading-journal',
+  '/blog/leverage-vs-margin',
   '/blog/copy-trading-pros-and-cons',
 ];
 

@@ -5,13 +5,40 @@
     <link>https://kmfjournal.com/blog</link>
     <description>Trading insights, app guides, and tips for serious traders. The K.M.F. Trading Journal blog.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kmfjournal.com/blog/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://kmfjournal.com/logo.png</url>
       <title>K.M.F. Trading Journal Blog</title>
       <link>https://kmfjournal.com/blog</link>
     </image>
+
+    <item>
+      <title>The Year-End Trading Review: What 2026 Can Tell You Before You Risk Money in 2027</title>
+      <link>https://kmfjournal.com/blog/year-end-trading-review</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/year-end-trading-review</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Improvement</category>
+      <description>Your balance went up this year. Did you actually make money? Seven questions, with worked examples, that show what your trading year really looked like.</description>
+    </item>
+
+    <item>
+      <title>What to Write in a Trading Journal: 9 Things That Matter and 5 to Skip</title>
+      <link>https://kmfjournal.com/blog/what-to-track-in-a-trading-journal</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/what-to-track-in-a-trading-journal</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Improvement</category>
+      <description>Most trading journals die because they ask for too much. Here are the 9 things worth writing down for every trade, 5 you can safely skip, and a full example entry.</description>
+    </item>
+
+    <item>
+      <title>Leverage vs Margin: What's the Difference, and Which One Empties Accounts?</title>
+      <link>https://kmfjournal.com/blog/leverage-vs-margin</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/leverage-vs-margin</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Risk Management</category>
+      <description>Leverage and margin are two sides of the same thing, and neither decides how much you lose per pip. A plain explanation with worked examples, margin calls, and EU and US limits.</description>
+    </item>
 
     <item>
       <title>The Lambo in the Thumbnail: How to Spot Trading Scams and Fake Gurus Before They Spot You</title>

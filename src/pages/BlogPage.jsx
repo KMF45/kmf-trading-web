@@ -11,6 +11,33 @@ import blogTranslations from '../i18n/blogTranslations';
 
 export const posts = [
   {
+    slug: 'year-end-trading-review',
+    title: "The Year-End Trading Review: What 2026 Can Tell You Before You Risk Money in 2027",
+    excerpt: "Your balance went up this year. Did you actually make money? Seven questions, with worked examples, that show what your trading year really looked like.",
+    category: 'Improvement',
+    date: 'December 7, 2026',
+    readTime: '6 min read',
+    categoryColor: '#FFB300',
+  },
+  {
+    slug: 'what-to-track-in-a-trading-journal',
+    title: "What to Write in a Trading Journal: 9 Things That Matter and 5 to Skip",
+    excerpt: "Most trading journals die because they ask for too much. Here are the 9 things worth writing down for every trade, 5 you can safely skip, and a full example entry.",
+    category: 'Improvement',
+    date: 'December 7, 2026',
+    readTime: '6 min read',
+    categoryColor: '#FFB300',
+  },
+  {
+    slug: 'leverage-vs-margin',
+    title: "Leverage vs Margin: What's the Difference, and Which One Empties Accounts?",
+    excerpt: "Leverage and margin are two sides of the same thing, and neither decides how much you lose per pip. A plain explanation with worked examples, margin calls, and EU and US limits.",
+    category: 'Risk Management',
+    date: 'December 7, 2026',
+    readTime: '6 min read',
+    categoryColor: '#00C853',
+  },
+  {
     slug: 'trading-scams-fake-gurus',
     title: "The Lambo in the Thumbnail: How to Spot Trading Scams and Fake Gurus Before They Spot You",
     excerpt: "Americans reported $5.7 billion lost to investment scams in 2024 — more than any other fraud type. How fake gurus, signal groups and \"account managers\" really work, the red flags they all share, and a 60-second test that protects your money.",

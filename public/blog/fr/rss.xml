@@ -5,13 +5,40 @@
     <link>https://kmfjournal.com/blog</link>
     <description>Analyses de trading, guides de l'application et conseils pour traders sérieux. Le blog K.M.F. Trading Journal, en français.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kmfjournal.com/blog/fr/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://kmfjournal.com/logo.png</url>
       <title>K.M.F. Trading Journal Blog (Français)</title>
       <link>https://kmfjournal.com/blog</link>
     </image>
+
+    <item>
+      <title>Effet de levier ou marge : quelle différence, et qu'est-ce qui vide vraiment les comptes ?</title>
+      <link>https://kmfjournal.com/blog/fr/leverage-vs-margin</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/fr/leverage-vs-margin</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Gestion du risque</category>
+      <description>Le levier et la marge sont les deux faces d'une même chose, et aucun ne décide de ta perte par pip. Une explication simple, avec des calculs, l'appel de marge et les limites en Europe et aux États-Unis.</description>
+    </item>
+
+    <item>
+      <title>Que noter dans un journal de trading : 9 choses qui comptent et 5 dont tu peux te passer</title>
+      <link>https://kmfjournal.com/blog/fr/what-to-track-in-a-trading-journal</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/fr/what-to-track-in-a-trading-journal</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Amélioration</category>
+      <description>Beaucoup de journaux de trading sont abandonnés parce qu'ils en demandent trop. Voici 9 choses à noter à chaque trade, 5 à laisser de côté et un exemple complet.</description>
+    </item>
+
+    <item>
+      <title>Le bilan de ton année de trading : ce que 2026 t'apprend avant de risquer ton argent en 2027</title>
+      <link>https://kmfjournal.com/blog/fr/year-end-trading-review</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/fr/year-end-trading-review</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Amélioration</category>
+      <description>Ton solde a augmenté cette année. Mais as-tu vraiment gagné de l'argent ? Sept questions, avec des exemples chiffrés, pour voir ton année de trading telle qu'elle a été.</description>
+    </item>
 
     <item>
       <title>Copy trading : ce que c'est, ce que tu gagnes et ce que tu cèdes sans t'en rendre compte</title>
