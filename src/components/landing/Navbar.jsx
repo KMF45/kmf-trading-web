@@ -1,10 +1,27 @@
 import { useState, useEffect, useRef } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { FaBars, FaTimes } from 'react-icons/fa';
 import { useLanguage, LANG_LABELS } from '../../i18n/LanguageContext';
+import blogTranslations from '../../i18n/blogTranslations';
+
+// Each article has one URL per language, so changing language there means
+// opening another page. Languages without articles get the English one.
+const articleIn = (pathname, code) => {
+  const slug = pathname.match(/^\/blog\/(?:(?:ro|de|fr)\/)?([^/]+)\/?$/)?.[1];
+  const versions = slug && blogTranslations[slug];
+  return versions ? versions[code] || versions.en : null;
+};
 
 const LangSwitcher = () => {
   const { lang, setLang, LANGS } = useLanguage();
+  const navigate = useNavigate();
+  const { pathname } = useLocation();
+  const choose = (code) => {
+    setLang(code);
+    setOpen(false);
+    const target = articleIn(pathname, code);
+    if (target && target !== pathname.replace(/\/$/, '')) navigate(target);
+  };
   const [open, setOpen] = useState(false);
   const ref = useRef(null);
 
@@ -44,7 +61,7 @@ const LangSwitcher = () => {
           {LANGS.map((code) => (
             <button
               key={code}
-              onClick={() => { setLang(code); setOpen(false); }}
+              onClick={() => choose(code)}
               className="w-full flex items-center gap-2.5 px-4 py-2.5 text-sm transition-colors duration-150 text-left"
               style={{
                 color: code === lang ? '#4FC3F7' : '#8FB3C5',
