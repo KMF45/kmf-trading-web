@@ -6,6 +6,7 @@ import ProductTour from '../components/landing/ProductTour';
 import WhereAreYou from '../components/landing/WhereAreYou';
 import PhoneRail from '../components/landing/PhoneRail';
 import Included from '../components/landing/Included';
+import SessionClock from '../components/landing/SessionClock';
 import HowItWorks from '../components/HowItWorks';
 import Pricing from '../components/Pricing';
 import Download from '../components/Download';
@@ -57,6 +58,7 @@ const LandingPage = () => {
         <Included />
         <Pricing />
         <Download />
+        <SessionClock />
         <BlogHighlights />
         <FAQ />
       </main>

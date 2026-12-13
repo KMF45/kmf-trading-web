@@ -11,6 +11,15 @@ import blogTranslations from '../i18n/blogTranslations';
 
 export const posts = [
   {
+    slug: 'best-time-to-trade-forex',
+    title: 'The Best Time to Trade Forex: Why the Busiest Hours May Be Your Worst',
+    excerpt: 'Everyone says to trade when London and New York are both open. 24 million real trades suggest those hours may be the worst ones for you. Session times, the data, and how to find your own best hours.',
+    category: 'Statistics',
+    date: 'December 13, 2026',
+    readTime: '6 min read',
+    categoryColor: '#4FC3F7',
+  },
+  {
     slug: 'year-end-trading-review',
     title: "The Year-End Trading Review: What 2026 Can Tell You Before You Risk Money in 2027",
     excerpt: "Your balance went up this year. Did you actually make money? Seven questions, with worked examples, that show what your trading year really looked like.",

@@ -79,7 +79,27 @@ const en = {
       "text": "Your journal syncs to the cloud and works offline. We never ask for your broker password or API keys."
     },
     "sample": "Screens show sample data, not real trading results.",
-    "included": "Everything is in every plan."
+    "included": "Everything is in every plan.",
+    "clock": {
+      "title": "Which forex market is open now?",
+      "openNow": "Open now:",
+      "closed": "The forex market is closed.",
+      "between": "No major session is open right now.",
+      "text": "LiquidHours keeps these sessions on your phone as a 24-hour clock, with a home screen widget and an alert before each one opens.",
+      "cta": "See LiquidHours",
+      "note": "A separate Android app from the makers of K.M.F. Pay once, no subscription.",
+      "opensIn": "opens in {t}",
+      "closesIn": "closes in {t}",
+      "yourTime": "Shown in your time. It's {t} now.",
+      "h": "h",
+      "min": "min",
+      "cities": {
+        "sydney": "Sydney",
+        "tokyo": "Tokyo",
+        "london": "London",
+        "newYork": "New York"
+      }
+    }
   },
   "nav": {
     "features": "Features",

@@ -81,6 +81,17 @@
 .lp-rail .lp-phone { width: clamp(200px, 21vw, 270px); flex: none; }
 .lp-rail .lp-phone:nth-child(even) { margin-top: 46px; }
 
+/* Live forex sessions */
+.lp-sessions { display: grid; gap: 24px; }
+.lp-sessions .head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 16px; color: var(--soft); font-size: 15px; font-variant-numeric: tabular-nums; }
+.lp-sessions .head b { color: #fff; font-weight: 600; font-size: 17px; }
+.lp-sessions [data-open='true'] .head span { color: var(--c); font-weight: 600; }
+.lp-sessions .lane { position: relative; height: 34px; margin: 8px 0 6px; border-radius: 10px; overflow: hidden; background: #15181e; }
+.lp-sessions .lane i { position: absolute; inset-block: 0; background: var(--c); opacity: 0.28; transition: opacity 0.5s; }
+.lp-sessions [data-open='true'] .lane i { opacity: 1; }
+.lp-sessions .lane em { position: absolute; inset-block: 0; width: 2px; margin-left: -1px; background: #fff; box-shadow: 0 0 0 2px var(--ink); }
+.lp-sessions small { color: var(--soft); font-size: 14px; font-variant-numeric: tabular-nums; }
+
 /* Existing sections inside the new page */
 .lp .gradient-text { background: none; color: #fff; -webkit-text-fill-color: #fff; }
 

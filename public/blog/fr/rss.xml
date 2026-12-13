@@ -5,13 +5,22 @@
     <link>https://kmfjournal.com/blog</link>
     <description>Analyses de trading, guides de l'application et conseils pour traders sérieux. Le blog K.M.F. Trading Journal, en français.</description>
     <language>fr-fr</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kmfjournal.com/blog/fr/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://kmfjournal.com/logo.png</url>
       <title>K.M.F. Trading Journal Blog (Français)</title>
       <link>https://kmfjournal.com/blog</link>
     </image>
+
+    <item>
+      <title>Quelle est la meilleure heure pour trader le forex ? Pourquoi les heures les plus actives sont peut-être les pires pour toi</title>
+      <link>https://kmfjournal.com/blog/fr/best-time-to-trade-forex</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/fr/best-time-to-trade-forex</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistiques</category>
+      <description>Les horaires des sessions forex à l'heure de Paris, quand elles se chevauchent, et ce que 24 millions de trades disent des heures les plus actives. Et comment trouver tes meilleures heures.</description>
+    </item>
 
     <item>
       <title>Effet de levier ou marge : quelle différence, et qu'est-ce qui vide vraiment les comptes ?</title>

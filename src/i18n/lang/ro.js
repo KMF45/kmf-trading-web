@@ -79,7 +79,27 @@ const ro = {
       "text": "Jurnalul se sincronizează în cloud și merge și fără internet. Nu-ți cerem niciodată parola de la broker sau chei API."
     },
     "sample": "Imaginile conțin date demonstrative, nu rezultate reale.",
-    "included": "Orice plan include totul."
+    "included": "Orice plan include totul.",
+    "clock": {
+      "title": "Ce piață forex e deschisă acum?",
+      "openNow": "Deschis acum:",
+      "closed": "Piața forex este închisă.",
+      "between": "Nicio sesiune mare nu e deschisă acum.",
+      "text": "LiquidHours îți ține sesiunile pe telefon, pe un ceas de 24 de ore, cu widget pe ecranul principal și alertă înainte de fiecare deschidere.",
+      "cta": "Vezi LiquidHours",
+      "note": "Aplicație Android separată, făcută tot de noi. Plătești o dată, fără abonament.",
+      "opensIn": "se deschide în {t}",
+      "closesIn": "se închide în {t}",
+      "yourTime": "Orele sunt în fusul tău orar. Acum e {t}.",
+      "h": "h",
+      "min": "min",
+      "cities": {
+        "sydney": "Sydney",
+        "tokyo": "Tokyo",
+        "london": "Londra",
+        "newYork": "New York"
+      }
+    }
   },
   "nav": {
     "features": "Funcționalități",

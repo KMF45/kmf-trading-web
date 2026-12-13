@@ -79,7 +79,27 @@ const de = {
       "text": "Dein Journal synchronisiert sich über die Cloud und funktioniert auch offline. Nach deinem Broker-Passwort oder API-Keys fragen wir nie."
     },
     "sample": "Die Bilder zeigen Beispieldaten, keine echten Handelsergebnisse.",
-    "included": "In jedem Plan ist alles drin."
+    "included": "In jedem Plan ist alles drin.",
+    "clock": {
+      "title": "Welcher Forex-Markt ist gerade offen?",
+      "openNow": "Jetzt offen:",
+      "closed": "Der Forex-Markt ist geschlossen.",
+      "between": "Gerade ist keine große Session offen.",
+      "text": "LiquidHours bringt diese Sessions als 24-Stunden-Uhr auf dein Handy, mit Widget für den Startbildschirm und einem Hinweis vor jeder Eröffnung.",
+      "cta": "LiquidHours ansehen",
+      "note": "Eine eigene Android-App, ebenfalls von uns. Einmal zahlen, kein Abo. App und Seite auf Englisch.",
+      "opensIn": "öffnet in {t}",
+      "closesIn": "schließt in {t}",
+      "yourTime": "Alle Zeiten in deiner Ortszeit. Jetzt ist es {t}.",
+      "h": "Std.",
+      "min": "Min.",
+      "cities": {
+        "sydney": "Sydney",
+        "tokyo": "Tokio",
+        "london": "London",
+        "newYork": "New York"
+      }
+    }
   },
   "nav": {
     "features": "Funktionen",

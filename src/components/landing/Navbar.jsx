@@ -3,6 +3,13 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { FaBars, FaTimes } from 'react-icons/fa';
 import { useLanguage, LANG_LABELS } from '../../i18n/LanguageContext';
 import blogTranslations from '../../i18n/blogTranslations';
+import { trackEvent } from '../../utils/consent';
+
+// Static page outside the React router, so it needs a plain <a>.
+const LIQUIDHOURS = {
+  href: '/liquidhours',
+  onClick: () => trackEvent('liquidhours_click', { link_section: 'nav' }),
+};
 
 // Each article has one URL per language, so changing language there means
 // opening another page. Languages without articles get the English one.
@@ -132,6 +139,16 @@ const ResourcesDropdown = () => {
             </svg>
             {t('nav.blog')}
           </Link>
+          <a
+            {...LIQUIDHOURS}
+            className="flex items-center gap-3 px-4 py-3 text-sm text-kmf-text-secondary hover:text-kmf-accent transition-colors"
+            style={{ borderBottom: '1px solid rgba(79,195,247,0.08)' }}
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style={{ opacity: 0.6 }}>
+              <path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 18a8 8 0 110-16 8 8 0 010 16zm1-13h-2v6l5 3 1-1.6-4-2.4V7z"/>
+            </svg>
+            LiquidHours Session Clock
+          </a>
           <Link
             viewTransition
             to="/tools/lot-size-calculator"
@@ -298,6 +315,7 @@ const Navbar = () => {
                 ))}
                 <span className="text-kmf-text-tertiary text-xs font-semibold uppercase tracking-wider px-2 pt-2">{t('nav.resources') || 'Resources'}</span>
                 <Link viewTransition to="/blog" onClick={() => setMobileOpen(false)} className="text-kmf-text-secondary hover:text-kmf-accent transition-colors text-sm font-medium px-4 py-1">{t('nav.blog')}</Link>
+                <a {...LIQUIDHOURS} className="text-kmf-text-secondary hover:text-kmf-accent transition-colors text-sm font-medium px-4 py-1">LiquidHours Session Clock</a>
                 <Link viewTransition to="/tools/lot-size-calculator" onClick={() => setMobileOpen(false)} className="text-kmf-text-secondary hover:text-kmf-accent transition-colors text-sm font-medium px-4 py-1">Lot Size Calculator</Link>
                 <Link viewTransition to="/tools/risk-of-ruin" onClick={() => setMobileOpen(false)} className="text-kmf-text-secondary hover:text-kmf-accent transition-colors text-sm font-medium px-4 py-1">Risk of Ruin Calculator</Link>
                 <Link viewTransition to="/tools/win-rate-rr-matrix" onClick={() => setMobileOpen(false)} className="text-kmf-text-secondary hover:text-kmf-accent transition-colors text-sm font-medium px-4 py-1">Win Rate vs R:R Matrix</Link>

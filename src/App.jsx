@@ -66,6 +66,10 @@ const PropFirmVsOwnMoney = lazy(() => import('./pages/blog/PropFirmVsOwnMoney'))
 const WhatToTrackInTradingJournal = lazy(() => import('./pages/blog/WhatToTrackInTradingJournal'));
 const YearEndTradingReview = lazy(() => import('./pages/blog/YearEndTradingReview'));
 const LeverageVsMargin = lazy(() => import('./pages/blog/LeverageVsMargin'));
+const BestTimeToTradeForex = lazy(() => import('./pages/blog/BestTimeToTradeForex'));
+const BestTimeToTradeForexRo = lazy(() => import('./pages/blog/ro/BestTimeToTradeForexRo'));
+const BestTimeToTradeForexDe = lazy(() => import('./pages/blog/de/BestTimeToTradeForexDe'));
+const BestTimeToTradeForexFr = lazy(() => import('./pages/blog/fr/BestTimeToTradeForexFr'));
 const CopyTradingProsAndCons = lazy(() => import('./pages/blog/CopyTradingProsAndCons'));
 const WhatIsKmfTradingJournalRo = lazy(() => import('./pages/blog/ro/WhatIsKmfTradingJournalRo'));
 const TradingVsGamblingRo = lazy(() => import('./pages/blog/ro/TradingVsGamblingRo'));
@@ -336,6 +340,10 @@ function App() {
           <Route path="/blog/what-to-track-in-a-trading-journal" element={<WhatToTrackInTradingJournal />} />
           <Route path="/blog/year-end-trading-review" element={<YearEndTradingReview />} />
           <Route path="/blog/leverage-vs-margin" element={<LeverageVsMargin />} />
+          <Route path="/blog/best-time-to-trade-forex" element={<BestTimeToTradeForex />} />
+          <Route path="/blog/ro/best-time-to-trade-forex" element={<BestTimeToTradeForexRo />} />
+          <Route path="/blog/de/best-time-to-trade-forex" element={<BestTimeToTradeForexDe />} />
+          <Route path="/blog/fr/best-time-to-trade-forex" element={<BestTimeToTradeForexFr />} />
           <Route path="/blog/copy-trading-pros-and-cons" element={<CopyTradingProsAndCons />} />
 
           {/* Tools */}

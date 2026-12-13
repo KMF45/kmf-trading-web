@@ -5,13 +5,22 @@
     <link>https://kmfjournal.com/blog</link>
     <description>Trading insights, app guides, and tips for serious traders. The K.M.F. Trading Journal blog.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kmfjournal.com/blog/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://kmfjournal.com/logo.png</url>
       <title>K.M.F. Trading Journal Blog</title>
       <link>https://kmfjournal.com/blog</link>
     </image>
+
+    <item>
+      <title>The Best Time to Trade Forex: Why the Busiest Hours May Be Your Worst</title>
+      <link>https://kmfjournal.com/blog/best-time-to-trade-forex</link>
+      <guid isPermaLink="true">https://kmfjournal.com/blog/best-time-to-trade-forex</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Statistics</category>
+      <description>Everyone says to trade when London and New York are both open. 24 million real trades suggest those hours may be the worst ones for you. Session times, the data, and how to find your own best hours.</description>
+    </item>
 
     <item>
       <title>The Year-End Trading Review: What 2026 Can Tell You Before You Risk Money in 2027</title>

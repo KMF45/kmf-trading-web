@@ -79,7 +79,27 @@ const zh = {
       "text": "日志自动同步到云端，离线也能用。我们绝不会索要你的券商密码或 API 密钥。"
     },
     "sample": "图片均为示例数据，并非真实交易结果。",
-    "included": "所有方案均包含全部功能。"
+    "included": "所有方案均包含全部功能。",
+    "clock": {
+      "title": "现在哪个外汇市场开盘了？",
+      "openNow": "正在交易：",
+      "closed": "外汇市场已休市。",
+      "between": "目前没有主要时段在交易。",
+      "text": "LiquidHours 用 24 小时时钟在手机上显示这些时段，支持主屏幕小组件，并在每个时段开盘前提醒你。",
+      "cta": "了解 LiquidHours",
+      "note": "这是我们开发的另一款 Android 应用。一次付费，无需订阅。应用和页面为英文。",
+      "opensIn": "{t}后开盘",
+      "closesIn": "{t}后收盘",
+      "yourTime": "按你所在时区显示。现在是 {t}。",
+      "h": "小时",
+      "min": "分钟",
+      "cities": {
+        "sydney": "悉尼",
+        "tokyo": "东京",
+        "london": "伦敦",
+        "newYork": "纽约"
+      }
+    }
   },
   "nav": {
     "features": "功能",

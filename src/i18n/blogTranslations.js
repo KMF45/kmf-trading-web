@@ -7,6 +7,12 @@ const blogTranslations = {
     de: '/blog/de/what-to-track-in-a-trading-journal',
     fr: '/blog/fr/what-to-track-in-a-trading-journal',
   },
+  'best-time-to-trade-forex': {
+    en: '/blog/best-time-to-trade-forex',
+    ro: '/blog/ro/best-time-to-trade-forex',
+    de: '/blog/de/best-time-to-trade-forex',
+    fr: '/blog/fr/best-time-to-trade-forex',
+  },
   'year-end-trading-review': {
     en: '/blog/year-end-trading-review',
     ro: '/blog/ro/year-end-trading-review',
