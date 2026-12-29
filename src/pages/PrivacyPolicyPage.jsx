@@ -46,7 +46,7 @@ const PrivacyPolicyPage = () => {
         <div style={{ textAlign: 'center', marginBottom: 40 }}>
           <h1 style={{ fontSize: 28, fontWeight: 700, color: '#fff', marginBottom: 8 }}>Privacy Policy</h1>
           <p style={{ fontSize: 14, color: '#4FC3F7', fontWeight: 600 }}>K.M.F. Trading Journal — Website &amp; Mobile App</p>
-          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Last updated: November 4, 2026</p>
+          <p style={{ fontSize: 13, color: '#888', marginTop: 4 }}>Last updated: December 29, 2026</p>
         </div>
 
         <h2 style={styles.h2}>1. Introduction &amp; Scope</h2>
@@ -214,6 +214,9 @@ const PrivacyPolicyPage = () => {
         </ul>
         <p style={styles.text}>Under GDPR Article 22, you have the right to request human review of any automated decision.</p>
 
+        <h3 style={styles.h3}>6.1 Anonymous Aggregated Statistics <span style={styles.pillApp}>APP</span></h3>
+        <p style={styles.text}>We may calculate and display in the App anonymous statistics aggregated from the trades of all users (for example, the average win rate after two consecutive losses). Only totals and percentages are computed — no user can be identified from them, and no individual trade, note, name or email is ever shown or shared. The statistics currently shown were calculated once, in December 2026, from closed trades only.</p>
+
         <h2 style={styles.h2}>7. Legal Basis for Processing (GDPR Article 6)</h2>
         <div style={{ overflowX: 'auto', marginBottom: 24 }}>
           <table style={styles.table}>
@@ -227,6 +230,7 @@ const PrivacyPolicyPage = () => {
             <tbody>
               <tr><td style={styles.td}>Account email &amp; password</td><td style={styles.td}><span style={styles.pillApp}>APP</span></td><td style={styles.td}>Contract performance — Art. 6(1)(b)</td></tr>
               <tr><td style={styles.td}>Trading data &amp; notes</td><td style={styles.td}><span style={styles.pillApp}>APP</span></td><td style={styles.td}>Contract performance — Art. 6(1)(b)</td></tr>
+              <tr><td style={styles.td}>Anonymous aggregated trade statistics</td><td style={styles.td}><span style={styles.pillApp}>APP</span></td><td style={styles.td}>Legitimate interest — Art. 6(1)(f)</td></tr>
               <tr><td style={styles.td}>App analytics &amp; crash reports</td><td style={styles.td}><span style={styles.pillApp}>APP</span></td><td style={styles.td}>Legitimate interest — Art. 6(1)(f)</td></tr>
               <tr><td style={styles.td}>Email communications (welcome + 7-day follow-up)</td><td style={styles.td}><span style={styles.pillApp}>APP</span></td><td style={styles.td}>Legitimate interest — Art. 6(1)(f), with one-click opt-out</td></tr>
               <tr><td style={styles.td}>Website analytics (GA4)</td><td style={styles.td}><span style={styles.pillWeb}>WEB</span></td><td style={styles.td}>Consent — Art. 6(1)(a)</td></tr>
@@ -252,6 +256,7 @@ const PrivacyPolicyPage = () => {
           <li style={styles.li}>Analyze usage patterns to improve features</li>
           <li style={styles.li}>Identify and fix bugs and crashes</li>
           <li style={styles.li}>Optimize performance</li>
+          <li style={styles.li}>Show anonymous, aggregated statistics from all users' trades (see section 6.1)</li>
         </ul>
 
         <h3 style={styles.h3}>8.3 To Communicate With You</h3>
